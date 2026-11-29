@@ -9,9 +9,9 @@
 <style>
 /* VOICE: 2025 年 9 月 19 日週五午後，「場域、文資與人群」學術工作坊第一天的壓軸走讀。兩位截然不同氣質的帶路人接力：前半場由新北市立淡水古蹟博物館館員領著學員在酷熱山坡上穿梭牧師樓、姑娘樓、馬偕故居、小白宮與多田榮吉故居外，後半場轉進冷氣涼爽的淡水長老教會禮拜堂，由深耕地方三十餘年的蘇文魁老師攤開泛黃地圖與老照片，揭開牛津學堂改名真理大學與教堂日常的秘密。
    IDEA: 「紅磚鐘樓 × 淡水海霧」文化路徑田野專號（Red-Brick & Estuary Fog Cultural Route Monograph）——日光海霧宣紙底搭配宣教紅磚赤主色與花瓶欄杆青綠，中段蘇文魁老師講堂切換為深色「彩繪玻璃暗室專區」，最後步出巷弄迎向夕照淡江大橋。
-   PICTURE: 左右雙窗首圖——左側為工作坊檔案題頭，右側為淡水長老教會紅磚尖塔與白色滬尾偕醫館同框實景。
+   PICTURE: 頂部滿版全幅英雄圖為淡水長老教會紅磚尖塔禮拜堂、白色滬尾偕醫館、緬梔老樹與走讀學員同框實景（170047.jpg）。
    COLOUR and TYPE: 宣紙白 #f4f1ea、宣教紅磚赤 #a13b2d（文章關鍵詞主色）、彩窗青琉璃 #1e5370、花瓶欄杆綠 #2f6853；Noto Serif TC 標題 + Noto Sans TC 內文
-   LAYOUT: 雙窗首圖＋四格工作坊資訊帶＋雙師接力與興學譜系雙欄＋六枚現場限定郵戳＋黏貼站點導覽＋ACT I（三欄建築解剖／白牆全寬／無照檔案便箋／四格天橋動線）＋ACT II（深色彩窗暗室長廊＋摺頁演化＋故事對照卡）＋ACT III（夕照河口收尾）＋四格再訪指南 */
+   LAYOUT: 滿版全幅英雄圖＋橫排 .meta 資訊條＋雙師接力與興學譜系雙欄＋六枚現場限定郵戳＋自動折行黏貼路線索引＋ACT I（三欄建築解剖／白牆全寬／無照檔案便箋／四格天橋動線）＋ACT II（深色彩窗暗室長廊＋摺頁演化＋故事對照卡）＋ACT III（夕照河口收尾）＋四格再訪指南 */
 :root{
   color-scheme:light dark;
   --bg:light-dark(#f4f1ea,#131618);
@@ -32,32 +32,25 @@
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:68px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
 a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 p b,p strong,li b,li strong,.prose b,.prose strong,.callout b,.stamp b,.dossier-box b,.story-card b,.rule-card b{color:var(--accent);font-weight:700}
 
-/* Split Architectural Hero */
-.hero-split{display:grid;grid-template-columns:1.05fr 1.15fr;min-height:clamp(430px,60vh,580px);background:#1b2328;color:#f5f1e8;overflow:hidden}
-.hero-text{padding:clamp(34px,5vw,60px) max(4vw,22px) clamp(30px,4vw,46px) max(5vw,24px);display:flex;flex-direction:column;justify-content:center;background:linear-gradient(155deg,#241917 0%,#1a2228 65%,#142129 100%);position:relative}
-.hero-text::after{content:"";position:absolute;right:0;top:14%;bottom:14%;width:3px;background:linear-gradient(180deg,var(--accent),var(--cobalt),var(--boudoir));opacity:.7}
-.hero-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.13em;color:#f0b9aa;font-weight:700;margin-bottom:12px}
-.hero-kicker::before{content:"";width:20px;height:2px;background:#e88677}
-.hero-text h1{font-size:clamp(30px,4.8vw,50px);line-height:1.12;font-weight:800;letter-spacing:.01em}
-.hero-text h1 span{display:block;font-size:clamp(19px,2.5vw,28px);font-weight:600;color:#dfd4c3;margin-top:10px;line-height:1.35}
-.hero-lead{margin:16px 0 0;font-size:16px;line-height:1.78;color:rgba(245,241,232,.9);max-width:52ch}
-.hero-media{position:relative;min-height:300px;background:#11171b}
-.hero-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 44%}
-.hero-media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(26,34,40,.45) 0%,transparent 28%),linear-gradient(180deg,transparent 65%,rgba(12,18,22,.78) 100%)}
-.hero-stamp{position:absolute;right:18px;bottom:16px;z-index:2;background:rgba(18,24,28,.82);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:7px 12px;font-size:12.5px;color:#ede7dc;letter-spacing:.04em}
-.hero-stamp b{color:#f0a38e;display:block;font-size:11.5px;letter-spacing:.1em}
-
-/* Meta bar */
-.meta-strip{background:#5d251d;color:#f7ece8;border-top:1px solid rgba(255,255,255,.12)}
-.meta-in{max-width:1120px;margin:0 auto;padding:15px max(4vw,18px);display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 24px;font-size:14px}
-.meta-cell b{display:block;font-size:11.5px;letter-spacing:.09em;color:#f7c0b0;margin-bottom:2px}
+/* Full-width Hero (tileglass style) */
+.hero{background:#1b1917;color:#f6f3ed}
+.hero .ph{position:relative;height:clamp(300px,52vh,520px);overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:center 44%;display:block}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,16,14,.14) 0%,transparent 32%,rgba(18,16,14,.92) 100%)}
+.hero .tx{position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:24px;z-index:1;max-width:1120px;margin:0 auto}
+.hero .kick{font-size:14px;letter-spacing:.06em;color:#f3bfa9;margin:0 0 6px;font-weight:700}
+.hero h1{font-size:clamp(28px,5vw,48px);line-height:1.14;font-weight:800}
+.hero p{margin:.5em 0 0;font-size:16.5px;max-width:66ch;opacity:.93}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;padding:15px max(5vw,16px);font-size:14px;background:#4b1f19;color:#f7ece8;border-bottom:3px solid var(--accent)}
+.meta span{display:inline-flex;flex-wrap:wrap;gap:5px}
+.meta b{color:#fff;font-weight:700}
 
 .wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
 
@@ -96,10 +89,10 @@ p b,p strong,li b,li strong,.prose b,.prose strong,.callout b,.stamp b,.dossier-
 .stamp h3{font-size:17px;line-height:1.35;margin-bottom:5px;color:var(--ink)}
 .stamp p{margin:0;font-size:14px;color:var(--mute);line-height:1.6}
 
-/* Sticky Station Nav */
-.route-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:14px 0 10px}
-.route-nav-in{max-width:1120px;margin:0 auto;padding:10px max(4vw,18px);display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:thin}
-.route-nav a{flex:none;display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:13.5px;min-height:36px;transition:border-color .16s}
+/* Sticky Route Index (wrap-only, no scrollbar) */
+.route-nav{position:sticky;top:8px;z-index:12;width:calc(min(1120px,100%) - 2 * max(4vw,18px));margin:20px auto 10px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;box-shadow:0 8px 22px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rn-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent);margin-right:4px}
+.route-nav a{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s}
 .route-nav a:hover{border-color:var(--accent)}
 .route-nav a span{color:var(--accent);font-weight:800;font-family:"Noto Serif TC",serif}
 
@@ -226,9 +219,7 @@ footer{max-width:1120px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
 #lb button:hover{background:#333}
 
 @media(max-width:900px){
-  .hero-split,.intro-grid,.split-stop,.dossier-cols,.story-duo,.af-grid{grid-template-columns:1fr;gap:22px}
-  .hero-media{min-height:260px}
-  .hero-text::after{display:none}
+  .intro-grid,.split-stop,.dossier-cols,.story-duo,.af-grid{grid-template-columns:1fr;gap:22px}
   .anatomy-grid,.slide-gallery,.finale-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .asym-trio{grid-template-columns:1fr}
   .fig.tall img{aspect-ratio:4/3}
@@ -244,25 +235,22 @@ footer{max-width:1120px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
 <style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
 <body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・88 場</p></div><ul><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html" aria-current="page"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html" aria-current="page"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></details><span>2025/09/19</span></div>
 
-<header class="hero-split" id="top">
-  <div class="hero-text">
-    <div class="hero-kicker">FIELD NOTES · 2025.09.19 FRIDAY AFTERNOON</div>
-    <h1>馬偕興學之文化路徑<span>從真理街宣教士紅磚學寮到淡水長老教會的百年現場</span></h1>
-    <p class="hero-lead">九月十九日週五午後，結束「場域、文資與人群—建構文化路徑的多重可能性」學術工作坊一整天的論文發表後，一行人踏出教室，由淡水古蹟博物館館員與地方文史推手蘇文魁老師接力帶隊——先從牧師樓與姑娘樓的百年紅磚穿梭到小白宮吹冷氣聽海關秘辛，再鑽進冷氣涼爽的淡水長老教會禮拜堂，翻開三十多年來民間一路走出的文化路徑檔案。</p>
-  </div>
-  <div class="hero-media">
+<header class="hero" id="top">
+  <div class="ph">
     <img src="img/170047.jpg" alt="淡水長老教會紅磚尖塔禮拜堂與緊鄰的白色滬尾偕醫館、緬梔老樹及走下階梯的走讀學員">
-    <div class="hero-stamp"><b>MACKAY HERITAGE ROUTE</b>真理街 → 馬偕街 → 淡水河岸夕照</div>
+    <div class="tx">
+      <p class="kick">2025/09/19（五）「場域、文資與人群—建構文化路徑的多重可能性」學術工作坊・走讀行程</p>
+      <h1>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</h1>
+      <p>結束一整天的學術發表後，由淡水古蹟博物館館員與地方文史推手蘇文魁老師接力帶隊——先從牧師樓與姑娘樓的百年紅磚穿梭到小白宮吹冷氣聽海關秘辛，再鑽進淡水長老教會禮拜堂，翻開三十多年來民間一路走出的文化路徑檔案。</p>
+    </div>
   </div>
 </header>
 
-<div class="meta-strip">
-  <div class="meta-in">
-    <div class="meta-cell"><b>日期與時間</b>2025 年 9 月 19 日（五）15:10–17:06</div>
-    <div class="meta-cell"><b>走讀老師</b>新北市立淡水古蹟博物館館員・蘇文魁老師</div>
-    <div class="meta-cell"><b>所屬工作坊</b>「場域、文資與人群—建構文化路徑的多重可能性」學術工作坊</div>
-    <div class="meta-cell"><b>主辦／合辦單位</b>新北市立淡水古蹟博物館・政大華人宗教研究中心・真理大學</div>
-  </div>
+<div class="meta">
+  <span><b>日期時間</b> 2025/09/19（五）15:10–17:06</span>
+  <span><b>走讀老師</b> 新北市立淡水古蹟博物館館員・蘇文魁老師</span>
+  <span><b>主辦／合辦</b> 新北市立淡水古蹟博物館・政大華人宗教研究中心・真理大學</span>
+  <span><b>路線</b> 牧師樓 → 姑娘樓 → 馬偕故居 → 淡中校門 → 小白宮 → 多田榮吉故居外 → 淡水長老教會 → 偕醫館 → 淡江大橋夕照</span>
 </div>
 
 <main>
@@ -347,16 +335,15 @@ footer{max-width:1120px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
 </div>
 
 <nav class="route-nav" aria-label="走讀站點快速跳轉">
-  <div class="route-nav-in">
-    <a href="#s1"><span>1</span>牧師樓與咖啡館</a>
-    <a href="#s2"><span>2</span>姑娘樓解剖學</a>
-    <a href="#s3"><span>3</span>馬偕故居・八枝綠</a>
-    <a href="#s4"><span>4</span>小白宮李度檔案</a>
-    <a href="#s5"><span>5</span>多田榮吉與天橋</a>
-    <a href="#s6"><span>6</span>三十年路徑與改名秘辛</a>
-    <a href="#s7"><span>7</span>三位一體彩窗與老規矩</a>
-    <a href="#s8"><span>8</span>古鐘・陳澄波・夕照大橋</a>
-  </div>
+  <span class="rn-lbl">路線索引</span>
+  <a href="#s1"><span>1</span>牧師樓與咖啡館</a>
+  <a href="#s2"><span>2</span>姑娘樓解剖學</a>
+  <a href="#s3"><span>3</span>馬偕故居・八枝綠</a>
+  <a href="#s4"><span>4</span>小白宮李度檔案</a>
+  <a href="#s5"><span>5</span>多田榮吉與天橋</a>
+  <a href="#s6"><span>6</span>三十年路徑與改名秘辛</a>
+  <a href="#s7"><span>7</span>三位一體彩窗與老規矩</a>
+  <a href="#s8"><span>8</span>古鐘・陳澄波・夕照大橋</a>
 </nav>
 
 <div class="wrap">
