@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐（2025/10/03）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 2025 年 10 月 3 日週五午後，結束上午菁桐礦業走讀後，搭專車切進新北深坑——在「深坑廳」吹冷氣讀懂日治廳制與景美溪渡船頭，午后隨深坑區農會總幹事開著藍色貨車上山走進 1792 友善環境茶園，再進農特產推廣中心看五段製茶機具、踩上椅子壓出一塊熱騰騰的鹽滷手工豆腐
+   IDEA: 山嵐茶青 × 鹽滷豆香田野誌（Tea Terrace & Nigari Tofu Almanac）——日光白底配深翠茶青主色、豆漿暖米、焦糖醬褐與景美溪青，穿插「深坑四寶帳冊」「五道製茶工序流」「90°C 鹽滷配方牌」等專題版型
+   PICTURE: 雙窗對照日光封面——大型 1792 友善環境茶園山景搭配「深坑廳」紅磚拱門局部特寫
+   COLOUR and TYPE: 豆漿米白 #f6f4ee、茶青墨翠 #1b634b（文章關鍵詞主色）、焙茶赭褐 #a45420、景美溪靛藍 #28566d；Noto Serif TC 標題 + Noto Sans TC 內文
+   LAYOUT: 日光編輯雙窗封面＋四格行程規格帶＋百年農會與四寶帳冊雙欄＋六大限定現場條目＋黏貼式五站導航＋多變奏五站章節（時間軸卡片、美食小品、茶史年輪、深色製茶流、配方工作檯）＋四格後記 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f6f4ee,#111614);
+  --paper:light-dark(#fffdf8,#181f1c);
+  --panel:light-dark(#ece8dc,#202925);
+  --roast:#18241f;
+  --roast-card:#202f29;
+  --ink:light-dark(#1a211e,#eae8e1);
+  --mute:light-dark(#56605c,#9ba5a0);
+  --accent:light-dark(#1b634b,#6fc9a8);
+  --ochre:light-dark(#a45420,#e59c66);
+  --river:light-dark(#28566d,#82b4cc);
+  --tint-tea:light-dark(#e5f0eb,#162821);
+  --tint-tofu:light-dark(#f7efe4,#272017);
+  --tint-river:light-dark(#e6eff4,#17242b);
+  --line:light-dark(#dad3c4,#2b3531);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+p b,p strong,li b,li strong,.prose b,.prose strong,.callout b,.ledger-item b,.recipe-step b,.tea-step b{color:var(--accent);font-weight:700}
+
+/* Sunlit Editorial Almanac Cover */
+.almanac-hero{
+  background:
+    radial-gradient(circle at 8% 15%,rgba(27,99,75,.09),transparent 45%),
+    radial-gradient(circle at 92% 85%,rgba(164,84,32,.09),transparent 44%),
+    var(--paper);
+  border-bottom:1px solid var(--line);
+  padding:clamp(28px,4.5vw,52px) max(4vw,18px) clamp(24px,3.8vw,40px);
+}
+.ah-in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4vw,44px);align-items:center}
+.ah-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre);font-weight:700;margin-bottom:10px}
+.ah-eyebrow::before{content:"";width:22px;height:2px;background:var(--ochre)}
+.ah-copy h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;font-weight:800;color:var(--ink)}
+.ah-copy h1 span{display:block;font-size:clamp(18px,2.5vw,25px);font-weight:600;color:var(--accent);margin-top:8px}
+.ah-lead{margin:16px 0 0;font-size:16px;line-height:1.78;color:var(--mute)}
+.ah-route{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
+.ah-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13.2px;color:var(--ink)}
+.ah-chip i{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--accent);color:#fff}
+.ah-chip.o i{background:var(--ochre)}
+.ah-chip.r i{background:var(--river)}
+
+.ah-visual{display:grid;gap:12px}
+.ah-main-fig{position:relative}
+.ah-stamp{position:absolute;top:12px;left:12px;z-index:2;background:rgba(20,28,24,.82);backdrop-filter:blur(6px);color:#dff3ea;border:1px solid rgba(111,201,168,.45);padding:4px 10px;border-radius:4px;font-size:11.5px;letter-spacing:.11em;font-weight:700;pointer-events:none}
+.ah-subrow{display:grid;grid-template-columns:1.15fr .85fr;gap:12px;align-items:stretch}
+.ah-quote-box{background:var(--tint-tea);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;justify-content:center}
+.ah-quote-box small{font-size:11.5px;font-weight:700;letter-spacing:.09em;color:var(--accent);margin-bottom:4px}
+.ah-quote-box p{margin:0;font-size:14px;line-height:1.62;color:var(--ink)}
+
+/* 4-Cell Spec Band */
+.spec-band{background:var(--roast);color:#e4ece8;border-bottom:3px solid var(--accent)}
+.spec-in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.spec-cell{padding:14px 18px;border-right:1px solid rgba(255,255,255,.1);font-size:13.8px;line-height:1.58}
+.spec-cell:last-child{border-right:none}
+.spec-cell b{display:block;font-size:11.5px;letter-spacing:.1em;color:#8ad8bc;margin-bottom:3px;text-transform:uppercase}
+.spec-cell a{color:#f6f4ee;text-decoration:underline;text-underline-offset:3px}
+
+/* Container */
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Opening 2-Col + 4-Treasure Ledger */
+.intro-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:34px;padding:40px 0 30px;border-bottom:1px solid var(--line)}
+.intro-essay h2{font-size:clamp(22px,3vw,30px);line-height:1.3;margin-bottom:14px}
+.intro-essay p{margin:.75em 0}
+.org-note{margin-top:16px;padding:14px 18px;background:var(--tint-tofu);border-left:4px solid var(--ochre);border-radius:0 8px 8px 0;font-size:14.8px;line-height:1.72}
+.org-note b{color:var(--ochre)}
+
+.ledger-card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:12px;padding:20px 22px;align-self:start;box-shadow:0 8px 24px rgba(0,0,0,.04)}
+.ledger-head{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px;margin-bottom:12px;border-bottom:1px dashed var(--line)}
+.ledger-head h3{font-size:19px}
+.ledger-head span{font-size:11.5px;letter-spacing:.12em;color:var(--accent);font-weight:700}
+.ledger-list{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.ledger-item{display:grid;grid-template-columns:62px 1fr;gap:10px;align-items:start;font-size:14.2px;line-height:1.6}
+.ledger-tag{font-family:"Noto Serif TC",serif;font-weight:800;font-size:13px;padding:3px 6px;border-radius:5px;background:var(--panel);color:var(--ink);text-align:center}
+.ledger-item b{display:block;font-size:14.8px;margin-bottom:1px}
+.ledger-foot{margin-top:14px;padding-top:11px;border-top:1px solid var(--line);font-size:13.5px;color:var(--mute);line-height:1.6}
+
+/* Unique Moments Section */
+.unique-sec{padding:36px 0 24px}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.sec-head h2{font-size:clamp(22px,3vw,28px)}
+.sec-head p{margin:0;color:var(--mute);font-size:15px}
+.unique-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:14px}
+.u-card{display:flex;flex-direction:column;gap:5px;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px 18px;border-bottom:3px solid var(--accent);transition:transform .2s,box-shadow .2s}
+.u-card.o{border-bottom-color:var(--ochre)}
+.u-card.r{border-bottom-color:var(--river)}
+.u-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.07)}
+.u-tag{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--accent)}
+.u-card.o .u-tag{color:var(--ochre)}
+.u-card.r .u-tag{color:var(--river)}
+.u-card b{font-family:"Noto Serif TC",serif;font-size:16.5px;line-height:1.38}
+.u-card span{font-size:13.8px;color:var(--mute);line-height:1.6}
+
+/* Sticky Route Ribbon */
+.route-ribbon{position:sticky;top:8px;z-index:10;margin:14px 0 28px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 93%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.rr-lbl{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--accent);margin-right:4px}
+.route-ribbon a{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;font-weight:500;transition:border-color .15s,background .15s}
+.route-ribbon a:hover{border-color:var(--accent);background:var(--tint-tea)}
+.route-ribbon a em{font-style:normal;font-weight:800;color:var(--accent);font-family:"Noto Serif TC",serif}
+
+/* Chapters */
+.chapter{padding:36px 0;border-bottom:1px solid var(--line)}
+.kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.ch-no{font-family:"Noto Serif TC",serif;font-weight:800;font-size:13.5px;color:#fff;background:var(--ink);padding:2px 10px;border-radius:4px}
+.ch-time{font-size:13.5px;color:var(--mute);font-weight:500}
+.ch-badge{font-size:12px;font-weight:700;color:#fff;background:var(--accent);padding:2px 9px;border-radius:4px}
+.ch-badge.o{background:var(--ochre)}
+.ch-badge.r{background:var(--river)}
+.chapter h3{font-size:clamp(21px,2.8vw,28px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.75em 0}
+.prose ul{margin:12px 0;padding-left:1.25em}
+.prose li{margin:.45em 0}
+.prose li::marker{color:var(--accent)}
+
+.callout{margin-top:16px;padding:14px 18px;background:var(--tint-tea);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;font-size:15px;line-height:1.72}
+.callout.o{background:var(--tint-tofu);border-left-color:var(--ochre)}
+.callout.o b{color:var(--ochre)}
+.callout.r{background:var(--tint-river);border-left-color:var(--river)}
+.callout.r b{color:var(--river)}
+
+/* Figures */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.fig img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.fig.sq img{aspect-ratio:4/3}
+.fig.wide img{aspect-ratio:21/10}
+.fig.port img{aspect-ratio:3/4;object-position:center 22%}
+.fig button:hover img{transform:scale(1.025)}
+.fig figcaption{margin-top:9px;font-size:14px;line-height:1.6;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+/* Layout Variants */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:start}
+.split.rev{grid-template-columns:.95fr 1.05fr}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:20px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:20px;align-items:start}
+.trio-asym{display:grid;grid-template-columns:.78fr 1.11fr 1.11fr;gap:18px;margin-top:20px;align-items:start}
+
+/* Decoder Cards (Stop 1) */
+.decoder-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 6px}
+.dec-card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--river);border-radius:8px;padding:15px 16px}
+.dec-card small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--river);margin-bottom:4px}
+.dec-card h4{font-size:17px;margin-bottom:6px}
+.dec-card p{margin:0;font-size:14.2px;color:var(--mute);line-height:1.65}
+
+/* Tea History Chronicle Strip (Stop 3) */
+.tea-chronicle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0 22px}
+.tc-node{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:14px 15px;position:relative}
+.tc-yr{font-family:"Noto Serif TC",serif;font-weight:800;font-size:21px;color:var(--accent);line-height:1.15;margin-bottom:5px}
+.tc-node.o .tc-yr{color:var(--ochre)}
+.tc-node h4{font-size:15.5px;margin-bottom:4px}
+.tc-node p{margin:0;font-size:13.6px;color:var(--mute);line-height:1.58}
+
+.tea-diy-box{margin-top:18px;padding:16px 20px;background:var(--panel);border:1px dashed var(--accent);border-radius:10px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tea-diy-col h4{font-size:16.5px;color:var(--accent);margin-bottom:5px}
+.tea-diy-col p{margin:0;font-size:14.4px;line-height:1.65}
+
+/* Dark Tea Factory Band (Stop 4) */
+.roast-band{
+  margin:36px 0;
+  background:radial-gradient(circle at 18% 12%,rgba(111,201,168,.16),transparent 46%),radial-gradient(circle at 86% 85%,rgba(229,156,102,.15),transparent 45%),var(--roast);
+  color:#eef2ef;
+  border-radius:16px;
+  padding:clamp(26px,4vw,42px);
+  border:1px solid rgba(255,255,255,.1);
+}
+.roast-band .ch-no{background:#6fc9a8;color:#111614}
+.roast-band .ch-time{color:#b9c7c0}
+.roast-band h3{color:#fff;font-size:clamp(22px,3vw,30px);margin-bottom:12px}
+.roast-band .prose p{color:rgba(238,242,239,.88)}
+.roast-band b{color:#8ad8bc}
+.roast-band .fig figcaption{color:#b0bdb7}
+.roast-band .fig figcaption b{color:#fff}
+
+.tea-pipe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px 0 24px}
+.tea-step{background:var(--roast-card);border:1px solid rgba(255,255,255,.12);border-top:3px solid #6fc9a8;border-radius:10px;padding:15px 17px}
+.tea-step.o{border-top-color:#e59c66}
+.tea-step small{display:block;font-size:11.5px;letter-spacing:.1em;color:#8ad8bc;font-weight:700;margin-bottom:4px}
+.tea-step.o small{color:#f0b689}
+.tea-step h4{font-size:17px;color:#fff;margin-bottom:6px}
+.tea-step p{margin:0;font-size:14px;line-height:1.65;color:rgba(238,242,239,.82)}
+.tea-step b{color:#f0b689}
+
+/* Tofu Recipe Board (Stop 5) */
+.recipe-board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:11px;margin:20px 0 24px}
+.recipe-step{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--ochre);border-radius:9px;padding:13px 14px}
+.recipe-step small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--ochre);margin-bottom:4px}
+.recipe-step h4{font-size:15.5px;margin-bottom:5px}
+.recipe-step p{margin:0;font-size:13.5px;color:var(--mute);line-height:1.58}
+
+/* Afterword */
+.afterword{margin:40px 0 20px;padding:28px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.afterword-head{margin-bottom:18px}
+.afterword-head h2{font-size:clamp(22px,3vw,28px);margin-bottom:6px}
+.afterword-head p{margin:0;color:var(--mute);font-size:15px}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.af-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.af-card h3{font-size:17.5px;color:var(--accent);margin-bottom:8px}
+.af-card p{margin:0;font-size:15px;line-height:1.72}
+
+footer{max-width:1120px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(10,12,15,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:900px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:960px){
+  .ah-in,.spec-in,.intro-grid,.split,.split.rev,.af-grid,.tea-diy-box{grid-template-columns:1fr;gap:20px}
+  .spec-cell{border-right:none;border-bottom:1px solid rgba(255,255,255,.1)}
+  .spec-cell:last-child{border-bottom:none}
+  .decoder-grid,.tea-pipe,.trio,.trio-asym,.duo{grid-template-columns:1fr}
+  .tea-chronicle,.recipe-board{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ah-subrow{grid-template-columns:1fr}
+  .fig.port img{aspect-ratio:4/3}
+}
+@media(max-width:560px){
+  .tea-chronicle,.recipe-board{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img,.u-card{transition:none}
+  .u-card:hover,.fig button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body>
+<aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・87 場</p></div><ul><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html" aria-current="page"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html" aria-current="page"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></details><span>2025/10/03</span></div>
+
+<header class="almanac-hero" id="top">
+  <div class="ah-in">
+    <div class="ah-copy">
+      <div class="ah-eyebrow">FIELD NOTES · 2025.10.03 FRIDAY AFTERNOON</div>
+      <h1>豆香・數位解鎖壯遊<span>從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</span></h1>
+      <p class="ah-lead">上午才剛在平溪菁桐讀完礦業聚落與永續天燈，中午搭上專車不過半小時，十月的太陽便把一行人帶進新北深坑。先躲進老街「深坑廳」咖啡聽懂百年前的廳制與景美溪渡船頭，午後再由深坑區農會總幹事開著小貨車帶路上山，走進比《臺灣通史》記載更早的 1792 友善環境茶園，最後進推廣中心看五道製茶機具、踩上椅子把滾燙豆漿與鹽滷壓成一塊溫熱豆腐。</p>
+      <div class="ah-route">
+        <span class="ah-chip"><i>12:30</i>深坑廳・老街渡船頭</span>
+        <span class="ah-chip o"><i>13:30</i>1792 友善環境茶園</span>
+        <span class="ah-chip r"><i>15:08</i>農特產推廣中心製茶廠</span>
+        <span class="ah-chip o"><i>15:45</i>四健會鹽滷豆腐 DIY</span>
+      </div>
+    </div>
+
+    <div class="ah-visual">
+      <div class="ah-main-fig">
+        <span class="ah-stamp">NEW TAIPEI · SHENKENG</span>
+        <figure class="fig">
+          <button data-ph="135503" aria-label="放大照片：1792 友善環境茶園陽光下的層層茶壟與山巒">
+            <img src="img/135503.jpg" alt="藍天白雲下整齊排列在深坑山坡上的 1792 友善環境茶園茶壟與灌溉水塔">
+          </button>
+          <figcaption><b>藏在山腰的 1792 茶史</b>：這片由深坑區農會總幹事親自開墾的兩千餘坪茶園，就隱身在離臺北不遠的阿柔洋山麓。</figcaption>
+        </figure>
+      </div>
+      <div class="ah-subrow">
+        <figure class="fig">
+          <button data-ph="team_6612" aria-label="放大照片：從紅磚拱廊望向深坑廳咖啡（攝影團隊拍攝）">
+            <img loading="lazy" src="img/team_6612.jpg" alt="紅磚老街拱門框住修復完工的深坑廳紅磚建築與屋頂山牆（攝影團隊拍攝）">
+          </button>
+          <figcaption><b>紅磚框裡的深坑廳（攝影團隊拍攝）</b>：昔日警察局辦公桌下還藏著古井，如今成為走讀第一站。</figcaption>
+        </figure>
+        <div class="ah-quote-box">
+          <small>10/03 全日雙城接力</small>
+          <p>上午場在<a href="../jingtong/index.html">菁桐體驗《礦男的媳婦》與永續天燈</a>，午後轉入深坑，把「<b>茶香導覽 × 農特產手作體驗</b>」走成一條從地景到餐桌的壯遊路線。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="spec-band">
+  <div class="spec-in">
+    <div class="spec-cell"><b>日期與時間</b>2025 年 10 月 3 日（五）12:30–16:30（半日體驗）</div>
+    <div class="spec-cell"><b>營運單位</b>新北市深坑區農會（新北深坑青年壯遊點・1918 年創立）</div>
+    <div class="spec-cell"><b>主辦單位</b>社團法人中華民國全國中小企業總會（數位青年 T 大使）</div>
+    <div class="spec-cell"><b>路線範圍</b><a href="https://www.google.com/maps/search/%E6%96%B0%E5%8C%97%E5%B8%82%E6%B7%B1%E5%9D%91%E5%8D%80%E6%B7%B1%E5%9D%91%E8%80%81%E8%A1%97" target="_blank" rel="noopener">深坑老街・深坑廳 → 1792 茶園 → 農特產推廣中心（阿柔洋 27 號）</a></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="intro-grid">
+    <div class="intro-essay">
+      <h2>除了豆腐之外，把消失半世紀的深坑茶香找回來</h2>
+      <p>多數人走進深坑老街，鼻腔記住的是炭烤或紅燒臭豆腐的氣味；然而攤開文獻，深坑在清代其實與石碇並列北臺灣最早的茶業重鎮之一，直到 <b>1970 年代末期</b>才因產業外移與都市開發幾乎消失。</p>
+      <p>這場「<b>10/03 礦光豆香・數位解鎖壯遊</b>」下午場由<b>社團法人中華民國全國中小企業總會</b>與「<b>新北深坑青年壯遊點</b>」（<b>新北市深坑區農會</b>）共同規劃。上午由菁桐專車載著參與<b>數位青年 T 大使</b>的夥伴直奔深坑，先跟著在地導覽老師走讀老街街屋與景美溪渡船頭，再跟隨農會總幹事深入一般觀光客找不到的 <b>1792 友善環境茶園</b>與<b>農特產推廣中心</b>製茶工廠，最後在四健會教室親手把豆漿點成豆腐。</p>
+      <div class="org-note"><b>百年農會的現代轉身（1918–2025）：</b>創立於 <b>1918 年</b>的深坑區農會迄今已超過一百年，長年以「保障農民權益、提高農民知識技能、促進農業現代化與發展農村經濟」為宗旨。面對農村結構變遷，農會近年不只透過推廣教育與產銷合作守護農友，更在總幹事領軍下復耕深坑茶園、導入現代化製茶設備與青年壯遊體驗，讓老產業長出新世代看得見的模樣。</div>
+    </div>
+
+    <aside class="ledger-card" aria-label="深坑四寶與百年產業帳冊">
+      <div class="ledger-head">
+        <h3>深坑四寶・現場對照帳冊</h3>
+        <span>4-TREASURE LEDGER</span>
+      </div>
+      <ul class="ledger-list">
+        <li class="ledger-item"><span class="ledger-tag">01 豆腐</span><div><b>從「等很久的一家店」變老街代名詞</b>早期老街僅有一家現點現做紅燒豆腐，曾因<b>蔣經國</b>造訪而聲名大噪；本場壓軸更走進農會用海水<b>鹽滷</b>親手壓模。</div></li>
+        <li class="ledger-item"><span class="ledger-tag">02 茶葉</span><div><b>1792 年文獻入史，2020 年重返山坡</b>清乾隆五十七年已有買賣契約可稽、鼎盛時深坑與石碇逾 <b>3,000 茶戶</b>；沒落近半世紀後，2020 年由總幹事親手開墾復耕。</div></li>
+        <li class="ledger-item"><span class="ledger-tag">03 黑豬</span><div><b>山城畜牧與早期勞動者記憶</b>昔日老街麵攤切三層肉、熬出厚實油香湯頭，支撐了煤礦與挑夫的體力。</div></li>
+        <li class="ledger-item"><span class="ledger-tag">04 竹筍</span><div><b>阿柔洋山麓的綠竹筍鮮甜</b>與豆腐、茶葉、黑豬肉一同化身為推廣中心門面的可愛四寶彩繪，守住深坑四季農產。</div></li>
+      </ul>
+      <div class="ledger-foot">老街上還能掃描<b>深坑旅遊手機導覽（NFC／QR Code）</b>，把「深坑四寶」與「深坑渡船頭」一路串回手機螢幕。</div>
+    </aside>
+  </section>
+
+  <section class="unique-sec" aria-label="本場限定亮點">
+    <div class="sec-head">
+      <h2>這一場才看得到、聽得到的六個現場</h2>
+      <p>避開假日壅擠的旅遊團，跟著在地導覽與農會總幹事走進平時不會踏上的山坡與工廠，才遇得到這些片段。</p>
+    </div>
+    <div class="unique-grid">
+      <a class="u-card r" href="#s1">
+        <span class="u-tag">辦公桌下的古井</span>
+        <b>深坑廳咖啡桌底的「派出所祕密」</b>
+        <span>前身是深坑警察局，古井就藏在以前員警辦公桌底下；往年帶小學生來只能隔窗偷看，如今走進咖啡空間就能近距離讀出紅磚街屋前世。</span>
+      </a>
+      <a class="u-card" href="#s1">
+        <span class="u-tag">要來才聽得到</span>
+        <b>1960 年代「踩著汽油桶」過景美溪</b>
+        <span>1925 年興建的吊橋失修後，老師牽著不敢過橋的小學生，走上大汽油桶鋪木板的臨時便橋——直到水泥橋建成，這段渡河方式才消逝。</span>
+      </a>
+      <a class="u-card o" href="#s3">
+        <span class="u-tag">全區少見的復耕</span>
+        <b>總幹事「清晨五點拔草」的 1792 茶園</b>
+        <span>剛種茶時連退休校長都等著看笑話，他硬是用上下班前後與假日人工除草、拒用除草劑，守出兩千多坪山坡與野生臺灣野百合。</span>
+      </a>
+      <a class="u-card" href="#s3">
+        <span class="u-tag">稍縱即逝的秋芽</span>
+        <b>冬茶採收前 20 天的台茶 12 號山坡</b>
+        <span>十月初新芽才剛冒頭（10 月底才正式採收），戴上斗笠茶簍體驗採茶姿勢，還意外學到「路邊野茶放著乾就能做白茶」的手作秘訣。</span>
+      </a>
+      <a class="u-card r" href="#s4">
+        <span class="u-tag">平時不對外開放</span>
+        <b>一次看齊五道製茶機與金寶 ESG 新產線</b>
+        <span>從 20–22°C 浪菁冷氣房、220–280°C 炒菁鍋、望月式揉捻機到電腦色選，聽總幹事談茶末變茶凍、歐盟藥殘標準與越南茶 DNA 鑑別。</span>
+      </a>
+      <a class="u-card o" href="#s5">
+        <span class="u-tag">全場爆笑瞬間</span>
+        <b>站上椅子壓豆腐與「掀開紗布才是真的」</b>
+        <span>為了把 90°C 鹽滷豆漿裡的水分壓乾，學員甚至踏上椅子像做 CPR 般垂直施力；倒扣開獎歡呼完才發現外面還包著一層紗布！</span>
+      </a>
+    </div>
+  </section>
+
+  <nav class="route-ribbon" aria-label="站點導覽">
+    <span class="rr-lbl">5 站路線</span>
+    <a href="#s1"><em>1</em>深坑廳與渡船頭</a>
+    <a href="#s2"><em>2</em>老街午餐與百年大樹</a>
+    <a href="#s3"><em>3</em>1792 友善環境茶園</a>
+    <a href="#s4"><em>4</em>製茶工廠與深度訪談</a>
+    <a href="#s5"><em>5</em>鹽滷手工豆腐 DIY</a>
+  </nav>
+
+  <!-- STOP 1 -->
+  <article class="chapter" id="s1">
+    <div class="kicker">
+      <span class="ch-no">STOP 01</span>
+      <span class="ch-time">12:37–13:05 · 深坑廳咖啡 → 老街街屋後門樓梯 → 景美溪渡船頭</span>
+      <span class="ch-badge r">1901 深坑廳與水路記憶</span>
+    </div>
+    <h3>為什麼老街每家店後面都有樓梯？從「深坑廳」的古井走到景美溪渡船頭</h3>
+    <div class="split">
+      <div class="prose">
+        <p>專車停靠在修復不久的紅磚建築「<b>深坑廳</b>（今深坑廳咖啡）」旁。曾在深坑國小任教的在地導覽先行暖場：原來這裡早年是深坑警察局，員警辦公桌底下就藏著一口<b>古井</b>；過去深坑老街原本多是茅草屋頂（「草厝」），後來歷經一場大火燒毀後才全面改建成今日所見的紅磚街屋，而老街人家早年甚至有長輩清晨天未亮就從宜蘭挑菜走山路翻過山頭來深坑交易。</p>
+        <p>緊接著接棒的深坑在地導覽老師，一開口便把整個深坑拉回 <b>1901–1909 年</b>的日治行政地圖——為什麼小小一個山城，當年竟會掛著聽起來像北臺灣行政中心的「<b>深坑廳</b>」？</p>
+        <ul>
+          <li><b>後藤新平的「廳制」與比目魚哲學</b>：1895 年後早期日本治臺連年虧損，乃木希典甚至形容日本得到臺灣「像乞丐無緣無故得到一匹馬，不會騎又怕被踢」，建議賣掉臺灣；直到<b>兒玉源太郎</b>接任總督、全權交由<b>後藤新平</b>經營，才覺得「三縣轉廳」公文層層轉發太疊床架屋，一口氣將全臺改設為地方廳制（1901 年起設<b>深坑廳</b>，底下只管執行、無政策裁量權，管轄範圍竟廣達今<b>烏來、新店、景美、木柵、深坑、石碇與坪林</b>，並於景美、坪林設支廳）。後藤新平曾以詩句回應外界質疑他「當官前後作法不同」——既已站在治理國家的位置，便必須以國家視角推動改革。</li>
+          <li><b>家家戶戶有碼頭的「後門樓梯」</b>：老師特意領大家轉進老街背側——原來每間深坑老街店家的後方，都有一道通往低處的<b>階梯</b>！早期通往景美溪渡船頭僅有街頭與街尾兩條路，店家乾脆直接從後門搬貨上樓，「<b>後面進貨、前面賣</b>」，也難怪老深坑人常說當年老街店家個個富裕。</li>
+        </ul>
+      </div>
+      <figure class="fig">
+        <button data-ph="124800" aria-label="放大照片：導覽老師在深坑廳紅磚牆與歷史解說牌前講解">
+          <img loading="lazy" src="img/124800.jpg" alt="戴鴨舌帽的深坑在地導覽老師站在深坑廳紅磚牆與透明解說牌旁比劃講解">
+        </button>
+        <figcaption><b>深坑廳紅磚牆前開講</b>：這座 1901 年曾統管大文山七區的「深坑廳」，於近年重新整修完工，成為走讀最佳起點。</figcaption>
+      </figure>
+    </div>
+
+    <div class="decoder-grid" aria-label="深坑老街三個空間密碼">
+      <div class="dec-card">
+        <small>DECODER 01 · 日治建築密碼</small>
+        <h4>為什麼臺灣的日式房子特別高？</h4>
+        <p>從<b>牡丹社事件</b>說起：當年日軍討伐牡丹社，作戰陣亡不到 20 人、病死卻高達 <b>500 多人</b>，讓日本人深畏臺灣「瘴癘之氣」。因此日治廳舍與營舍（如基隆槓子寮砲台、深坑廳）皆大幅<b>挑高與加強牆基通風</b>，樓高往往是日本本土木屋的一倍。</p>
+      </div>
+      <div class="dec-card">
+        <small>DECODER 02 · 地名與樟木</small>
+        <h4>貼在牆邊的「樟樹三板橋」</h4>
+        <p>老深坑人稱進深坑的「<b>草地尾</b>」一帶為「三板橋」——昔日真的以三塊厚實<b>樟樹板</b>鋪成過溪便橋（正如板橋也有三板橋地名），現場牆邊還留著樟樹實木板樣本。</p>
+      </div>
+      <div class="dec-card">
+        <small>DECODER 03 · 國五白柱由來</small>
+        <h4>50 艘 vs 楓子林 150 艘三板船</h4>
+        <p>深坑渡船頭全盛期約停泊 <b>50 艘七片式三板船</b>，是景美溪第二大渡口；最大的是上游石碇「<b>楓子林</b>」（逾 <b>150 艘</b>）。因潭面停不下，船隻只能拉上岸立直——今天行經<b>國道五號石碇休息站</b>旁的五根白色漸層立柱，致敬的就是這段立船風景。</p>
+      </div>
+    </div>
+
+    <div class="trio-asym">
+      <figure class="fig port">
+        <button data-ph="team_6628" aria-label="放大照片：紅磚拱門框住深坑廳導覽現場（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_6628.jpg" alt="透過紅磚拱門望見導覽老師與青年學員站在廊道內專心聽講（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>拱廊陰影裡的歷史課（攝影團隊拍攝）</b>：頂著正午日頭，眾人擠進紅磚拱門旁乘涼聽講。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="team_6671" aria-label="放大照片：導覽老師在深坑渡船頭解說牌前指認 1930 年林雪洲臺展畫作（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_6671.jpg" alt="導覽老師站在深坑渡船頭解說牌前指著黑白歷史圖片講解，學員舉手機記錄（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>對照 1930 年《淡蘭古道深坑街》（攝影團隊拍攝）</b>：住文山郡的畫家<b>林雪洲</b>曾於 1930 年來此寫生入選臺展，畫中還可見有人撐舟於景美溪。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="team_6676" aria-label="放大照片：深坑渡船頭石階遺跡與導覽（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_6676.jpg" alt="學員與導覽老師站在昔日深坑渡船頭卵石牆與紅磚階梯旁（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>石階下的渡口與消失煤礦（攝影團隊拍攝）</b>：1905 年北深路鋪設通往景美火車站的輕便車後渡口漸廢；沿岸原有<b>四座煤礦</b>（兩座在深坑國小斜對面），如今皆已隱沒在新建大樓底下。</figcaption>
+      </figure>
+    </div>
+
+    <div class="callout r"><b>只有站到溪畔才聽得到的 1960 年代便橋記憶：</b>眼前的水泥橋前身是一座建於 <b>1925 年</b>的吊橋，但到了 1960 年代吊橋年久失修、晃得又高又險，對岸學童每天搭船買菜上學負擔太大。每當水位較低時，居民就會在堆積岸架起一排「<b>大汽油桶＋木板</b>」充當臨時便橋，由深坑國小的老師牽著害怕的孩子小心跨過景美溪——這段沒有寫進教科書的渡河方式，直到現在這座水泥橋完工後才徹底消失。</div>
+  </article>
+
+  <!-- STOP 2 -->
+  <article class="chapter" id="s2">
+    <div class="kicker">
+      <span class="ch-no">STOP 02</span>
+      <span class="ch-time">13:05–13:35 · 深坑老街午餐 → 百年茄苳大樹集合</span>
+      <span class="ch-badge o">老街味覺與手機導覽</span>
+    </div>
+    <h3>一碗等很久的紅燒豆腐與消失的「陽春麵」：在百年大樹下收尾老街巡禮</h3>
+    <div class="prose">
+      <p>導覽告一段落後（老師笑說如果細講深坑老街可以講上兩個多小時，自己還得趕往南港社大），大家各自鑽進老街覓食，約好 <b>13:30 在老街入口那棵超級大的老樹下</b>集合上山。沿街木欄上別著可愛的「<b>深坑旅遊手機導覽（NFC／QR Code）</b>」立牌，上頭畫著戴廚師帽的豆腐與黑毛豬，悄悄提示著老街與渡船頭的連結。</p>
+      <p>端上桌的是熱呼呼的<b>麻辣臭豆腐鍋</b>，清透湯頭浮著幾縷細嫩白蘿蔔絲與紅油。原來早年深坑老街其實<b>只有一家在賣豆腐</b>——那時的紅燒豆腐不是整鍋煮好等客人，而是<b>點了才現燒、要等上許久</b>。「因為不常吃到、每次都得等，大家離開了反而特別懷念」，後來因為<b>蔣經國</b>曾來品嚐，周邊店家紛紛跟進，才讓豆腐成了深坑最響亮的招牌。至於老在地人更懷念的，則是二十多年前才歇業的老街<b>陽春麵攤</b>——連黑白切三層肉都直接在旁切好入鍋，湯頭帶著厚重豬油香氣，是早期勞動者最滿足的一餐。</p>
+    </div>
+
+    <div class="trio">
+      <figure class="fig">
+        <button data-ph="130459" aria-label="放大照片：深坑旅遊手機導覽 NFC 與 QR Code 立牌">
+          <img loading="lazy" src="img/130459.jpg" alt="深坑老街木欄上的深坑旅遊手機導覽牌，提供 NFC 感應與 QR Code 掃描介紹深坑渡船頭">
+        </button>
+        <figcaption><b>街角的數位解鎖立牌</b>：結合 Phone NFC 與 QR Code，把深坑渡船頭與四寶吉祥物放進掌心。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="131517" aria-label="放大照片：午餐品嚐的深坑麻辣臭豆腐">
+          <img loading="lazy" src="img/131517.jpg" alt="滾燙的深坑麻辣臭豆腐小鍋，上方鋪著白蘿蔔絲，旁附白瓷小碗">
+        </button>
+        <figcaption><b>老街午餐：麻辣臭豆腐</b>：吸飽高湯與花椒香的孔洞豆腐，先用味蕾暖身，迎接下午的手作豆腐課。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="132816" aria-label="放大照片：深坑老街入口百年大樹與紅磚牌樓街屋">
+          <img loading="lazy" src="img/132816.jpg" alt="午後陽光灑在深坑老街入口大樹下，紅磚街屋與集順廟屋脊在藍天中展開">
+        </button>
+        <figcaption><b>13:28 百年大樹下再會合</b>：從廟口紅磚街屋回望，午後陽光正亮，準備告別老街往阿柔洋山麓前進。</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <!-- STOP 3 -->
+  <article class="chapter" id="s3">
+    <div class="kicker">
+      <span class="ch-no">STOP 03</span>
+      <span class="ch-time">13:48–15:05 · 深坑 1792 友善環境茶園（阿柔洋／王軍寮山坡）</span>
+      <span class="ch-badge">比《臺灣通史》更早的茶史</span>
+    </div>
+    <h3>開著農會小貨車上山：在 1792 茶園聽「清晨五點拔草」的復耕故事</h3>
+
+    <figure class="fig wide" style="margin:14px 0 22px">
+      <button data-ph="142353" aria-label="放大照片：深坑 1792 友善環境茶園遠眺群山全景">
+        <img loading="lazy" src="img/142353.jpg" alt="整齊修剪的茶樹沿山坡鋪展至藍天與群山，青翠茶壟延伸向遠方山嵐">
+      </button>
+      <figcaption><b>兩千多坪山坡上的綠色年輪</b>：2020 年整地半個多月才從雜木荒坡種起，如今已是深坑規模最大的復耕茶園。</figcaption>
+    </figure>
+
+    <div class="tea-chronicle" aria-label="深坑茶業四百年關鍵年份">
+      <div class="tc-node">
+        <div class="tc-yr">1777?</div>
+        <h4>王軍寮民間傳說</h4>
+        <p>地方傳聞乾隆四十二年已有「文山堡王軍寮」分管協議書，惜原件尚未尋獲。</p>
+      </div>
+      <div class="tc-node o">
+        <div class="tc-yr">1792</div>
+        <h4>乾隆五十七年古契</h4>
+        <p>從臺灣總督府公文類纂查出 <b>三份 1792 年茶園買賣／分管契約</b>，比連橫《臺灣通史》記 1820 年瑞芳種茶還早近 30 年（前副館長更在文獻中追出 1779 年紀錄）。</p>
+      </div>
+      <div class="tc-node">
+        <div class="tc-yr">清末盛況</div>
+        <h4>深坑石碇逾三千茶戶</h4>
+        <p>茶菁經景美溪水運一路送往景美、萬華乃至淡水港出口；但到 <b>1970 年代末期</b>卻在深坑幾乎全面消失。</p>
+      </div>
+      <div class="tc-node o">
+        <div class="tc-yr">2020–25</div>
+        <h4>總幹事親手復耕</h4>
+        <p>在山腰種回 <b>兩千多坪（約兩分地）</b>茶樹，帶動深坑近年又長出四、五個新茶場。</p>
+      </div>
+    </div>
+
+    <div class="split">
+      <div class="prose">
+        <p>專車停在山路旁，迎接我們的是開著農會藍色小貨車（車身還彩繪著深坑山景與藍鵲）的<b>深坑區農會總幹事</b>。走進這座「<b>1792 友善環境茶園</b>」，山風吹過坡面，遠方能望見南港與石碇山稜（若往高處站甚至能看見臺北 101 尖頂），山坡旁還接續著政大—草湳—深坑—石碇約四小時路程的「<b>指南茶路（茶香步道）</b>」。</p>
+        <p>總幹事笑著坦白，2020 年剛開墾這片雜木荒地時，連曾任國小校長的長輩退休後都曾跟他說：「當初你說要種茶，我是等著看笑話！」因為總幹事平日照常在農會上班，只能靠<b>清晨五點多起床、下班後與週末各四小時</b>上山照顧。全園<b>完全不用除草劑</b>，全憑人工蹲在茶壟間拔草——連太太假日都得特地送上飲料點心，順便確認「先生有沒有中暑昏倒在茶園裡」。</p>
+        <ul>
+          <li><b>兩個品種與野地共存</b>：坡頂種的是<b>台茶 12 號（金萱）</b>，最下層則是較難照顧的<b>青心烏龍</b>；因為不噴除草劑，田埂間意外保住了<b>臺灣野百合</b>、原住民香料<b>馬告</b>、做草仔粿的<b>鼠麴草</b>與<b>野牽牛花</b>（這也是政大前校長曾鼓勵保留的原生物種）。今年六月夏茶幾乎全被<b>小綠葉蟬</b>啃光，他索性讓茶樹自然休養。</li>
+          <li><b>「出一張嘴」也得背 40 公斤上山</b>：一次施撒有機肥就得用掉 <b>600 公斤（約 55 包）</b>，總幹事背著 13 公斤施肥機加肥料重達 40 公斤來回穿梭，直呼未來得靠 60 公斤級的 Google 定位農用無人機才行！</li>
+          <li><b>只有十月初遇得到的風景</b>：茶葉修剪時須向下剪約兩公分並刻意「<b>留魚葉</b>」行光合作用，此時正值十月初冬茶萌芽期，大約再過 <b>20 天（10 月底至 11 月初）</b>、待一心二葉開展約七成才會正式採收——也多虧這場十月來訪，<b>國家地理雜誌</b>才於今年六月與月初兩度來拍攝，週二剛來過 60 位政大資管系學生，接下來還有金寶電子、資誠（PwC）與心路基金會五六十人要來共襄盛舉。</li>
+        </ul>
+      </div>
+      <div style="display:grid;gap:18px">
+        <figure class="fig">
+          <button data-ph="134841" aria-label="放大照片：深坑區農會總幹事開著農會藍色小貨車在山路迎接入園">
+            <img loading="lazy" src="img/134841.jpg" alt="農會總幹事站在彩繪深坑意象的藍色小貨車旁迎接剛下車的青年團員">
+          </button>
+          <figcaption><b>開貨車上山的帶路人</b>：總幹事從這輛藍色小貨車卸下斗笠與茶簍，親自帶大家走進他的「下班後基地」。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button data-ph="135004" aria-label="放大照片：總幹事在茶園間講解 1792 茶史與無除草劑管理">
+            <img loading="lazy" src="img/135004.jpg" alt="總幹事站在修剪整齊的茶壟前伸手介紹 1792 友善環境茶園歷史與周邊山勢">
+          </button>
+          <figcaption><b>離臺北最近的百年茶脈</b>：總幹事指著茶行，細數當年被笑不可能、如今帶動深坑多出四五場茶園的起心動念。</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="trio-asym">
+      <figure class="fig port">
+        <button data-ph="143429" aria-label="放大照片：戴上斗笠與竹編茶簍蹲在茶壟間體驗採茶">
+          <img loading="lazy" src="img/143429.jpg" alt="身穿藍色 T 大使上衣的參與者頭戴大紅花斗笠、腰掛竹編茶簍，在茶樹前微笑做出採茶手勢">
+        </button>
+        <figcaption><b>「不是擺拍，是真的擺拍！」</b>：十月初嫩芽才剛冒出、還不能真採，大家換上斗笠與茶簍在茶行間留下難得「大地主」身影。</figcaption>
+      </figure>
+      <div style="display:grid;gap:18px">
+        <figure class="fig">
+          <button data-ph="team_6711" aria-label="放大照片：眾人俯身細看總幹事示範修剪留下的魚葉與新芽（攝影團隊拍攝）">
+            <img loading="lazy" src="img/team_6711.jpg" alt="總幹事蹲在茶樹旁翻開葉片示範一心二葉與魚葉位置，學員圍攏仔細觀看（攝影團隊拍攝）">
+          </button>
+          <figcaption><b>近看「留魚葉」的門道（攝影團隊拍攝）</b>：修剪留下一片葉子行光合作用，旁邊才能長出飽滿的一心二葉。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button data-ph="143455" aria-label="放大照片：戴斗笠背茶簍的學員一字排開在茶園合影">
+            <img loading="lazy" src="img/143455.jpg" alt="一排戴著花布斗笠與背著竹簍的學員沿著茶壟步道走進陽光茶海">
+          </button>
+          <figcaption><b>茶壟裡的移動風景</b>：連空拍機也一起飛上藍天，記錄這群原本在都會念會計、資管與人發的青年踩進泥土的午後。</figcaption>
+        </figure>
+      </div>
+      <figure class="fig">
+        <button data-ph="team_6794" aria-label="放大照片：1792 友善環境茶園展開青年壯遊臺灣布條合影（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_6794.jpg" alt="全員戴著斗笠在翠綠茶園與青翠山巒前拉開青年壯遊臺灣布條大合照（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>山嵐裡的壯遊大合照（攝影團隊拍攝）</b>：身後整座山谷綠意把陽光托得透亮，總幹事也忍不住笑著舉起雙手比耶。</figcaption>
+      </figure>
+    </div>
+
+    <div class="tea-diy-box" aria-label="總幹事親授家庭簡易製茶法">
+      <div class="tea-diy-col">
+        <h4>祕訣一｜零機器做「白茶」（最適合植物殺手）</h4>
+        <p>若在野外路邊（非他人茶園）採回幾把野生嫩芽，完全不必買機器：只要薄薄鋪平、<b>放在室內陰涼處不動它，讓它自然風乾即可</b>（約三天後略微烘乾定型更佳）。白茶「<b>三年藥、七年寶</b>」，放著兩三年香氣還會自己轉變出清甜滋味！</p>
+      </div>
+      <div class="tea-diy-col">
+        <h4>祕訣二｜平底鍋也能做的「紅茶」</h4>
+        <p>採回茶菁先靜置萎凋 <b>17–24 小時</b>，摸起來略乾卻仍有水分、揉起來不會碎裂時再開始揉捻發酵，接著控溫約 <b>80°C 烘焙兩三個鐘頭</b>就能喝到溫潤紅湯；發酵時間拿捏愈精準，愈不會泡出苦澀感。</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- STOP 4: DARK ROAST TEA FACTORY BAND -->
+  <section class="roast-band" id="s4" aria-label="農產品推廣服務中心製茶廠與總幹事訪談">
+    <div class="kicker">
+      <span class="ch-no">STOP 04</span>
+      <span class="ch-time">15:08–15:45 · 深坑農產品推廣服務中心製茶廠 → 冷氣室訪談</span>
+      <span class="ch-badge o">從茶青到毛茶的五道關卡</span>
+    </div>
+    <h3>四、五斤茶青只做出一斤毛茶：走進深坑製茶廠與金寶 ESG 的現代化轉型</h3>
+    <div class="prose">
+      <p>離開陽光熾熱的茶園，大夥兒轉進深坑農特產推廣中心後方的製茶工廠。為了讓深坑復耕出來的兩千多斤茶青不必再外送他處代工，今年年底<b>金寶電子 ESG 計畫</b>也將贊助一套全新的現代化製茶設備進駐。總幹事一路從牆邊堆滿天花的竹編大圓篩（笳笠），沿著生產線一步步解開「<b>同一種茶樹，如何靠發酵與火候變成截然不同的茶</b>」：</p>
+    </div>
+
+    <div class="tea-pipe" aria-label="深坑製茶廠六道工序">
+      <div class="tea-step">
+        <small>STEP 01 · 熱風萎凋 &amp; 室內走水</small>
+        <h4>20–22°C 冷氣房與 60–70% 濕度</h4>
+        <p>茶菁進廠先經日光或熱風萎凋槽，再鋪上竹編<b>笳笠</b>推進冷氣房「走水」發酵 3–4 次；若遇 <b>400 臺斤</b>大批量，往往得做到隔天清晨五六點才能下鍋。</p>
+      </div>
+      <div class="tea-step o">
+        <small>STEP 02 · 浪菁機自動翻滾</small>
+        <h4>用 8 分鐘取代雙手徹夜浪菁</h4>
+        <p>走水完成後將茶葉全數倒進圓柱形竹編<b>浪菁機</b>，設定好時間（例如 <b>8 分鐘</b>）讓機器均勻滾動摩擦葉緣，激發出包種與烏龍的花香。</p>
+      </div>
+      <div class="tea-step">
+        <small>STEP 03 · 高溫炒菁（殺菁）</small>
+        <h4>220–280°C 滾筒 5–6 分鐘</h4>
+        <p>一鍋約 <b>15 斤茶青</b>，靠雙手觸摸柔軟度與聞青草氣消散判斷出鍋時機；鍋溫若失手偏低像「油炸」就會冒出青味。大約 <b>4–5 斤茶青</b>才能換得 <b>1 斤毛茶</b>。</p>
+      </div>
+      <div class="tea-step o">
+        <small>STEP 04 · 望月式揉捻機</small>
+        <h4>300–360 秒揉出茶汁與條索</h4>
+        <p>炒菁若過乾，一進揉捻機就容易斷碎；須趁葉身柔軟時揉壓 <b>5–6 分鐘</b>破壞葉表細胞，讓往後沖泡更容易釋出茶湯滋味。</p>
+      </div>
+      <div class="tea-step">
+        <small>STEP 05 · 乙式乾燥與烘焙</small>
+        <h4>80°C 初乾 → 60–80°C 烘兩小時</h4>
+        <p>先在「<b>乙式乾燥機</b>」層層拉板鋪開初乾（未來將引進要價四五十萬、一次可自動走料 200 斤的新機），再進 12 層烘焙箱烘 <b>120–150 分鐘</b>徹底除水防霉。</p>
+      </div>
+      <div class="tea-step o">
+        <small>STEP 06 · 電腦色選分級</small>
+        <h4>「電腦嘛會揀茶葉」與家政班茶末</h4>
+        <p>毛茶送交電腦色選機分出精緻<b>比賽茶</b>、<b>枝頭</b>、<b>茶梗</b>與<b>茶末</b>；篩下的茶末毫不浪費，全交給農會家政班做成<b>茶餅乾、茶蛋糕、茶凍與手搖飲</b>！</p>
+      </div>
+    </div>
+
+    <div class="duo" style="margin-bottom:20px">
+      <figure class="fig port">
+        <button data-ph="151044" aria-label="放大照片：總幹事手持竹編萎凋笳笠站在層架旁">
+          <img loading="lazy" src="img/151044.jpg" alt="總幹事站在擺滿數十個竹編大圓篩的層架旁，單手拿著其中一只解說室內萎凋">
+        </button>
+        <figcaption><b>層架上的竹編笳笠</b>：走水階段要一篩篩薄鋪進冷氣房，控制濕度在 60–70% 之間。</figcaption>
+      </figure>
+      <div style="display:grid;gap:18px">
+        <figure class="fig">
+          <button data-ph="151136" aria-label="放大照片：總幹事指著炒菁滾筒與竹編浪菁機">
+            <img loading="lazy" src="img/151136.jpg" alt="總幹事在製茶廠內介紹不鏽鋼炒菁滾筒與一旁的竹編浪菁機">
+          </button>
+          <figcaption><b>浪菁與炒菁的雙機接力</b>：先讓竹筒翻滾走香，再進 220–280°C 滾筒定格發酵。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button data-ph="151543" aria-label="放大照片：總幹事掀開乙式乾燥機布簾示範第一次乾燥">
+            <img loading="lazy" src="img/151543.jpg" alt="總幹事掀開標示第一次乾燥的乙式乾燥機布簾，向學員展示內部層架">
+          </button>
+          <figcaption><b>乙式乾燥機的「第一次乾燥」</b>：拉開白色布罩，裡頭正是一層層靠熱風烘乾毛茶的活動抽屜。</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="trio">
+      <figure class="fig">
+        <button data-ph="151704" aria-label="放大照片：總幹事在烘焙乾燥機控制面板前解說溫度控制">
+          <img loading="lazy" src="img/151704.jpg" alt="總幹事指著十二層金屬烘焙機上方的溫控與計時面板">
+        </button>
+        <figcaption><b>最後把關的 12 層烘焙箱</b>：60–80°C 慢慢烘上兩個多鐘頭，才不會發霉走味。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="152345" aria-label="放大照片：農會製茶廠生產線全覽">
+          <img loading="lazy" src="img/152345.jpg" alt="陽光透進製茶廠窗戶，由左至右排列著炒菁機、浪菁機、揉捻機與第一次乾燥機">
+        </button>
+        <figcaption><b>一整條靜候冬茶的產線</b>：雖然十月初機器還沒開火，站進廠房已能想像滿屋茶香。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="152622" aria-label="放大照片：在冷氣會議室與總幹事進行青年訪談 QA">
+          <img loading="lazy" src="img/152622.jpg" alt="兩側擺滿竹編茶篩的冷氣室內，青年夥伴圍著長桌訪問總幹事並同步拍攝記錄">
+        </button>
+        <figcaption><b>竹篩包圍下的深度訪談</b>：移入冷氣房，青年夥伴接著追問國際賽事與混充茶把關。</figcaption>
+      </figure>
+    </div>
+
+    <div class="callout" style="margin-top:20px;background:rgba(255,255,255,.07);border-left-color:#e59c66;color:#eef2ef">
+      <b style="color:#f0b689">冷氣室訪談直擊：為什麼外銷歐盟比賣去中、日更難？</b>面對手搖飲與高山茶市場常見「<b>越南茶 8：臺灣茶 2</b>」的混充亂象（一公斤一兩百元的進口茶混裝成兩三千元高山茶），總幹事點出如今<b>茶葉 DNA 產地鑑別</b>已能精準抓出真偽；而談到藥殘檢驗，不僅外銷中國曾因特定成分退貨、今年坪林冬茶比賽更明文禁用，<b>歐盟</b>甚至嚴格到即使符合臺灣安全容許值，只要檢出 0.00 幾微克就不予放行！即便如此，臺灣茶仍積極走向日本與新加坡「<b>南洋茶葉節</b>」等國際競賽舞臺，而深坑青年壯遊要帶給大家的，正是讓青年親眼看到茶如何長出來、做出來，進而願意支持在地好茶。
+    </div>
+  </section>
+
+  <!-- STOP 5 -->
+  <article class="chapter" id="s5" style="border-bottom:none">
+    <div class="kicker">
+      <span class="ch-no">STOP 05</span>
+      <span class="ch-time">15:45–16:38 · 阿柔洋 27 號四健會教室（農產品推廣服務中心）</span>
+      <span class="ch-badge o">90°C 鹽滷手工豆腐</span>
+    </div>
+    <h3>從「站上椅子做 CPR 壓豆腐」到掀開紗布大笑開獎：阿柔洋 27 號的壓軸豆香</h3>
+    <div class="prose">
+      <p>下午三點四十五分，一行人走進門口彩繪著四葉草「<b>4H（四健會）</b>」與深坑四寶娃娃的<b>阿柔洋 27 號深坑區農會推廣中心</b>。長木桌上早已擺好卡式爐、不鏽鋼鍋、電子測溫探針與綠色瀝水盆——這場壓軸手作不使用石膏，而是採用海水曬鹽後的副產品「<b>鹽滷（Nigari）</b>」。</p>
+      <p>講師特別替大家破除迷思：鹽滷雖然來自海水，但食鹽已經被提煉走了，所以<b>鹽滷本身並不是鹹的</b>，裡頭留下的是豐富天然微量元素（日本料理除了點豆腐，也常滴進幾滴提味）。接著全場分組開火，在「蒸蛋到底要不要拌、咖哩飯要不要拌」的笑鬧聲中，一步步完成這場只有親手做才會記得的工藝：</p>
+    </div>
+
+    <div class="recipe-board" aria-label="深坑鹽滷手工豆腐五步驟">
+      <div class="recipe-step">
+        <small>STEP 01 · 煮漿控溫</small>
+        <h4>持續攪拌煮至 90°C</h4>
+        <p>卡式爐邊煮邊攪避免鍋底燒焦，拿探針看著溫度計數字一路跳升至 <b>90°C</b> 立即關火。</p>
+      </div>
+      <div class="recipe-step">
+        <small>STEP 02 · 備妥鹽滷</small>
+        <h4>5g 鹽滷＋100cc 冷開水</h4>
+        <p>先把一包 <b>5 公克</b>白色鹽滷粉末倒進 <b>100cc 冷開水</b>裡充分攪勻備用。</p>
+      </div>
+      <div class="recipe-step">
+        <small>STEP 03 · 點漿凝結</small>
+        <h4>優雅繞圈＋四圈上撈</h4>
+        <p>鹽滷繞鍋緩緩淋下，湯匙沿鍋緣<b>大圈轉四圈</b>再由下往上撈進中央，靜置 <b>10 分鐘</b>成豆花。</p>
+      </div>
+      <div class="recipe-step">
+        <small>STEP 04 · 入模重壓</small>
+        <h4>墊高兩木棍＋菱形紗布</h4>
+        <p>孔洞木盒墊在兩根木棍上利於排水，煮過消毒的濕紗布<b>菱形斜鋪</b>四角等長，舀入豆花後對角包緊。</p>
+      </div>
+      <div class="recipe-step">
+        <small>STEP 05 · 上椅開獎</small>
+        <h4>全身下壓後掀布試吃</h4>
+        <p>為了壓出多餘水分，學員乾脆<b>踩上椅子打直雙臂</b>以體重垂直下壓；倒扣翻面歡呼後再掀開紗布開吃！</p>
+      </div>
+    </div>
+
+    <div class="duo">
+      <figure class="fig">
+        <button data-ph="154541" aria-label="放大照片：桌上的鹽滷手工豆腐 DIY 工具與模具">
+          <img loading="lazy" src="img/154541.jpg" alt="綠色盆子內擺著兩組方形有孔木製豆腐模、木棍與加高框，一旁備有卡式爐與冷開水">
+        </button>
+        <figcaption><b>開工前的豆腐工坊桌面</b>：兩根墊高排水木棍、有孔木模與加高框已排好，等著迎接 90°C 熱豆漿。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="team_6991" aria-label="放大照片：學員將鹽滷水繞圈倒入 90 度熱豆漿（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_6991.jpg" alt="青年夥伴手持玻璃杯將溶好的鹽滷水繞圈緩緩倒入冒煙豆漿鍋中，隊友拿手機近距離記錄（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>最關鍵的「繞圈點滷」瞬間（攝影團隊拍攝）</b>：90°C 關火後繞圈淋下鹽滷，全組屏氣凝神看著豆漿慢慢凝出花紋。</figcaption>
+      </figure>
+    </div>
+
+    <div class="trio-asym">
+      <figure class="fig port">
+        <button data-ph="team_7081" aria-label="放大照片：把凝結豆花舀進鋪好紗布的木模並緊壓（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_7081.jpg" alt="兩位學員合作將白色豆花舀進綠色瀝水盆內的木模紗布裡（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>舀進木模與加壓（攝影團隊拍攝）</b>：後來還輪流踏上椅子，用「CPR 節奏」把豆花壓成扎實豆腐。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="161541" aria-label="放大照片：掀開紗布後剛壓成形的手工鹽滷豆腐與素蠔油">
+          <img loading="lazy" src="img/161541.jpg" alt="紫色布巾上放著一塊帶著布紋的方形白豆腐，旁有橘色托盤裝著素蠔油與小碟">
+        </button>
+        <figcaption><b>「掀開紗布才是真的！」</b>：第一輪倒扣時全組歡呼「像豆腐了！」，下秒才發現外面還包著一層紗布，掀開後布紋漂亮到捨不得切。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="162356" aria-label="放大照片：現切品嚐溫熱扎實的原味手工豆腐">
+          <img loading="lazy" src="img/162356.jpg" alt="白色紙盤上放著現切的一厚塊溫熱手工鹽滷豆腐，表面細緻紮實">
+        </button>
+        <figcaption><b>剛出爐的溫熱原味</b>：先吃一口純豆香，再沾一點素蠔油或辣椒——在場有人笑說小時候早餐真的就是提碗去豆腐店買熱豆腐淋醬油。</figcaption>
+      </figure>
+    </div>
+
+    <div class="trio">
+      <figure class="fig">
+        <button data-ph="team_7154" aria-label="放大照片：四人小組端起親手壓好的豆腐磚合影（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_7154.jpg" alt="四位 T 大使學員在木桌前手捧剛做好的方形鹽滷豆腐微笑合影（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>這組的豆腐沒散掉！（攝影團隊拍攝）</b>：經過十分鐘靜置與全員用力壓水，切面厚實不碎，成就感寫在臉上。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="163833" aria-label="放大照片：阿柔洋 27 號深坑區農會推廣中心四健會門面">
+          <img loading="lazy" src="img/163833.jpg" alt="阿柔洋 27 號深坑區農會四健會木門外觀，門楣繪有幸運草與深坑四寶卡通圖案，門外擺著竹製茶篩架">
+        </button>
+        <figcaption><b>阿柔洋 27 號的四健會教室</b>：門楣上畫著四健會（4H）幸運草與黑豬、茶葉、豆腐、竹筍四寶，門口還晾著竹製茶篩。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="team_7177" aria-label="放大照片：活動結束前在四健會教室的大合照（攝影團隊拍攝）">
+          <img loading="lazy" src="img/team_7177.jpg" alt="全部參與青年、工作人員與導覽夥伴在四健會木桌間開心比手勢大合照（攝影團隊拍攝）">
+        </button>
+        <figcaption><b>滿腹豆香的 16:37 賦歸（攝影團隊拍攝）</b>：把剩下的最後兩塊手工豆腐分食完畢，眾人依依不捨搭車返回臺北車站。</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <!-- AFTERWORD -->
+  <section class="afterword" aria-label="走讀後記">
+    <div class="afterword-head">
+      <h2>走讀後記：老街賣的是氣味，山坡與工坊留下的是時間</h2>
+      <p>從老街紅磚底下的古井與渡船頭，到總幹事清晨五點獨自拔草的茶山，這四個小時把「深坑只有臭豆腐」的刻板印象徹底翻開。</p>
+    </div>
+    <div class="af-grid">
+      <article class="af-card">
+        <h3>要來才聽得到：比課本早近 30 年的 1792 茶史</h3>
+        <p>走進老街大多只看到豆腐店，直到爬上阿柔洋山坡，才聽見總幹事從《臺灣總督府公文類纂》挖出的三份 1792 年茶契，以及清代深坑石碇逾三千茶戶順景美溪出海的真實分量。</p>
+      </article>
+      <article class="af-card">
+        <h3>唯一：平日與在地的「雙重後場通行證」</h3>
+        <p>不管是昔日派出所辦公桌底下的古井、平時不開放的製茶廠五道機具，還是四健會教室裡的鹽滷鍋爐，都不是買張老街門票就能走進的現場。</p>
+      </article>
+      <article class="af-card">
+        <h3>稍縱即逝的冬茶前夕與溫熱鹽滷豆腐</h3>
+        <p>再晚二十天來，茶樹已成片採收；再晚五分鐘切，豆腐早已冷卻失去熱氣。這一天恰好踩在秋芽初萌、90°C 豆漿剛點出花紋的那個下午。</p>
+      </article>
+      <article class="af-card">
+        <h3>上午礦光、下午豆香的 10/03 全日拼圖</h3>
+        <p>從早上<a href="../jingtong/index.html">菁桐《礦男的媳婦》與永續環保天燈</a>，到下午深坑 1792 茶園與鹽滷豆腐 DIY，一整天用雙腳把臺北東側兩座山城的百年物產與現代數位視野連成一線。</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>2025/10/03 參加社團法人中華民國全國中小企業總會「10/03 礦光豆香・數位解鎖壯遊」下午場（新北市深坑區農會／新北深坑青年壯遊點營運）走讀筆記・照片除標註「攝影團隊拍攝」外皆為現場自行拍攝</span>
+  <a href="#top">回到頁首 ↑</a>
+</footer>
+<nav class="yr-pn" aria-label="其他走讀"><a href="../taoyuan/index.html"><small>‹ 較新的一場・2025/10/16</small>桃園車站遺跡大解密</a><a class="nx" href="../jingtong/index.html"><small>較早的一場・2025/10/03 ›</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  const btns=[...document.querySelectorAll('main button[data-ph], .almanac-hero button[data-ph]')];
+  const items=btns.map((b,idx)=>{
+    const img=b.querySelector('img');
+    const fig=b.closest('figure');
+    const cap=fig?fig.querySelector('figcaption').textContent:img.alt;
+    b.dataset.idx=idx;
+    return {src:img.getAttribute('src'),alt:img.alt,cap};
+  });
+  const lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+  let cur=0;
+  const show=i=>{
+    cur=(i+items.length)%items.length;
+    const x=items[cur];
+    im.src=x.src;
+    im.alt=x.alt;
+    cp.textContent=`${x.cap}　（${cur+1}/${items.length}）`;
+  };
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('button[data-ph]');
+    if(b){show(+b.dataset.idx);lb.classList.add('on');document.getElementById('lbx').focus();}
+  });
+  document.getElementById('lbp').onclick=()=>show(cur-1);
+  document.getElementById('lbn').onclick=()=>show(cur+1);
+  const close=()=>lb.classList.remove('on');
+  document.getElementById('lbx').onclick=close;
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(cur-1);
+    if(e.key==='ArrowRight')show(cur+1);
+  });
+}
+</script>
+</body>
+</html>
