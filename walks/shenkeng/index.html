@@ -39,34 +39,21 @@ a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 p b,p strong,li b,li strong,.prose b,.prose strong,.callout b,.ledger-item b,.recipe-step b,.tea-step b{color:var(--accent);font-weight:700}
 
-/* Sunlit Editorial Almanac Cover */
-.almanac-hero{
-  background:
-    radial-gradient(circle at 8% 15%,rgba(27,99,75,.09),transparent 45%),
-    radial-gradient(circle at 92% 85%,rgba(164,84,32,.09),transparent 44%),
-    var(--paper);
-  border-bottom:1px solid var(--line);
-  padding:clamp(28px,4.5vw,52px) max(4vw,18px) clamp(24px,3.8vw,40px);
-}
-.ah-in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4vw,44px);align-items:center}
-.ah-eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ochre);font-weight:700;margin-bottom:10px}
-.ah-eyebrow::before{content:"";width:22px;height:2px;background:var(--ochre)}
-.ah-copy h1{font-size:clamp(30px,4.6vw,48px);line-height:1.15;font-weight:800;color:var(--ink)}
-.ah-copy h1 span{display:block;font-size:clamp(18px,2.5vw,25px);font-weight:600;color:var(--accent);margin-top:8px}
-.ah-lead{margin:16px 0 0;font-size:16px;line-height:1.78;color:var(--mute)}
-.ah-route{margin-top:20px;display:flex;flex-wrap:wrap;gap:8px}
-.ah-chip{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:var(--bg);border:1px solid var(--line);font-size:13.2px;color:var(--ink)}
-.ah-chip i{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:var(--accent);color:#fff}
-.ah-chip.o i{background:var(--ochre)}
-.ah-chip.r i{background:var(--river)}
-
-.ah-visual{display:grid;gap:12px}
-.ah-main-fig{position:relative}
-.ah-stamp{position:absolute;top:12px;left:12px;z-index:2;background:rgba(20,28,24,.82);backdrop-filter:blur(6px);color:#dff3ea;border:1px solid rgba(111,201,168,.45);padding:4px 10px;border-radius:4px;font-size:11.5px;letter-spacing:.11em;font-weight:700;pointer-events:none}
-.ah-subrow{display:grid;grid-template-columns:1.15fr .85fr;gap:12px;align-items:stretch}
-.ah-quote-box{background:var(--tint-tea);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;justify-content:center}
-.ah-quote-box small{font-size:11.5px;font-weight:700;letter-spacing:.09em;color:var(--accent);margin-bottom:4px}
-.ah-quote-box p{margin:0;font-size:14px;line-height:1.62;color:var(--ink)}
+/* Hero (Full-bleed banner inspired by dangchan1006) */
+.hero{position:relative;min-height:clamp(420px,64vh,620px);display:flex;align-items:flex-end;background:#16201c;color:#f6f4ee;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;filter:saturate(.98)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,18,.18) 0%,rgba(14,22,18,.58) 50%,rgba(12,18,15,.94) 100%)}
+.hero-in{position:relative;z-index:1;width:100%;max-width:1120px;margin:0 auto;padding:48px max(4vw,18px) 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#a9e5cf;font-weight:700;margin-bottom:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:#6fc9a8}
+.hero h1{font-size:clamp(32px,5.4vw,52px);line-height:1.12;font-weight:800;letter-spacing:.01em;color:#fff}
+.hero h1 span{display:block;font-size:clamp(20px,3vw,31px);font-weight:600;color:#d6ebe2;margin-top:7px}
+.hero-sub{margin:14px 0 0;max-width:66ch;font-size:16.5px;line-height:1.74;color:rgba(246,244,238,.92)}
+.hero-route{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.hero-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 12px;border-radius:999px;background:rgba(16,24,20,.65);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.22);font-size:13px;color:#f6f4ee}
+.hero-chip i{font-style:normal;font-size:11px;font-weight:700;padding:1px 7px;border-radius:999px;background:#267c5f;color:#fff}
+.hero-chip.o i{background:#b86128}
+.hero-chip.r i{background:#2d6580}
 
 /* 4-Cell Spec Band */
 .spec-band{background:var(--roast);color:#e4ece8;border-bottom:3px solid var(--accent)}
@@ -230,12 +217,11 @@ footer{max-width:1120px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
 #lb button:hover{background:#333}
 
 @media(max-width:960px){
-  .ah-in,.spec-in,.intro-grid,.split,.split.rev,.af-grid,.tea-diy-box{grid-template-columns:1fr;gap:20px}
+  .spec-in,.intro-grid,.split,.split.rev,.af-grid,.tea-diy-box{grid-template-columns:1fr;gap:20px}
   .spec-cell{border-right:none;border-bottom:1px solid rgba(255,255,255,.1)}
   .spec-cell:last-child{border-bottom:none}
   .decoder-grid,.tea-pipe,.trio,.trio-asym,.duo{grid-template-columns:1fr}
   .tea-chronicle,.recipe-board{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .ah-subrow{grid-template-columns:1fr}
   .fig.port img{aspect-ratio:4/3}
 }
 @media(max-width:560px){
@@ -250,42 +236,17 @@ footer{max-width:1120px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
 <body>
 <aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・87 場</p></div><ul><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html" aria-current="page"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html" aria-current="page"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></details><span>2025/10/03</span></div>
 
-<header class="almanac-hero" id="top">
-  <div class="ah-in">
-    <div class="ah-copy">
-      <div class="ah-eyebrow">FIELD NOTES · 2025.10.03 FRIDAY AFTERNOON</div>
-      <h1>豆香・數位解鎖壯遊<span>從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</span></h1>
-      <p class="ah-lead">上午才剛在平溪菁桐讀完礦業聚落與永續天燈，中午搭上專車不過半小時，十月的太陽便把一行人帶進新北深坑。先躲進老街「深坑廳」咖啡聽懂百年前的廳制與景美溪渡船頭，午後再由深坑區農會總幹事開著小貨車帶路上山，走進比《臺灣通史》記載更早的 1792 友善環境茶園，最後進推廣中心看五道製茶機具、踩上椅子把滾燙豆漿與鹽滷壓成一塊溫熱豆腐。</p>
-      <div class="ah-route">
-        <span class="ah-chip"><i>12:30</i>深坑廳・老街渡船頭</span>
-        <span class="ah-chip o"><i>13:30</i>1792 友善環境茶園</span>
-        <span class="ah-chip r"><i>15:08</i>農特產推廣中心製茶廠</span>
-        <span class="ah-chip o"><i>15:45</i>四健會鹽滷豆腐 DIY</span>
-      </div>
-    </div>
-
-    <div class="ah-visual">
-      <div class="ah-main-fig">
-        <span class="ah-stamp">NEW TAIPEI · SHENKENG</span>
-        <figure class="fig">
-          <button data-ph="135503" aria-label="放大照片：1792 友善環境茶園陽光下的層層茶壟與山巒">
-            <img src="img/135503.jpg" alt="藍天白雲下整齊排列在深坑山坡上的 1792 友善環境茶園茶壟與灌溉水塔">
-          </button>
-          <figcaption><b>藏在山腰的 1792 茶史</b>：這片由深坑區農會總幹事親自開墾的兩千餘坪茶園，就隱身在離臺北不遠的阿柔洋山麓。</figcaption>
-        </figure>
-      </div>
-      <div class="ah-subrow">
-        <figure class="fig">
-          <button data-ph="team_6612" aria-label="放大照片：從紅磚拱廊望向深坑廳咖啡（攝影團隊拍攝）">
-            <img loading="lazy" src="img/team_6612.jpg" alt="紅磚老街拱門框住修復完工的深坑廳紅磚建築與屋頂山牆（攝影團隊拍攝）">
-          </button>
-          <figcaption><b>紅磚框裡的深坑廳（攝影團隊拍攝）</b>：昔日警察局辦公桌下還藏著古井，如今成為走讀第一站。</figcaption>
-        </figure>
-        <div class="ah-quote-box">
-          <small>10/03 全日雙城接力</small>
-          <p>上午場在<a href="../jingtong/index.html">菁桐體驗《礦男的媳婦》與永續天燈</a>，午後轉入深坑，把「<b>茶香導覽 × 農特產手作體驗</b>」走成一條從地景到餐桌的壯遊路線。</p>
-        </div>
-      </div>
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/135503.jpg" alt="藍天白雲下整齊排列在深坑山坡上的 1792 友善環境茶園茶壟與灌溉水塔">
+  <div class="hero-in">
+    <div class="eyebrow">FIELD NOTES · 2025.10.03 FRIDAY AFTERNOON</div>
+    <h1>豆香・數位解鎖壯遊<span>從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</span></h1>
+    <p class="hero-sub">上午剛在菁桐讀完礦業聚落與永續天燈，中午搭上專車不過半小時，十月的太陽便把一行人帶進新北深坑。先躲進老街「深坑廳」咖啡聽懂百年前的廳制與景美溪渡船頭，午後再由深坑區農會總幹事開著藍色貨車帶路上山，走進比《臺灣通史》記載更早的 1792 友善環境茶園，最後進推廣中心看五道製茶機具、踩上椅子把滾燙豆漿與鹽滷壓成一塊溫熱豆腐。</p>
+    <div class="hero-route">
+      <span class="hero-chip"><i>12:30</i>深坑廳・老街渡船頭</span>
+      <span class="hero-chip o"><i>13:30</i>1792 友善環境茶園</span>
+      <span class="hero-chip r"><i>15:08</i>農特產推廣中心製茶廠</span>
+      <span class="hero-chip o"><i>15:45</i>四健會鹽滷豆腐 DIY</span>
     </div>
   </div>
 </header>
@@ -388,12 +349,20 @@ footer{max-width:1120px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <li><b>家家戶戶有碼頭的「後門樓梯」</b>：老師特意領大家轉進老街背側——原來每間深坑老街店家的後方，都有一道通往低處的<b>階梯</b>！早期通往景美溪渡船頭僅有街頭與街尾兩條路，店家乾脆直接從後門搬貨上樓，「<b>後面進貨、前面賣</b>」，也難怪老深坑人常說當年老街店家個個富裕。</li>
         </ul>
       </div>
-      <figure class="fig">
-        <button data-ph="124800" aria-label="放大照片：導覽老師在深坑廳紅磚牆與歷史解說牌前講解">
-          <img loading="lazy" src="img/124800.jpg" alt="戴鴨舌帽的深坑在地導覽老師站在深坑廳紅磚牆與透明解說牌旁比劃講解">
-        </button>
-        <figcaption><b>深坑廳紅磚牆前開講</b>：這座 1901 年曾統管大文山七區的「深坑廳」，於近年重新整修完工，成為走讀最佳起點。</figcaption>
-      </figure>
+      <div style="display:grid;gap:18px">
+        <figure class="fig">
+          <button data-ph="team_6612" aria-label="放大照片：從紅磚拱廊望向深坑廳咖啡（攝影團隊拍攝）">
+            <img loading="lazy" src="img/team_6612.jpg" alt="紅磚老街拱門框住修復完工的深坑廳紅磚建築與屋頂山牆（攝影團隊拍攝）">
+          </button>
+          <figcaption><b>紅磚框裡的深坑廳（攝影團隊拍攝）</b>：昔日警察局辦公桌下還藏著古井，如今成為走讀第一站。</figcaption>
+        </figure>
+        <figure class="fig">
+          <button data-ph="124800" aria-label="放大照片：導覽老師在深坑廳紅磚牆與歷史解說牌前講解">
+            <img loading="lazy" src="img/124800.jpg" alt="戴鴨舌帽的深坑在地導覽老師站在深坑廳紅磚牆與透明解說牌旁比劃講解">
+          </button>
+          <figcaption><b>深坑廳紅磚牆前開講</b>：這座 1901 年曾統管大文山七區的「深坑廳」，於近年重新整修完工，成為走讀最佳起點。</figcaption>
+        </figure>
+      </div>
     </div>
 
     <div class="decoder-grid" aria-label="深坑老街三個空間密碼">
@@ -482,12 +451,20 @@ footer{max-width:1120px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
     </div>
     <h3>開著農會小貨車上山：在 1792 茶園聽「清晨五點拔草」的復耕故事</h3>
 
-    <figure class="fig wide" style="margin:14px 0 22px">
-      <button data-ph="142353" aria-label="放大照片：深坑 1792 友善環境茶園遠眺群山全景">
-        <img loading="lazy" src="img/142353.jpg" alt="整齊修剪的茶樹沿山坡鋪展至藍天與群山，青翠茶壟延伸向遠方山嵐">
-      </button>
-      <figcaption><b>兩千多坪山坡上的綠色年輪</b>：2020 年整地半個多月才從雜木荒坡種起，如今已是深坑規模最大的復耕茶園。</figcaption>
-    </figure>
+    <div class="duo" style="margin:14px 0 22px">
+      <figure class="fig">
+        <button data-ph="135503" aria-label="放大照片：深坑 1792 友善環境茶園陽光全景">
+          <img loading="lazy" src="img/135503.jpg" alt="整齊修剪的茶樹沿山坡鋪展至藍天與遠山，右側可見農會設置的白色灌溉水塔">
+        </button>
+        <figcaption><b>兩千多坪山坡上的綠色年輪</b>：2020 年整地半個多月才從雜木荒坡種起，如今已是深坑規模最大的復耕茶園。</figcaption>
+      </figure>
+      <figure class="fig">
+        <button data-ph="142353" aria-label="放大照片：深坑 1792 友善環境茶園遠眺群山全景">
+          <img loading="lazy" src="img/142353.jpg" alt="整齊修剪的茶樹沿山坡鋪展至藍天與群山，青翠茶壟延伸向遠方山嵐">
+        </button>
+        <figcaption><b>遠眺南港與石碇山稜</b>：山坡旁正是串起政大、草湳與石碇的「指南茶路」，難得在離臺北這麼近的山頭看見整片茶海。</figcaption>
+      </figure>
+    </div>
 
     <div class="tea-chronicle" aria-label="深坑茶業四百年關鍵年份">
       <div class="tc-node">
@@ -817,7 +794,7 @@ footer{max-width:1120px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
 
 <script>
 {
-  const btns=[...document.querySelectorAll('main button[data-ph], .almanac-hero button[data-ph]')];
+  const btns=[...document.querySelectorAll('main button[data-ph]')];
   const items=btns.map((b,idx)=>{
     const img=b.querySelector('img');
     const fig=b.closest('figure');
