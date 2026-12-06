@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡（2026/12/05 上午場）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 以公民法制手冊與街頭田野對照的筆記視角，記錄這場「把室內講座搬到街頭」的兩小時走讀
+   IDEA: 分割式憲政檔案封面＋「簡章路線 vs. 實走實況」雙軌對照帶＋主文與右側隨行邊欄雙欄排＋壓軸現場心得與手冊地圖重逢
+   PICTURE: 右側半幅英雄照（冬日陽光下的臺大徐州路校區集合現場），內文精選 14 張現地關鍵照片配簡潔點睛圖說
+   COLOUR and TYPE: 檔案微紫白 #f7f5f8、憲政靛紫 #5b348c（關鍵詞主色）、倡議玫紅 #c23b5a、法制青 #1f6f78；Noto Serif TC + Noto Sans TC
+   LAYOUT: Split Hero → 6 站虛實對照條 → 主文雙欄（主敘事＋右側隨行資訊欄）→ 後記心得專區（含手冊母校地圖彩蛋）→ Lightbox */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f7f5f8,#111218);
+  --paper:light-dark(#ffffff,#191b24);
+  --ink:light-dark(#1c1a24,#edeaf4);
+  --mute:light-dark(#5f5c6b,#a4a0b2);
+  --acc:light-dark(#5b348c,#b897ea);
+  --acc-soft:light-dark(#efe9f8,#271f38);
+  --rose:light-dark(#b83254,#ef87a1);
+  --rose-soft:light-dark(#fceef2,#321b24);
+  --teal:light-dark(#1c6a73,#7bc9d2);
+  --teal-soft:light-dark(#e7f4f5,#17292c);
+  --line:light-dark(#e1dce8,#2b2c38);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+b,strong{color:var(--acc);font-weight:700}
+
+/* Split Architectural Hero */
+.hero{background:#1b1526;color:#f5f2fa;border-bottom:1px solid rgba(255,255,255,.08)}
+.hero-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.05fr 1.1fr;align-items:stretch}
+.hero-copy{padding:clamp(28px,4.6vw,52px) max(3.5vw,20px);display:flex;flex-direction:column;justify-content:center;gap:14px}
+.series-pill{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;padding:4px 12px;border-radius:999px;background:rgba(184,151,234,.16);border:1px solid rgba(184,151,234,.38);color:#dec9ff;font-size:12.5px;font-weight:700;letter-spacing:.05em}
+.hero h1{font-size:clamp(28px,4vw,44px);line-height:1.18;font-weight:800;color:#fff}
+.hero h1 span{display:block;font-size:clamp(18px,2.2vw,24px);font-weight:600;color:#d6c7ee;margin-top:8px}
+.hero-lead{margin:0;font-size:15.5px;line-height:1.75;color:rgba(245,242,250,.88);max-width:52ch}
+.dossier-grid{margin-top:6px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.14);font-size:13.5px;color:rgba(245,242,250,.88)}
+.dossier-grid div b{display:block;color:#c9b0f2;font-size:11.5px;letter-spacing:.08em;margin-bottom:2px}
+.dossier-grid a{color:#f5f2fa;text-underline-offset:3px}
+.hero-photo{position:relative;min-height:320px;overflow:hidden;background:#120e1a}
+.hero-photo button{all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block;transition:transform .45s ease}
+.hero-photo button:hover img{transform:scale(1.03)}
+.hero-photo .cap-tag{position:absolute;right:14px;bottom:14px;left:14px;background:rgba(17,13,26,.78);backdrop-filter:blur(6px);color:#f3effa;font-size:13px;line-height:1.5;padding:9px 13px;border-radius:8px;border:1px solid rgba(255,255,255,.14)}
+.hero-photo .cap-tag b{color:#dec9ff}
+
+/* Restrained 6-band Spectrum Hairline */
+.spectrum{display:grid;grid-template-columns:repeat(6,1fr);height:5px}
+.spectrum i:nth-child(1){background:#d94848}
+.spectrum i:nth-child(2){background:#e27c32}
+.spectrum i:nth-child(3){background:#d9b226}
+.spectrum i:nth-child(4){background:#3c8d5c}
+.spectrum i:nth-child(5){background:#2d6eb5}
+.spectrum i:nth-child(6){background:#653f99}
+
+/* Planned vs Actual Route Comparison Strip */
+.route-band{background:var(--paper);border-bottom:1px solid var(--line)}
+.route-in{max-width:1180px;margin:0 auto;padding:18px max(3.5vw,18px)}
+.route-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;margin-bottom:12px}
+.route-head h2{font-size:16px;font-weight:800;letter-spacing:.03em;color:var(--acc)}
+.route-head span{font-size:13px;color:var(--mute)}
+.route-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.r-node{display:block;text-decoration:none;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 11px;transition:border-color .18s,transform .18s}
+.r-node:hover{border-color:var(--acc);transform:translateY(-2px)}
+.r-top{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px}
+.r-code{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--acc);color:#fff;font:700 12px "Noto Sans TC",sans-serif}
+.r-state{font-size:11px;font-weight:700;padding:1px 6px;border-radius:4px}
+.r-state.real{background:var(--teal-soft);color:var(--teal)}
+.r-state.skip{background:var(--rose-soft);color:var(--rose)}
+.r-node strong{display:block;font-size:14px;color:var(--ink);line-height:1.35}
+.r-node small{display:block;font-size:12px;color:var(--mute);margin-top:3px;line-height:1.45}
+
+/* Main Workspace: Narrative + Sticky Right Rail */
+.wrap{max-width:1180px;margin:0 auto;padding:28px max(3.5vw,18px) 48px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;align-items:start}
+
+/* Intro Manifesto Box */
+.manifesto{background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:0 12px 12px 0;padding:20px 24px;margin-bottom:28px}
+.manifesto-kicker{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--acc);margin-bottom:6px}
+.manifesto h2{font-size:clamp(20px,2.5vw,25px);line-height:1.35;margin-bottom:10px}
+.manifesto p{margin:.6em 0;font-size:15.5px;line-height:1.78}
+.stat-row{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--mute)}
+.stat-row span b{font-family:"Noto Serif TC",serif;font-size:17px;color:var(--rose);margin-right:4px}
+
+/* Chapter Cards */
+.chapter{padding:28px 0;border-bottom:1px solid var(--line)}
+.chapter:last-of-type{border-bottom:none}
+.ch-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.ch-num{font:800 13px "Noto Serif TC",serif;color:#fff;background:var(--acc);padding:2px 10px;border-radius:999px}
+.ch-time{font-size:13.5px;font-weight:700;color:var(--teal)}
+.ch-place{font-size:13.5px;color:var(--mute)}
+.ch-tag{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--rose-soft);color:var(--rose)}
+.chapter h3{font-size:clamp(21px,2.8vw,27px);line-height:1.32;margin-bottom:12px}
+.chapter p{margin:.75em 0;font-size:16.2px}
+.chapter ul{margin:12px 0;padding-left:1.25em}
+.chapter li{margin:.45em 0}
+.chapter li::marker{color:var(--acc)}
+
+/* Callout & Law Pill Boxes */
+.law-box{margin:16px 0;padding:14px 16px;background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 10px 10px 0;font-size:15px;line-height:1.72}
+.law-box b{color:var(--teal)}
+.uniq-box{margin:16px 0;padding:14px 16px;background:var(--rose-soft);border-left:4px solid var(--rose);border-radius:0 10px 10px 0;font-size:15px;line-height:1.72}
+.uniq-box b{color:var(--rose)}
+
+/* Figures */
+.fig{margin:18px 0 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--line);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4}
+.fig button:hover img{transform:scale(1.025)}
+.fig figcaption{margin-top:8px;font-size:13.5px;line-height:1.58;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.photo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px;align-items:start}
+.photo-split{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;margin-top:16px;align-items:start}
+
+/* Sticky Right Rail */
+.rail{position:sticky;top:20px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 17px}
+.rail-card h3{font-size:16px;font-weight:800;color:var(--ink);padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.rail-card h3 small{font:700 11px "Noto Sans TC",sans-serif;color:var(--acc);letter-spacing:.06em}
+.toc-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.toc-list a{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);font-size:13.5px;padding:5px 8px;border-radius:7px;transition:background .15s}
+.toc-list a:hover{background:var(--acc-soft);color:var(--acc)}
+.toc-list span{font-weight:700;color:var(--acc);font-size:12px;min-width:20px}
+
+.uniq-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.uniq-list li{font-size:13.5px;line-height:1.58;padding-left:10px;border-left:3px solid var(--rose)}
+.uniq-list li b{display:block;color:var(--rose);font-size:13.5px}
+
+.tl{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid var(--line);display:grid;gap:8px}
+.tl li{position:relative;font-size:13px;line-height:1.5;padding-left:8px}
+.tl li::before{content:"";position:absolute;left:-17px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.tl li b{color:var(--acc);margin-right:4px}
+
+/* Epilogue / Personal Reflections Section */
+.epilogue{margin-top:34px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--rose);border-radius:12px;padding:26px clamp(18px,3vw,30px)}
+.epi-head{margin-bottom:18px}
+.epi-kicker{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--rose);margin-bottom:4px}
+.epi-head h2{font-size:clamp(22px,3vw,29px);line-height:1.3}
+.epi-head p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.epi-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+.epi-notes{display:grid;gap:14px}
+.epi-item{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.epi-item h4{font-size:16px;color:var(--rose);margin-bottom:5px}
+.epi-item p{margin:0;font-size:14.8px;line-height:1.72}
+.epi-map .fig{margin-top:0}
+.epi-map .egg-note{margin-top:12px;padding:13px 15px;background:var(--acc-soft);border-radius:10px;font-size:14.2px;line-height:1.68}
+
+footer{max-width:1180px;margin:10px auto 12px;padding:18px max(3.5vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(11,10,16,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 115px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:14.5px;max-width:900px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:1320px){
+  .layout{grid-template-columns:minmax(0,1fr)}
+  .rail{position:static;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+}
+@media(max-width:900px){
+  .hero-grid,.epi-grid,.photo-pair,.photo-split{grid-template-columns:1fr}
+  .hero-photo{min-height:260px;max-height:380px}
+  .route-track{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){
+  .route-track,.dossier-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-photo img,.fig img,.r-node{transition:none}
+  .hero-photo button:hover img,.fig button:hover img,.r-node:hover{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・89 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../love1205/index.html" aria-current="page"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../love1205/index.html" aria-current="page"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></details><span>2026/12/05</span></div>
+
+<header class="hero" id="top">
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <span class="series-pill">2026 台北二二八紀念館系列走讀｜第四彈・我們的愛都一樣</span>
+      <h1>愛與自由的倡議現場<span>走讀臺灣婚姻平權的歷史足跡</span></h1>
+      <p class="hero-lead">從<b>臺大徐州路校區</b>的紅磚綠蔭出發，沿著<b>常德街</b>、<b>二二八和平公園</b>、<b>凱道</b>與<b>貴陽街</b>，最終抵達<b>西門紅樓與 6 號彩虹</b>。一場把百年婦女啟蒙史、性產業論戰與同婚修法長征搬上臺北街頭的兩小時行旅。</p>
+      <div class="dossier-grid">
+        <div><b>時間與場次</b>2026/12/05（六）10:00–12:00（場次二・上午場）</div>
+        <div><b>導覽講師</b>楊凱茹（文化教育工作者）</div>
+        <div><b>集合地點</b><a href="https://www.google.com/maps/search/%E5%8F%B0%E7%81%A3%E5%A4%A7%E5%AD%B8%E5%BE%90%E5%B7%9E%E8%B7%AF%E6%A0%A1%E5%8D%80%E5%A4%A7%E9%96%80%E5%8F%A3" target="_blank" rel="noopener">台灣大學徐州路校區大門口</a></div>
+        <div><b>活動規模</b>每場正取 25 人・備取 10 名</div>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <button data-ph="100308" aria-label="放大照片：臺大徐州路校區樹蔭下的開場講述">
+        <img src="img/100308.jpg" alt="冬日晴空與大樹蔭下，楊凱茹老師在臺大徐州路校區內對走讀學員展開開場講解">
+      </button>
+      <div class="cap-tag"><b>徐州路校區綠蔭開場</b>：上午十點陽光耀眼，隊伍在原臺大法學院大樹下圍成半圓，從「女權先於同婚」展開序曲。</div>
+    </div>
+  </div>
+  <div class="spectrum" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+
+<section class="route-band" aria-label="簡章路線與當日實走對照">
+  <div class="route-in">
+    <div class="route-head">
+      <h2>簡章規劃路線 × 當日實走實況</h2>
+      <span>點選站點跳至對應章節｜青色標籤為實地踏入，玫紅標籤為遙望或改以口述代位</span>
+    </div>
+    <div class="route-track">
+      <a class="r-node" href="#c2">
+        <div class="r-top"><span class="r-code">A</span><span class="r-state skip">隔街遙望</span></div>
+        <strong>拓荒者之家舊址</strong>
+        <small>望向對街數位印刷店；未步行至仁愛路出版社與女性地標</small>
+      </a>
+      <a class="r-node" href="#c3">
+        <div class="r-top"><span class="r-code">B</span><span class="r-state real">沿牆實走</span></div>
+        <strong>常德街</strong>
+        <small>沿臺大醫院西址磚牆前行，進二二八公園樹蔭停講</small>
+      </a>
+      <a class="r-node" href="#c5">
+        <div class="r-top"><span class="r-code">C</span><span class="r-state skip">路口越過</span></div>
+        <strong>凱達格蘭大道</strong>
+        <small>由公園路口遙望白色恐怖紀念碑後橫越馬路</small>
+      </a>
+      <a class="r-node" href="#c6">
+        <div class="r-top"><span class="r-code">D</span><span class="r-state skip">繞道轉角</span></div>
+        <strong>司法院周邊</strong>
+        <small>遇總統府開放人潮未駐足；改在貴陽街中華電信旁長講 35 分</small>
+      </a>
+      <a class="r-node" href="#c7">
+        <div class="r-top"><span class="r-code">E</span><span class="r-state real">經過對街</span></div>
+        <strong>西門紅樓</strong>
+        <small>沿中華路步入西門商圈，遙望紅樓周邊同志生活圈</small>
+      </a>
+      <a class="r-node" href="#c7">
+        <div class="r-top"><span class="r-code">F</span><span class="r-state real">終點合影</span></div>
+        <strong>6 號彩虹</strong>
+        <small>十二點整抵西門站 6 號出口廣場大合照後歸還導覽機</small>
+      </a>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="layout">
+    <div class="main-col">
+
+      <section class="manifesto" aria-label="背景脈絡">
+        <div class="manifesto-kicker">CONTEXT · 2017 → 2019</div>
+        <h2>從「釋字第 748 號」到亞洲第一：法律背後的街頭時間</h2>
+        <p><b>2017 年</b>，司法院<b>釋字第 748 號解釋</b>宣告現行《民法》親屬編婚姻章違憲；<b>2019 年</b>，《<b>司法院釋字第 748 號解釋施行法</b>》正式上路，臺灣成為<b>亞洲第一個同性婚姻合法化</b>的國家。國家「同意」同性二人可以結婚，從來不是一夕之間的事，而是歷經一次次走上街頭、對話、遊說與修法攻防，把「我們的愛都一樣」寫進法條裡。</p>
+        <p>這場十二月上旬的上午場走讀，講師楊凱茹並未只停留在 2019 年的終點，而是把時間軸一口氣往回推了一百年——先談<b>日治時期女性啟蒙</b>、戰後<b>新女性主義</b>、<b>性產業與反雛妓立法</b>，再接回<b>同志運動與婚姻平權</b>的法制長征，試圖證明：「所有倡議的最終歸宿，都是走向受憲法與法律保障的<b>法治社會</b>。」</p>
+        <div class="stat-row">
+          <span><b>1912</b>最早見報女同婚案例</span>
+          <span><b>1973</b>拓荒者之家咖啡館開業</span>
+          <span><b>1995</b>亞洲第一部兒少性交易專法</span>
+          <span><b>2019</b>亞洲第一同婚合法化</span>
+        </div>
+      </section>
+
+      <!-- CHAPTER 1 -->
+      <article class="chapter" id="c1">
+        <div class="ch-meta">
+          <span class="ch-num">01</span>
+          <span class="ch-time">09:57–10:25</span>
+          <span class="ch-place">臺大徐州路校區（前臺灣高等商業學校）</span>
+          <span class="ch-tag">現場限定紀念物</span>
+        </div>
+        <h3>從 1919 年紅磚校區出發：女性運動如何先於同婚運動</h3>
+        <p>九點五十幾分，學員沿著徐州路校區紅磚圍牆排隊報到，領到印著「<b>2026 人權講座走讀系列活動《台北放送》</b>」的路線摺頁與一只精緻的<b>臺北二二八紀念館造型鑰匙圈</b>，戴上耳機後，隊伍被領進校區內遮蔭的大樹下。</p>
+        <p>選擇在這裡開場，有雙重歷史意義：這片創立於 <b>1919 年</b>（原<b>臺灣高等商業學校</b>，戰後為臺大法學院與社科院）的古蹟校舍，曾孕育<b>呂秀蓮</b>、<b>尤美女</b>與<b>范雲</b>等推動臺灣性別平權與婦女法制的重要人物。雖然多數紅磚建築因修繕經費與規劃問題自 2014 年學院遷回校總區後長期閒置，但一旁的「忠興館」與百年老榕仍守著這段法政系譜。</p>
+        <p>講師在樹蔭裡一口氣講了近二十五分鐘的「前傳」，直接點出結論：「<b>這個世界是女性撐起來的</b>。」早在同志運動之前，<b>1921 年臺灣文化協會</b>（八位發起人中包含六位女性，並在會則明定「<b>尊重女子人格</b>」）就藉由《<b>台灣民報</b>》、讀報社與演講會訓練女性開口表達；隨後受其啟發的 <b>1925 年彰化婦女共勵會</b>（<b>臺灣第一個本土女性組織</b>，也是女性首次公開登台演講）與 <b>1926 年嘉義諸羅婦女協進會</b>，更打破門當戶對的相親傳統，提出「<b>自由戀愛</b>」與女性受教權的主張。</p>
+
+        <div class="law-box">
+          <b>現場整理・現行同婚專法的三個現實座標</b>：目前臺灣以《<b>釋字第 748 號解釋施行法</b>》專法保障同婚，權利義務多準用《民法》；在<b>跨國婚姻</b>方面，<b>2023 年</b>已放寬外籍伴侶來臺登記，至於受《兩岸條例》限制的兩岸同性伴侶，自 <b>2024 年 9 月</b>起亦已開放得於承認同婚之第三方國家結婚後，經面談程序申請來臺登記。
+        </div>
+
+        <div class="photo-split">
+          <figure class="fig portrait">
+            <button data-ph="095749" aria-label="放大照片：報到領取台北放送走讀摺頁與二二八紀念館鑰匙圈">
+              <img loading="lazy" src="img/095749.jpg" alt="手持2026年台北放送人權講座走讀摺頁與臺北二二八紀念館造型鑰匙圈，背景為排隊報到的學員">
+            </button>
+            <figcaption><b>這場才領得到的報到物件</b>：《台北放送 2026.08–2026.12》摺頁與臺北二二八紀念館建築造型鑰匙圈，後面是沿磚牆排隊領導覽機的人群。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button data-ph="101312" aria-label="放大照片：臺大徐州路校區內的忠興館與老榕樹">
+              <img loading="lazy" src="img/101312.jpg" alt="臺大徐州路校區內的忠興館橘紅與玻璃立面，右側為盤根錯節的老榕樹">
+            </button>
+            <figcaption><b>法政先驅的求學現場</b>：徐州路校區內的老榕與「忠興館」。呂秀蓮、尤美女與范雲都曾在此院區上課，替日後修法埋下種子。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CHAPTER 2 -->
+      <article class="chapter" id="c2">
+        <div class="ch-meta">
+          <span class="ch-num">02</span>
+          <span class="ch-time">10:25–10:48</span>
+          <span class="ch-place">徐州路・杭州南路口（遙望拓荒者之家咖啡館舊址）</span>
+          <span class="ch-tag">印刷店重逢</span>
+        </div>
+        <h3>對街的數位印刷店，原來是 1973 年「拓荒者之家」</h3>
+        <p>十點二十五分，隊伍走出徐州路校區大門，停在行道樹下望向斜對面的一排老公寓一樓——「<b>群璞數位印刷</b>」與「<b>吉成乾洗店</b>」的招牌並列在眼前。如果不經指認，任誰只會當作臺大周邊再平凡不過的影印街角；然而這裡，正是 <b>1973 年</b>呂秀蓮以「拓荒者」為筆名推動<b>新女性主義</b>時，所創立的臺灣最早婦女運動咖啡館據點——「<b>拓荒者之家</b>」。</p>
+        <p>當時戒嚴氣氛緊繃、黨外與女權運動皆缺乏資源，呂秀蓮原本希望藉咖啡館一邊集會、一邊賺取運動經費，卻委託隔壁一對年輕夫妻代為顧店。半年後帳目持續虧損，追問房東才驚覺那對夫妻竟是<b>調查局派來就近監視的線民</b>。咖啡館不到一年便被迫歇業，並改頭換面遷往約五百公尺外的<b>仁愛路二段 24 巷</b>，轉型成不對外隨意出入的「<b>拓荒者出版社</b>」（累計出版約十五本書，甚至舉辦過鼓勵男性走進廚房的廚藝大賽）。</p>
+        <p>不過這天隊伍並未步行至仁愛路巷內的出版社原址與全國第一個設於此處的「<b>台灣女性文化地標</b>」，而是留在徐州路紅磚牆外，由講師舉起護貝資料夾裡的「萌芽」與雙面臉龐圖樣講解：「<b>先做人，再做男人或女人</b>」——先認識自己作為人的基本權利，才談性別與法律保障。</p>
+
+        <div class="photo-pair">
+          <figure class="fig">
+            <button data-ph="102647" aria-label="放大照片：學員隔著徐州路望向拓荒者之家咖啡館舊址">
+              <img loading="lazy" src="img/102647.jpg" alt="走讀隊伍站在徐州路校區樹蔭下，聽講師指向對街的數位印刷店與街屋">
+            </button>
+            <figcaption><b>隔街遙望的女性主義原點</b>：十點二十六分走出校門，在行道樹影裡對望當年不到一年即因監控收攤的咖啡館舊址。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button data-ph="102808" aria-label="放大照片：群璞數位印刷與吉成乾洗店立面">
+              <img loading="lazy" src="img/102808.jpg" alt="群璞數位印刷與吉成乾洗店招牌近景，上方為傳統公寓與紅磚大樓">
+            </button>
+            <figcaption><b>老印刷店的前世今生</b>：如今的「群璞數位印刷」門面，除了是 1973 年的倡議基地，也意外正是筆者大學時期常來印講義的老店。</figcaption>
+          </figure>
+        </div>
+
+        <figure class="fig portrait" style="max-width:440px">
+          <button data-ph="103435" aria-label="放大照片：講師在磚牆邊舉起女性文化地標插畫">
+            <img loading="lazy" src="img/103435.jpg" alt="楊凱茹老師站在臺大徐州路校區紅磚牆旁，舉著印有女性文化地標圖樣的護貝講義">
+          </button>
+          <figcaption><b>沒走過去的風景，靠紙本出巡</b>：講師舉起資料夾裡「先做人，再做男人或女人」的地標插畫——整場走讀有許多重要地標，是這樣隔空看圖認識的。</figcaption>
+        </figure>
+      </article>
+
+      <!-- CHAPTER 3 -->
+      <article class="chapter" id="c3">
+        <div class="ch-meta">
+          <span class="ch-num">03</span>
+          <span class="ch-time">10:49–10:55</span>
+          <span class="ch-place">中山南路 → 常德街（臺大醫院西址側牆）</span>
+          <span class="ch-tag">釋字 535 號現場</span>
+        </div>
+        <h3>沿著臺大醫院磚牆走進常德街：從「大舉散步」到夜行權</h3>
+        <p>十點四十八分左右隊伍終於啟程西行，接續講完 1982 年李元貞創立《<b>婦女新知</b>》雜誌、<b>尤美女律師</b>投入《民法》夫妻財產與親權修法，以及 1990 年代彭婉如案後催生的《性侵害犯罪防治法》與《家庭暴力防治法》。穿過中山南路後，腳步踏入夾在臺大醫院舊館與二二八公園之間短短的<b>常德街</b>。</p>
+        <p>對同志運動而言，這條醫院旁的靜巷刻著無法抹滅的 <b>1997 年「常德街事件」</b>。戒嚴與後威權時期缺乏通訊軟體，交通便利、夜晚樹影掩蔽的新公園（今二二八和平公園）成為男同志少數能安全聚會的場所；當年夜間公園閉園管制後，群眾散步到常德街一帶，警方竟在毫無犯罪事證下大規模盤查證件並帶回警局。事件隔日見報震撼社會，促使同志與人權團體發起「<b>大舉散步</b>」爭取<b>夜行權</b>，最終更推動大法官在 <b>2001 年</b>做出<b>釋字第 535 號解釋</b>，明確規範警察不得任意臨檢，必須具備具體危害事實與比例原則。</p>
+
+        <figure class="fig">
+          <button data-ph="105107" aria-label="放大照片：沿臺大醫院舊館圍牆走入常德街">
+            <img loading="lazy" src="img/105107.jpg" alt="講師背著背包沿著臺大醫院西址的石砌與紅磚矮牆走在常德街紅磚人行道上">
+          </button>
+          <figcaption><b>醫院高牆外的自由行旅</b>：沿臺大醫院西址矮牆踏進常德街——從當年警力無故盤查的街角，走向釋字 535 號劃下界線的法治起點。</figcaption>
+        </figure>
+      </article>
+
+      <!-- CHAPTER 4 -->
+      <article class="chapter" id="c4">
+        <div class="ch-meta">
+          <span class="ch-num">04</span>
+          <span class="ch-time">10:56–11:08</span>
+          <span class="ch-place">二二八和平公園樹蔭下</span>
+          <span class="ch-tag">百年史料首見</span>
+        </div>
+        <h3>公園樹蔭裡的剪報課：1912 年安平婚禮與 1932 年小說〈同性愛〉</h3>
+        <p>走過公園路斑馬線進入二二八和平公園時，十二月的冬陽意外毒辣，不少人撐起陽傘，隊伍索性躲進公園濃密的樹蔭裡站定。講師再度從透明資料夾裡抽出一張張影本，展開一段比戰後更早的歷史拼圖——</p>
+        <ul>
+          <li><b>1912 年《臺灣日日新報》安平女同婚案例</b>：目前見報最早的民間紀錄。臺南安平 28 歲女性<b>蕭氏錦（蕭錦）</b>身形高大、擅長勞力工作且久未出嫁，經兄長徵詢後，正式迎娶同鄉 21 歲女性<b>歐氏葉（歐葉）</b>共組家庭，外出時蕭錦改穿男裝以避人耳目。</li>
+          <li><b>1932 年《臺灣警察時報》小說〈同性愛〉</b>：作者據推測可能正是警察本人，書寫警察 A 下班在公園遇見劇團男扮女裝的演員 B，兩人直白問起「你知道同性愛嗎？」並有肢體試探；A 震驚退開後本想以妨礙風化究辦卻找不到明確法條，回家後反倒暗自回味「B 好像蠻可愛的」。</li>
+        </ul>
+        <p>從日治時期的模糊地帶，到 1992 年全臺第一個大學女同志社團「<b>我們之間</b>」成立、1999 年成立卻在 2003–2006 年因刑法第 235 條遭查扣而聲請釋憲的「<b>晶晶書庫</b>」（最終做成釋字第 617 號解釋），講師串起「窺視、污名到公開現身」的漫長掙扎。</p>
+
+        <figure class="fig" style="max-width:620px">
+          <button data-ph="105946" aria-label="放大照片：二二八公園樹蔭下展示報紙剪報影本">
+            <img loading="lazy" src="img/105946.jpg" alt="楊凱茹老師在二二八和平公園樹蔭下，手持1932年臺灣警察時報同性愛文章影本講解">
+          </button>
+          <figcaption><b>站在當年的現場讀百年小說</b>：冬日樹影斑駁，資料夾裡夾著 1932 年《臺灣警察時報》〈同性愛〉影本——就在這座公園的歷史脈絡原地開講。</figcaption>
+        </figure>
+      </article>
+
+      <!-- CHAPTER 5 -->
+      <article class="chapter" id="c5">
+        <div class="ch-meta">
+          <span class="ch-num">05</span>
+          <span class="ch-time">11:08–11:16</span>
+          <span class="ch-place">公園路・凱達格蘭大道口 → 總統府前</span>
+          <span class="ch-tag">稍縱即逝・假日人龍</span>
+        </div>
+        <h3>越過凱道與總統府人潮：沒停在司法院前的一段路</h3>
+        <p>走出公園南側、來到公園路與<b>凱達格蘭大道</b>交口時，講師順勢指向對面矗立的<b>白色恐怖政治受難者紀念碑</b>，提醒國家暴力的歷史警示；接著隊伍一面過馬路，一面談起 <b>1986 年公開出櫃、主張修民法並推動愛滋防治的祁家威</b>，以及北一女學生遺書「社會生存的本質不適合我們」與葉永鋕事件，說明污名與校園霸凌曾如何把年輕生命逼入角落。</p>
+        <p>凱道與總統府前是過去無數次婚姻平權集會與白衣海潮的發生現場，但這天上午恰好遇上總統府假日開放參觀，紅龍沿著廣場外圍排起長長人龍。隊伍沒有在凱道久留，經過總統府正門後也<b>並未在司法院前駐足講解</b>，而是順著路勢直接繞過人潮，往博愛特區後方的貴陽街一段移動。</p>
+
+        <div class="photo-pair">
+          <figure class="fig">
+            <button data-ph="110924" aria-label="放大照片：凱達格蘭大道口遙望白色恐怖紀念碑">
+              <img loading="lazy" src="img/110924.jpg" alt="從公園路口望向凱達格蘭大道與遠方的白色恐怖政治受難者紀念碑">
+            </button>
+            <figcaption><b>寬闊凱道上的快速過境</b>：昔日遊行人群擠滿的景福門與凱道軸線，在十二月的晴空下顯得格外空曠。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button data-ph="111329" aria-label="放大照片：總統府假日開放參觀的排隊人潮">
+              <img loading="lazy" src="img/111329.jpg" alt="紅白相間的總統府立面與陽光下沿紅龍排隊等待參觀的長長人潮">
+            </button>
+            <figcaption><b>紅龍外繞過的人潮</b>：假日開放參觀的排隊人龍在陽光下綿延，隊伍一路快步通過，也錯過了司法院正門前的停留。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CHAPTER 6 -->
+      <article class="chapter" id="c6">
+        <div class="ch-meta">
+          <span class="ch-num">06</span>
+          <span class="ch-time">11:20–11:52</span>
+          <span class="ch-place">貴陽街一段・博愛路口（中華電信旁樹蔭）</span>
+          <span class="ch-tag">長達 35 分鐘戶外講堂</span>
+        </div>
+        <h3>貴陽街樹蔭下的兩個戰場：廢娼論戰與同婚立法長征</h3>
+        <p>十一點二十分，隊伍沿著貴陽街一段走到博愛路口的中華電信圓角大樓旁，因為一路走到底的「<b>萬華遊廓（寶斗里）</b>」距離太遠、又在陽光下曝曬太久，大家乾脆找了一處聞不到二手菸的樹蔭停下——這一停，竟連續講了將近<b>三十五分鐘</b>，成為整場最長的一堂戶外講義。</p>
+        <p>話題先從<b>萬華遊廓（1898 年制度化）</b>切入戰後公娼與廢娼之爭：1990 年代末臺北市廢除公娼時，婦女救援與新知團體站在「<b>性批判</b>」立場主張性產業本質即為剝削、應輔導體制退場；部分女同志團體則主張「<b>性解放／身體自主</b>」而起爭辯，後來卻遭保守勢力貼上雜交標籤而退縮。真正促成歷史性立法的，則是<b>勵馨基金會</b>在寶斗里田調後揭露的驚人現實——當時雛妓中未滿 18 歲少女高達 <b>63%</b>，甚至一天得接三、四十名客人。歷經 1987 年戒嚴時期的華西街遊行與 1992 年華西街慢跑抗議（迫使店家拉下鐵門登上新聞），<b>1995 年《兒童及少年性交易防制條例》</b>正式通過——這不僅是<b>亞洲第一部</b>相關專法，更是臺灣法治史上<b>第一部由民間版草案直接送進立法院三讀過關</b>的法案（2015 年配合兒童權利公約改名為《性剝削防制條例》）。</p>
+        <p>緊接著時間拉回婚姻平權的立法接力：從 <b>2001 年</b>法務部長<b>陳定南</b>草擬《人權基本法》納入同志組織家庭權、<b>2006 年</b>立委<b>蕭美琴</b>提出首部《同性婚姻法》、<b>2012 年</b>伴侶盟發動十五萬人連署多元成家、<b>2015 年</b>高雄市率先開辦同性伴侶註記、<b>2016 年</b>臺大教授<b>畢安生</b>事件推動第二波修法，一直到 <b>2017 年釋字第 748 號</b>限期兩年修法，與 2018 年公投未過門檻後行政院改提專法、<b>2019 年 5 月 17 日三讀通過、5 月 24 日施行</b>。講到最後，講者也提醒「所有立法都離不開政治」，並語帶明確立場地要聽眾對照歷來提案政黨，思考哪些政黨立委才符合心中想過的生活。</p>
+
+        <figure class="fig" style="max-width:640px">
+          <button data-ph="112429" aria-label="放大照片：貴陽街一段與博愛路口的中華電信圓角建築">
+            <img loading="lazy" src="img/112429.jpg" alt="貴陽街一段與博愛路口斑馬線前，對街為圓弧轉角的中華電信老建築與綠蔭">
+          </button>
+          <figcaption><b>取代萬華現場的轉角樹蔭</b>：走過中華電信圓角大樓旁的十字路口後，隊伍就在前方的樹蔭下把廢娼史與同婚法條一口氣講完。</figcaption>
+        </figure>
+      </article>
+
+      <!-- CHAPTER 7 -->
+      <article class="chapter" id="c7">
+        <div class="ch-meta">
+          <span class="ch-num">07</span>
+          <span class="ch-time">11:53–12:02</span>
+          <span class="ch-place">中華路一段 → 西門紅樓 → 捷運西門站 6 號出口</span>
+          <span class="ch-tag">稍縱即逝・淨空合照</span>
+        </div>
+        <h3>從地下酒吧走回西門廣場：2019 年後重新上色的 6 號彩虹</h3>
+        <p>十一點五十三分，隊伍終於再度邁步，沿中華路一段向北走進車水馬龍的西門町。左前方出現<b>西門紅樓</b>的紅磚輪廓，周邊一帶聚集了許多同志酒吧與情趣用品店——在過去那個連進入酒吧都可能被媒體偷拍、被當成獵奇對象的年代，紅樓廣場和當年的新公園一樣，是讓同志族群能彼此確認安全、安心交友的避風港；如今則成為公開、日常而明亮的城市風景。</p>
+        <p>十二點零一分，走讀準時來到捷運西門站 <b>6 號出口</b>前。2019 年同婚施行後，臺北市政府在此漆上象徵「亞洲第一」的<b>六號彩虹</b>地景（也在不久前剛重新補刷上色）。這天廣場前雖架著馬拉松賽事看板與橘色「車輛改道」護欄，卻<b>奇蹟似地剛巧淨空沒有大批遊客佔位</b>；講師趕緊邀大家把握這難得的空檔留下大合照，隨即在太陽底下排隊收回 Sony 導覽機與耳機，替這趟兩小時的走讀畫下句點。</p>
+
+        <div class="photo-pair">
+          <figure class="fig">
+            <button data-ph="115323" aria-label="放大照片：沿中華路一段步入西門商圈">
+              <img loading="lazy" src="img/115323.jpg" alt="學員沿中華路一段人行道北行，前方出現西門町高樓巨幅螢幕與繁忙街景">
+            </button>
+            <figcaption><b>回到明亮的當代街區</b>：沿中華路接近西門町，城市風景從百年暗巷與法院圍牆，切換成屬於當代的熱鬧商圈。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button data-ph="120147" aria-label="放大照片：捷運西門站六號出口前廣場與車輛改道護欄">
+              <img loading="lazy" src="img/120147.jpg" alt="正午十二點抵捷運西門站六號出口前廣場，前方設有車輛改道橘色護欄與賽事看板">
+            </button>
+            <figcaption><b>十二點整的難得空檔</b>：西門站六號出口前遇上賽事看板與橘色圍欄，卻意外出現無人佔位的瞬間，剛好拍成這場限定合照。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- RIGHT STICKY RAIL -->
+    <aside class="rail" aria-label="隨行整理欄">
+      <div class="rail-card">
+        <h3>章節跳轉 <small>7 CHAPTERS</small></h3>
+        <ul class="toc-list">
+          <li><a href="#c1"><span>01</span>臺大徐州路：女權先於同婚</a></li>
+          <li><a href="#c2"><span>02</span>數位印刷店 × 拓荒者之家</a></li>
+          <li><a href="#c3"><span>03</span>常德街：大舉散步與夜行權</a></li>
+          <li><a href="#c4"><span>04</span>二二八公園：1912 與 1932 史料</a></li>
+          <li><a href="#c5"><span>05</span>凱道與總統府假日人潮</a></li>
+          <li><a href="#c6"><span>06</span>貴陽街長講：廢娼與同婚法制</a></li>
+          <li><a href="#c7"><span>07</span>西門紅樓與 6 號彩虹收尾</a></li>
+          <li><a href="#epi"><span>★</span>走讀後記與個人心得</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>唯一、第一與現場巧合 <small>FIELD NOTES</small></h3>
+        <ul class="uniq-list">
+          <li><b>五個歷史「第一」</b>1912 最早見報女同婚、1925 首個本土女性組織、1992 首個大學女同志社團、1995 亞洲第一部民間版兒少專法、2019 亞洲第一同婚合法。</li>
+          <li><b>印刷店與拓荒者的重疊</b>路線 A 舊址「群璞數位印刷」，恰好是筆者大學時代最常來印東西的老店。</li>
+          <li><b>手冊地圖的母校彩蛋</b>一般市區走讀很少標上的「國立臺北商業大學」，就印在摺頁地圖右上角。</li>
+          <li><b>靠護貝夾出巡的地標</b>沒走進仁愛路 24 巷與萬華遊廓，全靠講師隨身資料夾裡的圖片現場對位。</li>
+          <li><b>西門廣場短暫淨空</b>十二點整正好碰上沒人搶拍的空檔，順利在 6 號彩虹前收尾合影。</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>倡議入法大事記 <small>1912–2024</small></h3>
+        <ol class="tl">
+          <li><b>1912</b>《臺灣日日新報》記安平蕭氏錦與歐氏葉婚禮</li>
+          <li><b>1921</b>臺灣文化協會成立，明定尊重女子人格</li>
+          <li><b>1925</b>彰化婦女共勵會成立（首個本土女性團體）</li>
+          <li><b>1973</b>呂秀蓮創「拓荒者之家」咖啡館，後轉出版社</li>
+          <li><b>1982</b>李元貞創辦《婦女新知》雜誌</li>
+          <li><b>1986</b>祁家威公開出櫃並倡議修民法、愛滋防治</li>
+          <li><b>1987</b>戒嚴下發起第一次華西街反雛妓大遊行</li>
+          <li><b>1995</b>民間版《兒少性交易防制條例》三讀過關</li>
+          <li><b>1997</b>常德街盤查事件與夜行權「大舉散步」</li>
+          <li><b>2001</b>釋字第 535 號限縮警察任意臨檢</li>
+          <li><b>2006</b>釋字第 617 號（晶晶書庫）；首次同婚法案提出</li>
+          <li><b>2017</b>釋字第 748 號宣告民法婚姻章違憲</li>
+          <li><b>2019</b>5/24 專法施行，亞洲第一同婚合法化</li>
+          <li><b>2023–24</b>開放跨國同婚登記及兩岸第三方結婚登記</li>
+        </ol>
+      </div>
+    </aside>
+  </div>
+
+  <!-- EPILOGUE / CANDID PERSONAL REFLECTIONS -->
+  <section class="epilogue" id="epi" aria-label="走讀後記與個人心得">
+    <div class="epi-head">
+      <div class="epi-kicker">AFTERWORD · HONEST FIELD REFLECTIONS</div>
+      <h2>走讀後記：當室內講座搬到街頭，以及地圖上的母校彩蛋</h2>
+      <p>扣掉歷史年表與法案筆記，回到雙腳真正走完這兩小時的身體感受——有些落差值得誠實記下來，也有一個專屬於自己的意外驚喜。</p>
+    </div>
+
+    <div class="epi-grid">
+      <div class="epi-notes">
+        <div class="epi-item">
+          <h4>1. 把室內講座搬來戶外：定點長講多、現場連結少</h4>
+          <p>整場走讀聽下來，其實很像把一場原本需要準備大量簡報投影片的<b>室內講座直接搬到戶外</b>——少了做投影片的工夫，改成站在樹蔭下用口述把一百年歷史從頭講完。徐州路校區內外講了近五十分鐘、二二八公園樹蔭停了十來分鐘、貴陽街一段中華電信旁又一口氣講了三十五分鐘，絕大多數時間都耗在<b>定點長篇大論</b>，地點本身反而只是換個陰涼處站著的背景板。</p>
+        </div>
+        <div class="epi-item">
+          <h4>2. 真該看到的關鍵地標，幾乎都沒走過去</h4>
+          <p>走了一大段路，卻讓人不禁納悶這趟步行的意義何在：真正具有歷史刻度的空間——好比全臺任何一處「<b>台灣女性文化地標</b>」沒有親眼見到、約五百公尺外的<b>拓荒者出版社</b>（仁愛路二段 24 巷）沒去、<b>萬華遊廓（寶斗里）</b>也沒走過去，連簡章寫明的<b>凱達格蘭大道</b>與<b>司法院</b>都只是繞過總統府人龍或快速越過馬路。重要現場全改成口頭帶過或舉紙本給大家看，空間感難免打折。</p>
+        </div>
+        <div class="epi-item">
+          <h4>3. 談到修法時，夾雜特定政治立場的發言</h4>
+          <p>後半段講述 2001 年《人權基本法》草案到 2019 年專法三讀的過程時，講師除了列出歷年提案人物，也多次引導聽眾去檢視特定政黨立委的立場與選舉表現，中間穿插了相當明顯的<b>特定傾向政治言論</b>，將法制史講述順勢帶往政黨評價。</p>
+        </div>
+      </div>
+
+      <div class="epi-map">
+        <figure class="fig">
+          <button data-ph="handout_map" aria-label="放大圖片：活動手冊摺頁地圖標出國立臺北商業大學與拓荒者之家舊址">
+            <img loading="lazy" src="img/handout_map.jpg" alt="走讀手冊地圖局部，清楚標出A拓荒者之家舊址、B常德街、C凱達格蘭大道以及右上角的國立臺北商業大學">
+          </button>
+          <figcaption><b>意外的空間彩蛋</b>：活動摺頁地圖在濟南路一段與杭州南路一段交口清清楚楚標出「國立臺北商業大學」，與點位 A 僅隔兩個街廓。</figcaption>
+        </figure>
+        <div class="egg-note">
+          <b>4. 最驚喜的重逢：印刷店與手冊上的母校</b><br>
+          儘管走讀節奏偏重口頭講述，當隊伍停在點位 A 遙望對街時還是著實驚訝了一下——<b>拓荒者之家咖啡館的舊址</b>，竟然就是大學時代最常跑來印報告、印講義的那家<b>印刷店</b>！更難得的是，打開手冊路線圖一看，上頭居然還把很少出現在市區走讀地圖裡的母校「<b>國立臺北商業大學</b>」一起標了上去，成了這天最意料之外的私房收穫。
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>2026/12/05 參加「2026 台北二二八紀念館系列走讀｜第四彈・我們的愛都一樣：愛與自由的倡議現場」走讀筆記（楊凱茹導覽）</span>
+  <a href="#top">回到頁首 ↑</a>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a class="nx" href="../catholic/index.html"><small>較早的一場・2026/11/22 ›</small>踏查天主教臺灣北部之路</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  const btns=[...document.querySelectorAll('button[data-ph]')];
+  const items=btns.map((b,idx)=>{
+    const img=b.querySelector('img');
+    const fig=b.closest('figure');
+    const capTag=b.parentElement.querySelector('.cap-tag');
+    const cap=fig?fig.querySelector('figcaption').textContent:(capTag?capTag.textContent:img.alt);
+    b.dataset.idx=idx;
+    return {src:img.getAttribute('src'),alt:img.alt,cap};
+  });
+  const lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+  let cur=0;
+  const show=i=>{
+    cur=(i+items.length)%items.length;
+    const x=items[cur];
+    im.src=x.src;
+    im.alt=x.alt;
+    cp.textContent=`${x.cap}　（${cur+1}/${items.length}）`;
+  };
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('button[data-ph]');
+    if(b){show(+b.dataset.idx);lb.classList.add('on');document.getElementById('lbx').focus();}
+  });
+  document.getElementById('lbp').onclick=()=>show(cur-1);
+  document.getElementById('lbn').onclick=()=>show(cur+1);
+  const close=()=>lb.classList.remove('on');
+  document.getElementById('lbx').onclick=close;
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(cur-1);
+    if(e.key==='ArrowRight')show(cur+1);
+  });
+}
+</script>
+</body>
+</html>
