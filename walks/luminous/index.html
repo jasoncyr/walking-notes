@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>松菸夜光花園：跟隨阿貓與松鴨桑，走進巴洛克花園的光影時空（2026/10/02 夜間場）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 以親身參與者走進松菸夜色的第一視角，記錄從藍調暮色走到徹底入夜的一小時，看見古蹟、光影與雙吉祥物如何把日常園區變成「會呼吸的時空之門」
+   IDEA: 暮藍夜光劇場誌（Nocturnal Luminous Stage）：滿版全幅 Hero ＋四格「只有現場才遇得到」亮點帶＋主文敘事流與右側黏性側欄＋《夜光劇場》三部曲節目單矩陣＋四格後記
+   PICTURE: 精選 12 張關鍵照片（含首圖巴洛克噴水池與金色時鐘光雕、報到集結、《浮光綻放》、雙使者登場、布林導覽、紅光樹影廊道、零鑽孔水池光圈、立面投影、Truss 燈塔、高樓天際線、《FUSIO》鐵道光影），全數支援燈箱放大
+   COLOUR and TYPE: 月影紙白 #f4f5f9 / 夜幕靛藍 #0c101b、主色螢光紫蘭 #5b2fa6 / #c299ff（關鍵詞主色）、水池翡翠青 #0f766e / #4fd1c5、古樹珊瑚琥珀 #b45309 / #f6ad55、光球粉玫 #be185d / #f472b6；Noto Serif TC + Noto Sans TC
+   LAYOUT: Full-bleed Hero + Meta Ribbon → 4-Card Rarity Strip → 2-Column Stage (Narrative + Playbill Grid + Sticky Right Rail) → 4-Card Epilogue */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f5f9,#0c101b);
+  --paper:light-dark(#ffffff,#141a2b);
+  --panel:light-dark(#eceef6,#1a2236);
+  --ink:light-dark(#161d2e,#e8edf7);
+  --mute:light-dark(#56607a,#9aa6c4);
+  --acc:light-dark(#5b2fa6,#c299ff);
+  --acc-soft:light-dark(#efe8fb,#261b42);
+  --cyan:light-dark(#0f766e,#4fd1c5);
+  --cyan-soft:light-dark(#e5f4f2,#122d2d);
+  --amber:light-dark(#b45309,#f6ad55);
+  --amber-soft:light-dark(#fdf1e3,#2d2013);
+  --rose:light-dark(#be185d,#f472b6);
+  --rose-soft:light-dark(#fce8f1,#311626);
+  --line:light-dark(#dce0ec,#27314a);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.prose b,.prose strong,.rare-card b,.rail-card b,.play-card b,.ep-card b,.callout b{color:var(--acc);font-weight:700}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(440px,66vh,640px);display:flex;align-items:flex-end;background:#0a0e1a;color:#f3f5fc;overflow:hidden;border-bottom:4px solid var(--acc)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,26,.18) 0%,rgba(10,14,26,.54) 48%,rgba(9,13,24,.94) 100%)}
+.hero-zoom{position:absolute;right:max(3.5vw,16px);top:16px;z-index:3;border:1px solid rgba(255,255,255,.32);background:rgba(12,16,29,.66);backdrop-filter:blur(6px);color:#f3f5fc;font:500 13px/1 "Noto Sans TC",sans-serif;padding:9px 14px;border-radius:999px;cursor:pointer;transition:background .18s}
+.hero-zoom:hover{background:rgba(12,16,29,.9)}
+.hero-zoom img{display:none}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:56px max(3.5vw,20px) 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:#d9c2ff;background:rgba(194,153,255,.16);border:1px solid rgba(194,153,255,.42);padding:5px 14px;border-radius:999px;margin-bottom:14px;backdrop-filter:blur(5px)}
+.hero h1{font-size:clamp(32px,5.2vw,54px);line-height:1.14;font-weight:800;color:#fff;text-shadow:0 4px 22px rgba(0,0,0,.45)}
+.hero h1 span{display:block;font-size:clamp(19px,2.7vw,27px);font-weight:600;color:#d6def5;margin-top:8px}
+.hero-lead{margin:14px 0 0;max-width:68ch;font-size:16px;line-height:1.78;color:rgba(243,245,252,.92)}
+.hero-lead b{color:#d3b3ff}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:780px;margin-top:22px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16)}
+.h-stat{background:rgba(12,16,29,.64);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:10px 12px}
+.h-stat strong{display:block;font:800 17px/1.25 "Noto Serif TC",serif;color:#d9c2ff}
+.h-stat small{display:block;font-size:12px;color:rgba(243,245,252,.78);margin-top:3px}
+
+/* Meta Ribbon */
+.meta-bar{background:#121829;color:#d8dff0;border-bottom:1px solid rgba(255,255,255,.08)}
+.meta-in{max-width:1160px;margin:0 auto;padding:15px max(3.5vw,20px);display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px 24px;font-size:13.5px}
+.meta-in div b{display:block;font-size:11.5px;letter-spacing:.08em;color:#8ae6da;margin-bottom:2px}
+.meta-in a{color:#fff;text-underline-offset:3px}
+
+/* 4-Tile Rarity Strip */
+.rare-band{background:var(--paper);border-bottom:1px solid var(--line)}
+.rare-in{max-width:1160px;margin:0 auto;padding:26px max(3.5vw,20px)}
+.rare-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 18px;margin-bottom:14px}
+.rare-head h2{font-size:clamp(20px,2.5vw,25px)}
+.rare-head span{font-size:13.5px;color:var(--mute)}
+.rare-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rare-card{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:14px}
+.rare-card.c{border-top-color:var(--cyan)}
+.rare-card.a{border-top-color:var(--amber)}
+.rare-card.r{border-top-color:var(--rose)}
+.rare-badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--acc-soft);color:var(--acc);margin-bottom:7px}
+.rare-card.c .rare-badge{background:var(--cyan-soft);color:var(--cyan)}
+.rare-card.a .rare-badge{background:var(--amber-soft);color:var(--amber)}
+.rare-card.r .rare-badge{background:var(--rose-soft);color:var(--rose)}
+.rare-card h3{font-size:15.5px;line-height:1.35;margin-bottom:5px}
+.rare-card p{margin:0;font-size:13.5px;line-height:1.62;color:var(--mute)}
+
+/* Main Workspace: Narrative + Sticky Right Rail */
+.wrap{max-width:1160px;margin:0 auto;padding:32px max(3.5vw,20px) 48px}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 295px;gap:36px;align-items:start}
+
+/* Narrative Chapters */
+.stage{position:relative;padding:30px 0;border-bottom:1px solid var(--line)}
+.stage:first-child{padding-top:4px}
+.stage:last-of-type{border-bottom:none}
+.st-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.st-no{font:800 12.5px "Noto Serif TC",serif;background:var(--acc);color:#fff;padding:3px 10px;border-radius:6px;letter-spacing:.05em}
+.st-time{font-size:13.5px;font-weight:700;color:var(--cyan)}
+.st-pill{font-size:12px;font-weight:700;padding:2px 10px;border-radius:999px;background:var(--amber-soft);color:var(--amber)}
+.st-pill.rose{background:var(--rose-soft);color:var(--rose)}
+.stage h2{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.82em 0;font-size:16.2px}
+.prose ul{margin:12px 0;padding-left:1.25em}
+.prose li{margin:.45em 0}
+.prose li::marker{color:var(--acc)}
+
+/* Callout Notes */
+.callout{margin:18px 0;padding:14px 17px;border-radius:0 10px 10px 0;border-left:4px solid var(--cyan);background:var(--cyan-soft);font-size:15px;line-height:1.74}
+.callout.v{border-left-color:var(--acc);background:var(--acc-soft)}
+.callout.a{border-left-color:var(--amber);background:var(--amber-soft)}
+.callout.c b{color:var(--cyan)}
+.callout.a b{color:var(--amber)}
+
+/* Figures & Creative Photo Grids */
+.fig{margin:18px 0 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:12px;overflow:hidden;background:var(--line);box-shadow:0 10px 26px rgba(10,14,26,.12)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4}
+.fig.tall img{aspect-ratio:9/14}
+.fig.wide img{aspect-ratio:16/10}
+.fig button:hover img{transform:scale(1.025)}
+.fig figcaption{margin-top:8px;font-size:13.5px;line-height:1.6;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px;align-items:start}
+.pair.asym{grid-template-columns:1.35fr .85fr}
+.pair.portrait-split{grid-template-columns:1.1fr .9fr}
+.pair .fig{margin-top:0}
+
+/* Playbill 3-Piece Theater Grid */
+.playbill{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.play-card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:10px;padding:15px 14px;display:flex;flex-direction:column}
+.play-card.c{border-top-color:var(--cyan)}
+.play-card.r{border-top-color:var(--rose)}
+.play-tag{font-size:11.5px;font-weight:700;color:var(--acc);letter-spacing:.04em;margin-bottom:4px}
+.play-card.c .play-tag{color:var(--cyan)}
+.play-card.r .play-tag{color:var(--rose)}
+.play-card h3{font-size:17.5px;line-height:1.3;margin-bottom:6px}
+.play-credit{font-size:12.5px;color:var(--mute);padding-bottom:8px;margin-bottom:8px;border-bottom:1px dashed var(--line)}
+.play-card p{margin:0;font-size:13.8px;line-height:1.68;color:var(--ink)}
+
+/* Journey 3-step Flow Strip */
+.arc-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.arc-step{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 13px}
+.arc-step small{display:block;font-size:11.5px;font-weight:700;color:var(--cyan);letter-spacing:.06em;margin-bottom:2px}
+.arc-step strong{display:block;font-family:"Noto Serif TC",serif;font-size:15.5px;color:var(--ink);margin-bottom:4px}
+.arc-step span{display:block;font-size:13px;line-height:1.55;color:var(--mute)}
+
+/* Sticky Right Rail */
+.rail{position:sticky;top:22px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 17px}
+.rail-card h3{font-size:15.5px;padding-bottom:9px;margin-bottom:11px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.rail-card h3 small{font:500 11px "Noto Sans TC",sans-serif;letter-spacing:.1em;color:var(--mute)}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toc a{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.5;padding:5px 7px;border-radius:6px;transition:background .15s}
+.toc a:hover{background:var(--acc-soft);color:var(--acc)}
+.toc span{font-weight:700;color:var(--acc);font-size:12px;flex:none}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.timeline li{font-size:13px;line-height:1.55;padding-left:12px;border-left:2px solid var(--line);color:var(--mute)}
+.timeline li b{display:inline-block;margin-right:6px;color:var(--cyan);font-size:12.5px}
+.fact-list{display:grid;gap:10px}
+.fact-row{font-size:13px;line-height:1.58;padding-bottom:9px;border-bottom:1px dashed var(--line)}
+.fact-row:last-child{padding-bottom:0;border-bottom:none}
+.fact-row small{display:block;font-size:11.5px;font-weight:700;color:var(--amber);margin-bottom:2px}
+
+/* Closing Epilogue */
+.epilogue{margin-top:34px;padding:26px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.ep-head{margin-bottom:16px}
+.ep-head h2{font-size:clamp(21px,2.7vw,27px);margin-bottom:5px}
+.ep-head p{margin:0;font-size:14.5px;color:var(--mute)}
+.ep-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ep-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px}
+.ep-card h3{font-size:16.5px;color:var(--acc);margin-bottom:6px}
+.ep-card p{margin:0;font-size:14.5px;line-height:1.7}
+
+footer{max-width:1160px;margin:16px auto 12px;padding:16px max(3.5vw,20px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(7,10,18,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:8px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eef2fc;margin-top:12px;font-size:14.5px;max-width:900px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #495470;background:#182033;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#25314d}
+
+@media(max-width:960px){
+  .workspace{grid-template-columns:1fr;gap:28px}
+  .rail{position:static;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+  .rare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .playbill{grid-template-columns:1fr}
+}
+@media(max-width:680px){
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rare-grid,.pair,.pair.asym,.pair.portrait-split,.arc-strip,.ep-grid{grid-template-columns:1fr}
+  .fig.portrait img,.fig.tall img{aspect-ratio:4/3}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img,.toc a{transition:none}
+  .fig button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・94 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html" aria-current="page"><small>2026/10/02</small>松菸夜光花園：跟隨阿貓與松鴨桑，走進巴洛克花園的光影時空</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html" aria-current="page"><small>2026/10/02</small>松菸夜光花園：跟隨阿貓與松鴨桑，走進巴洛克花園的光影時空</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2026/10/02</span></div>
+
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/181822.jpg" alt="魔法時刻深藍夜空下，松菸巴洛克花園中央噴水池亮起青綠水光，後方東向製菸工廠立面投影著金色羅馬數字時鐘">
+  <button class="hero-zoom" type="button" data-ph="hero" aria-label="放大檢視首圖：巴洛克花園噴水池與金色時鐘光雕">
+    放大首圖 ↗
+    <img src="img/181822.jpg" alt="魔法時刻深藍夜空下，松菸巴洛克花園中央噴水池亮起青綠水光，後方東向製菸工廠立面投影著金色羅馬數字時鐘">
+  </button>
+  <div class="hero-in">
+    <div class="eyebrow">2026 臺北城市設計選拔作品走讀 · 第 4 站 · 10/02 夜間限定</div>
+    <h1>松菸夜光花園<span>跟隨阿貓與松鴨桑，走進巴洛克花園的光影時空</span></h1>
+    <p class="hero-lead">週五傍晚 17:40，在還留著靛藍暮色的松菸大道小圓環集結。這場夜間走讀由策展團隊<b>福利事國際有限公司（FREES DESIGN）</b>統籌<b>布林</b>領路，更特別請出故事主角 <b>AMOW（阿貓）</b>與園區代表<b>松鴨桑</b>現身同行。從保育黑板樹叢裡的呼吸光球，走進不傷古蹟一磚一石的噴水池與東向製菸工廠立面，親眼看百年菸廠在夜裡啟動「時空之門」。</p>
+    <div class="hero-stats">
+      <div class="h-stat"><strong>18:00 至 19:00</strong><small>跨越藍調時刻到入夜</small></div>
+      <div class="h-stat"><strong>雙使者同行</strong><small>AMOW 阿貓 × 松鴨桑</small></div>
+      <div class="h-stat"><strong>零鑽孔工法</strong><small>保護黑板樹根與古蹟水池</small></div>
+      <div class="h-stat"><strong>3 部夜光劇場</strong><small>FUSIO・眠月線・巴洛克之森</small></div>
+    </div>
+  </div>
+</header>
+
+<div class="meta-bar">
+  <div class="meta-in">
+    <div><b>活動日期與時間</b>2026 年 10 月 2 日（五）18:00–19:00（17:40 報到）</div>
+    <div><b>導覽與設計團隊</b>福利事國際有限公司（FREES DESIGN）｜製作統籌 布林、策展人 馮建彰、視覺設計 NEMO</div>
+    <div><b>集合地點</b><a href="https://www.google.com/maps/search/%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80+%E6%9D%BE%E8%8F%B8%E5%A4%A7%E9%81%93" target="_blank" rel="noopener">松山文創園區 松菸大道門口小圓環</a></div>
+    <div><b>作品展期資訊</b>《松菸夜光花園 THE LUMINOUS GARDEN》至 2026/12/31，每日 18:00–22:00 免費參觀（遇活動順延）</div>
+  </div>
+</div>
+
+<section class="rare-band" aria-label="本場限定亮點">
+  <div class="rare-in">
+    <div class="rare-head">
+      <h2>只有這場走讀才遇得到的現場風景</h2>
+      <span>同一座巴洛克花園，因為雙吉祥物、幕後團隊與天色交會，長出了平常散步看不到的層次</span>
+    </div>
+    <div class="rare-grid">
+      <article class="rare-card r">
+        <span class="rare-badge">場次限定同行</span>
+        <h3>阿貓 AMOW 與松鴨桑親自引路</h3>
+        <p>平日夜晚來到花園，這兩位角色只會出現在建築光雕影片裡；唯有這場走讀特別安排巨型人偶現場互動，一路帶隊跨越廊道。</p>
+      </article>
+      <article class="rare-card c">
+        <span class="rare-badge">站在原地才聽得懂</span>
+        <h3>沒有解說牌的古蹟隱形工法</h3>
+        <p>為了不干擾古蹟視覺，現場並未插滿牌面。跟著統籌布林站在植栽與水池旁，才看得出不進土的互拉線材與零鑽孔燈條。</p>
+      </article>
+      <article class="rare-card a">
+        <span class="rare-badge">稍縱即逝</span>
+        <h3>從魔法藍調走向全黑夜空</h3>
+        <p>傍晚六點整點亮時，天邊還殘留深寶藍雲彩，短短四十分鐘內轉為墨黑夜幕，襯出截然不同的樹影色調與光雕層次。</p>
+      </article>
+      <article class="rare-card">
+        <span class="rare-badge">古今同框</span>
+        <h3>百年菸廠與大巨蛋夜天際線</h3>
+        <p>站在花園仰望東向廠房立面的同時，左手邊是臺北大巨蛋白色穹頂，右手邊是信義區高樓燈火，鐵道與當代在此疊影。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="workspace">
+    <main>
+      <!-- STAGE 1 -->
+      <section class="stage" id="s1">
+        <div class="st-head">
+          <span class="st-no">STOP 01</span>
+          <span class="st-time">17:40 至 18:05 · 松菸大道小圓環</span>
+          <span class="st-pill rose">序章《浮光綻放》</span>
+        </div>
+        <h2>入圍作品的夜色序幕，以及不插說明牌的溫柔</h2>
+        <div class="prose">
+          <p>走讀從<b>松菸大道門口小圓環</b>出發。主辦團隊先替這場 <b>2026 臺北城市設計選拔</b>入圍作品揭開序曲，隨即把麥克風交給策展團隊<b>福利事國際有限公司（FREES DESIGN）</b>的製作統籌<b>布林</b>。當晚負責帶隊的布林提到，整檔展覽由策展人<b>馮建彰</b>領軍，從松山文創園區的歷史與地景環境出發，期望讓光不只是照亮夜路的媒介，更成為「<b>時間流動</b>」的象徵。</p>
+          <p>站在小圓環植栽旁的第一件作品<b>《浮光綻放》</b>，正是整趟夜光旅程的序章，代表著<b>生命力的萌發</b>。高低錯落的燈柱呈環狀分布，就像植物從土地裡破土而出；燈球亮暗之間遵循著近似「<b>呼吸</b>」的節奏，讓靜態的光與周遭熱帶植栽建立流動的關係。</p>
+          <div class="callout c">
+            <b>站在現場才知道的施工考驗：</b>作品緊鄰保育類植物<b>黑板樹</b>。為了真正融入環境、不傷害土壤與樹根，團隊事前先勘查地底樹根走向，改以<b>線與線之間的互拉固定方式</b>支撐燈柱，減少打樁進土的干擾。也因為松菸全區屬於<b>古蹟</b>，團隊刻意不在現場豎立繁複的解說牌，把閱讀空間的完整感留給夜色。
+          </div>
+        </div>
+        <div class="pair">
+          <figure class="fig">
+            <button type="button" data-ph="1" aria-label="放大照片：松菸大道門口走讀報到集結">
+              <img loading="lazy" src="img/175759.jpg" alt="傍晚時分工作人員舉著2026臺北城市設計選拔作品走讀活動手牌，參與者在樹影與地面石磚間報到">
+            </button>
+            <figcaption><b>17:57 小圓環報到現場：</b>工作人員高舉走讀活動手牌引導集結，兩側樹燈已悄悄把暖色迎進夜色。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="2" aria-label="放大照片：《浮光綻放》粉紫光球與藍調夜空">
+              <img loading="lazy" src="img/175805.jpg" alt="深寶藍夜空下，《浮光綻放》高低錯落的粉紫色光球在棕櫚與黑板樹叢間發光，後方為製菸工廠窗格">
+            </button>
+            <figcaption><b>《浮光綻放》與魔法藍調：</b>粉紫光球以呼吸節奏在黑板樹與棕櫚之間明滅，後方製菸工廠窗格透出溫暖室內光。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- STAGE 2 -->
+      <section class="stage" id="s2">
+        <div class="st-head">
+          <span class="st-no">STOP 02</span>
+          <span class="st-time">18:05 至 18:15 · 雙使者迎賓出發</span>
+          <span class="st-pill">阿貓 AMOW × 松鴨桑</span>
+        </div>
+        <h2>故事主角走到眼前：陪我們推開時空之門的兩位使者</h2>
+        <div class="prose">
+          <p>開場沒多久，現場響起一陣驚呼與快門聲。策展團隊特別請出兩尊巨型人偶來到小圓環：一邊是眼神犀利、帶著俏皮神氣的黑貓 <b>AMOW（阿貓）</b>，代表<b>策展設計團隊</b>的一員；另一邊則是圓滾滾的白色小鴨<b>松鴨桑</b>，代表<b>松山文創園區</b>。</p>
+          <p>在《松菸夜光花園》的故事設定裡，阿貓與松鴨桑正是<b>開啟時空之門的使者</b>。平常夜晚造訪園區，只能仰望它們在建築立面投影動畫裡奔跑穿梭；只有報名這場走讀的人，才能在現實中跟這兩位使者擊掌合影，聽布林牽起隊伍說一聲「跟著鴨鴨走」，一起沿著古蹟廊道邁向花園核心。</p>
+          <div class="arc-strip" aria-label="展覽三階段敘事軸線">
+            <div class="arc-step">
+              <small>PHASE 01</small>
+              <strong>微光甦醒</strong>
+              <span>從入口小圓環《浮光綻放》開始，喚醒白日熟悉的園區肌理。</span>
+            </div>
+            <div class="arc-step">
+              <small>PHASE 02</small>
+              <strong>光影幻化花朵</strong>
+              <span>穿越色調轉換的樹影廊道，在巴洛克水池看見花的盛放。</span>
+            </div>
+            <div class="arc-step">
+              <small>PHASE 03</small>
+              <strong>時空之門</strong>
+              <span>隨雙使者望向東向立面《夜光劇場》，穿越松菸歷史與未來。</span>
+            </div>
+          </div>
+        </div>
+        <div class="pair asym">
+          <figure class="fig">
+            <button type="button" data-ph="3" aria-label="放大照片：黑貓 AMOW 與松鴨桑在《浮光綻放》前同框">
+              <img loading="lazy" src="img/180603.jpg" alt="黑貓 AMOW 與白色松鴨桑站在《浮光綻放》粉紫光球與製菸工廠建築前，圍觀民眾舉起手機拍照">
+            </button>
+            <figcaption><b>走讀限定雙主角同框：</b>黑貓 AMOW 與松鴨桑並肩站在《浮光綻放》前迎賓，全場手機瞬間高舉搶拍。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="4" aria-label="放大照片：統籌布林於雙吉祥物旁持麥克風導覽">
+              <img loading="lazy" src="img/180935.jpg" alt="導覽員布林拿著平板與麥克風站在阿貓與松鴨桑身旁向學員說明展覽概念">
+            </button>
+            <figcaption><b>圓環旁的開場解說：</b>布林手持平板講述「開啟時空」的故事主軸，阿貓與松鴨桑就在身旁一起聽講。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- STAGE 3 -->
+      <section class="stage" id="s3">
+        <div class="st-head">
+          <span class="st-no">STOP 03</span>
+          <span class="st-time">18:15 至 18:22 · 巴洛克花園</span>
+          <span class="st-pill rose">古蹟水池與色調轉換</span>
+        </div>
+        <h2>樹影染上珊瑚紅，在零鑽孔的古蹟水池看見花開</h2>
+        <div class="prose">
+          <p>沿著磚石步道轉進園區中庭，布林提醒大家先停在花園入口回望角度：兩旁樹木被染上截然不同的<b>琥珀橘與珊瑚紅色調</b>，正是宣告大家正式跨入「<b>時空轉換</b>」的視覺暗號。原本白天熟悉到不能再熟悉的<b>巴洛克花園</b>，在入夜燈光重新雕塑之下，連空氣節奏都安靜了下來。</p>
+          <p>走到花園正中央的<b>噴水池</b>前，水波倒映著青綠底光，池緣一圈柔和的粉紅燈帶環繞整座池體。這件水池光影裝置象徵著「<b>花的盛放</b>」，站在水池邊的那一刻，代表旅程已經從外圍序章踏入花園核心。</p>
+          <div class="callout a">
+            <b>古蹟水池的安全課題：</b>因為噴水池本身同樣是受保護的<b>古蹟設施</b>，施工團隊<b>完全不能打釘、鑽洞或以膠帶綁紮固定</b>。所有燈具只能採非侵入式的結構直接安放於水池上方，同時還得反覆測試長期泡水環境的電力絕緣與防水安全，讓水柱弧線與光圈在夜裡安穩共舞。
+          </div>
+        </div>
+        <figure class="fig wide">
+          <button type="button" data-ph="5" aria-label="放大照片：進入巴洛克花園時的紅光樹影廊道">
+            <img loading="lazy" src="img/181643.jpg" alt="走進巴洛克花園的視角，左側大樹被照成橘紅色，松鴨桑在人群前方領路，遠方噴水池與建築光雕已亮起">
+          </button>
+          <figcaption><b>跨入時空的臨界點：</b>左側樹冠轉換為橘紅光色，松鴨桑在隊伍前頭帶路，正前方噴水池與東向立面的藍色光雕已在視野裡展開。</figcaption>
+        </figure>
+        <div class="pair">
+          <figure class="fig">
+            <button type="button" data-ph="6" aria-label="放大照片：巴洛克花園噴水池零鑽孔環狀燈條">
+              <img loading="lazy" src="img/181944.jpg" alt="巴洛克花園噴水池近景，池緣架設粉紅色環狀燈條與水下綠光，後方可見臺北大巨蛋白色弧形屋頂">
+            </button>
+            <figcaption><b>零鑽孔的水池光圈：</b>沿池緣置放的粉紅燈帶與水下綠光不傷古蹟一磚一石，背後還能望見臺北大巨蛋的銀白弧形屋頂。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="7" aria-label="放大照片：巴洛克花園橘紅照明樹冠與雙吉祥物">
+              <img loading="lazy" src="img/181827.jpg" alt="夜色中巴洛克花園古樹被打亮成金橘色，人群與阿貓、松鴨桑站在暖光下仰望">
+            </button>
+            <figcaption><b>樹冠上的暖橘光影：</b>老樹枝葉在投射燈下呈現宛如秋楓的質感，雙使者隱身在人潮裡陪大家停留取景。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- STAGE 4 -->
+      <section class="stage" id="s4">
+        <div class="st-head">
+          <span class="st-no">STOP 04</span>
+          <span class="st-time">18:22 至 18:45 · 東向製菸工廠立面</span>
+          <span class="st-pill">《夜光劇場》三部曲</span>
+        </div>
+        <h2>百年牆面的光影劇場：鐵道、音樂與未來巴洛克之森</h2>
+        <div class="prose">
+          <p>繞過噴水池面向<b>東向製菸工廠建築立面</b>，廣場上矗立的黑色 <b>Truss 投影燈塔</b>正把巨幅畫面精準打在老廠房的水平窗格與山牆之上。更驚喜的是，光影並沒有停在牆面，而是順著視覺透視一路延伸鋪滿我們腳下的石磚廣場，讓每位站在中庭的觀眾都身處光海之中。</p>
+          <p>這座戶外舞台每晚輪番上演三部截然不同的<b>《夜光劇場》</b>創作，各自用動畫、搖滾樂與數位生態點雲，替松菸寫下跨時空的註腳：</p>
+
+          <div class="playbill" aria-label="夜光劇場三部曲節目單">
+            <article class="play-card r">
+              <span class="play-tag">ACT 01 · 約 6 分鐘 · 歷史與鐵道</span>
+              <h3>《FUSIO》</h3>
+              <div class="play-credit">配樂：MANDARK（甜約翰、I Mean Us 主唱兼鍵盤手）</div>
+              <p>由<b>松鴨桑與阿貓</b>在畫面裡引路穿梭，以流動光影逐一重現<b>松菸歷史</b>與<b>鐵道記憶</b>，並疊合當代創作者能量與大巨蛋流行文化，在空靈多變的旋律中穿越時間長廊。</p>
+            </article>
+            <article class="play-card">
+              <span class="play-tag">ACT 02 · 戶外沉浸式音樂劇場</span>
+              <h3>《眠月線》</h3>
+              <div class="play-credit">音樂共創：康士坦的變化球</div>
+              <p>以同名歌曲描繪的<b>內在旅程</b>為起點，將關於<b>意識流動、時間感與存在狀態</b>的想像轉譯為專屬松菸的光影體驗，讓壯闊音樂層次與建築投影直擊心底。</p>
+            </article>
+            <article class="play-card c">
+              <span class="play-tag">ACT 03 · 跨時空生態生命體</span>
+              <h3>《夜光・巴洛克之森》</h3>
+              <div class="play-credit">章節：靜止的時間 → 城市森林 → 綻放節奏 → 生態跳島</div>
+              <p>微光喚醒冰河時期的<b>台灣海棗</b>與心形<b>姑婆芋</b>葉片，山茶花轉向時尚巨型裝置，過冬<b>蒼鷺</b>化作霓虹點雲，最後由窗框擴散<b>生物發光</b>，定義古蹟活著的未來姿態。</p>
+            </article>
+          </div>
+
+          <p>站在現場抬頭望向這面百年牆體，會同時看到一種只有松菸才有的城市張力：老工廠格子窗內透著暖黃燈火，屋頂背後卻拔起信義區摩天玻璃高樓，形成強烈的時代並置。接近尾聲的 18:42，我們正好迎上<b>《FUSIO》</b>的精彩段落：藍白光束勾勒出<b>白色鐵道線條</b>，從建築山牆一路奔流橫越腳下廣場，就像百年前運菸的鐵路在夜色裡重新鳴笛出發。</p>
+        </div>
+
+        <div class="pair">
+          <figure class="fig">
+            <button type="button" data-ph="8" aria-label="放大照片：東向製菸工廠立面與地面幾何光影投影">
+              <img loading="lazy" src="img/182028.jpg" alt="東向製菸工廠立面投影出藍綠黃幾何光雕，相同圖騰也一路鋪展到前景石磚地面">
+            </button>
+            <figcaption><b>牆面與地面連成一體：</b>藍綠金交織的幾何投影從東向立面延伸至廣場地磚，右側遠景閃耀著當代都市高樓燈光。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="9" aria-label="放大照片：廣場黑色投影塔架與雙吉祥物同框">
+              <img loading="lazy" src="img/182043.jpg" alt="花園廣場中的黑色金屬桁架投影燈塔下，阿貓與松鴨桑站在發光地磚上與群眾互動">
+            </button>
+            <figcaption><b>幕後燈塔下的重逢：</b>高聳的黑色投影桁架守在花園中央，阿貓與松鴨桑在發光地面陪著學員仰望建築。</figcaption>
+          </figure>
+        </div>
+
+        <div class="pair portrait-split" style="margin-top:16px">
+          <figure class="fig portrait">
+            <button type="button" data-ph="10" aria-label="放大照片：古蹟窗格、紅光樹冠與現代摩天大樓對望">
+              <img loading="lazy" src="img/183227.jpg" alt="直幅構圖仰望東向製菸工廠窗格與紅色投射樹影，正後方拔起高聳現代玻璃大樓">
+            </button>
+            <figcaption><b>古蹟屋脊上的時代天際線：</b>水平窗格與紅光樹梢之後，現代玻璃大樓靜靜聳立在雲影夜空下，寫實呈現新舊共生的台北夜色。</figcaption>
+          </figure>
+          <figure class="fig portrait">
+            <button type="button" data-ph="11" aria-label="放大照片：《FUSIO》鐵道光影從牆面延伸至腳下廣場">
+              <img loading="lazy" src="img/184236.jpg" alt="《夜光劇場：FUSIO》實景，藍白光束與白色鐵軌光影交叉覆蓋在東向製菸工廠立面與前方地面">
+            </button>
+            <figcaption><b>《FUSIO》鐵道記憶實景：</b>藍白光流與交錯鐵軌從製菸工廠牆面奔流到腳下石磚，把歷史空間感一次拉進觀眾身邊。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- EPILOGUE -->
+      <section class="epilogue" id="afterword" aria-label="走讀後記">
+        <div class="ep-head">
+          <h2>走讀後記：只有走進現場，光才真正開始流動</h2>
+          <p>一個小時不長，卻把平日熟悉的松菸園區，重新打開成另一個在夜間才甦醒的時空層。</p>
+        </div>
+        <div class="ep-grid">
+          <article class="ep-card">
+            <h3>1. 唯一：雙使者陪走的非日常體驗</h3>
+            <p>一般晚上路過巴洛克花園，阿貓與松鴨桑只存在於光雕投影裡；這場走讀讓兩尊角色實體走出來領隊，從小圓環一路相伴到東向廣場，成為這晚獨一無二的儀式感。</p>
+          </article>
+          <article class="ep-card">
+            <h3>2. 稍縱即逝：一小時看盡天色遞變</h3>
+            <p>從 17:40 報到時天空還透著靛藍，到 18:18 噴水池金鐘亮起、18:42 徹底入夜迎來《FUSIO》鐵道投影，同一條散步動線在六十分鐘內變換了好幾層光影質感。</p>
+          </article>
+          <article class="ep-card">
+            <h3>3. 要來才看得見：藏起來的古蹟工法</h3>
+            <p>現場刻意沒有插滿說明牌，如果沒有統籌布林指出《浮光綻放》避開黑板樹根的互拉線材、以及水池完全零鑽孔的置放方式，很容易以為它們只是普通的裝飾燈。</p>
+          </article>
+          <article class="ep-card">
+            <h3>4. 歷史場域的夜間新想像</h3>
+            <p>多數人對松菸的記憶停留在白天的展覽與市集，經過這晚才深刻感受到，當燈光、原創配樂與生態點雲包覆整座巴洛克花園時，百年菸廠在夜裡依然持續呼吸。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- STICKY RIGHT SIDEBAR -->
+    <aside class="rail" aria-label="本場章節索引與夜間檔案">
+      <div class="rail-card">
+        <h3>章節索引 <small>INDEX</small></h3>
+        <ul class="toc">
+          <li><a href="#s1"><span>01</span>小圓環序章《浮光綻放》</a></li>
+          <li><a href="#s2"><span>02</span>AMOW 阿貓與松鴨桑同行</a></li>
+          <li><a href="#s3"><span>03</span>巴洛克花園與零鑽孔水池</a></li>
+          <li><a href="#s4"><span>04</span>東向立面《夜光劇場》三部曲</a></li>
+          <li><a href="#afterword"><span>後記</span>只有現場才遇得到的瞬間</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>夜色移動時間軸 <small>TIMELINE</small></h3>
+        <ul class="timeline">
+          <li><b>17:40</b>松菸大道門口小圓環報到集結</li>
+          <li><b>17:58</b>藍調時刻點亮《浮光綻放》呼吸光球</li>
+          <li><b>18:05</b>AMOW 阿貓與松鴨桑登場，布林導覽開場</li>
+          <li><b>18:16</b>穿越琥珀紅光樹影廊道，踏入巴洛克花園</li>
+          <li><b>18:19</b>水池前解析零鑽孔與水中電力安全工法</li>
+          <li><b>18:20</b>東向製菸工廠立面光雕與廣場地面投影</li>
+          <li><b>18:42</b>遇見《FUSIO》白色鐵道光影奔流腳下</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>策展與空間檔案 <small>DOSSIER</small></h3>
+        <div class="fact-list">
+          <div class="fact-row">
+            <small>主辦與選拔背景</small>
+            <b>2026 臺北城市設計選拔</b>入圍作品第 4 站走讀
+          </div>
+          <div class="fact-row">
+            <small>創作策展團隊</small>
+            <b>福利事國際有限公司（FREES DESIGN）</b>：策展人 馮建彰、統籌 布林、視覺設計 NEMO
+          </div>
+          <div class="fact-row">
+            <small>古蹟友善原則</small>
+            <b>不設多餘立牌</b>、<b>預先探勘黑板樹根</b>改以線材互固定、<b>水池零鑽孔</b>直接安放燈環
+          </div>
+          <div class="fact-row">
+            <small>常態觀展時段</small>
+            <b>2026/12/31 前</b>每日 18:00–22:00 免費參觀（遇活動順延至活動結束）
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer>
+  <span>2026/10/02 參加「2026 臺北城市設計選拔作品走讀：第 4 站｜松菸夜光花園」（福利事國際有限公司設計團隊導覽）的現場筆記</span>
+  <a href="#top">回到頁首 ↑</a>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a href="../haishan/index.html"><small>‹ 較新的一場・2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a><a class="nx" href="../adachi/index.html"><small>較早的一場・2026/10/02 ›</small>足立仁與他的南方家屋</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  const btns=[...document.querySelectorAll('button[data-ph]')];
+  const items=btns.map((b,idx)=>{
+    const img=b.querySelector('img');
+    const fig=b.closest('figure');
+    const cap=fig&&fig.querySelector('figcaption')?fig.querySelector('figcaption').textContent:img.alt;
+    b.dataset.idx=idx;
+    return {src:img.getAttribute('src'),alt:img.alt,cap};
+  });
+  const lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+  let cur=0;
+  const show=i=>{
+    cur=(i+items.length)%items.length;
+    const x=items[cur];
+    im.src=x.src;
+    im.alt=x.alt;
+    cp.textContent=`${x.cap}　（${cur+1}/${items.length}）`;
+  };
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('button[data-ph]');
+    if(b){show(+b.dataset.idx);lb.classList.add('on');document.getElementById('lbx').focus();}
+  });
+  document.getElementById('lbp').onclick=()=>show(cur-1);
+  document.getElementById('lbn').onclick=()=>show(cur+1);
+  const close=()=>lb.classList.remove('on');
+  document.getElementById('lbx').onclick=close;
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(cur-1);
+    if(e.key==='ArrowRight')show(cur+1);
+  });
+}
+</script>
+</body>
+</html>
