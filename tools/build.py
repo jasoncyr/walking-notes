@@ -142,7 +142,7 @@ def build_home(W):
 
 def main():
     W = json.load(open(os.path.join(ROOT, "walks.json"), encoding="utf-8"))
-    W.sort(key=lambda x: (x["d"], x["k"]), reverse=True)
+    W.sort(key=lambda x: x["d"], reverse=True)
     missing = [x["k"] for x in W if not os.path.exists(os.path.join(ROOT, "walks", x["k"], "index.html"))]
     if missing:
         sys.exit("walks.json 裡這些場次還沒有頁面：" + ", ".join(missing))
