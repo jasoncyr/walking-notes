@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟（2023/09/22）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f5f6,#0f1317);
+  --paper:light-dark(#ffffff,#171d23);
+  --panel:light-dark(#e9edf0,#1d252d);
+  --ink:light-dark(#182028,#e8edf2);
+  --mute:light-dark(#58636e,#99a4b0);
+  --acc:light-dark(#c84b11,#ff8a50);
+  --acc-soft:light-dark(#fcece4,#2e1d14);
+  --teal:light-dark(#165e54,#63c7b8);
+  --teal-soft:light-dark(#e3f1ee,#132825);
+  --volt:light-dark(#1b4f82,#7ab8f5);
+  --volt-soft:light-dark(#e6eff8,#152333);
+  --line:light-dark(#d8dfe6,#28313b);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* Keyword bolding in primary accent color */
+.prose b,.prose strong,.rare-card b,.comp-card b,.bay-card b,.sci-card b,.af-card b,.callout b{
+  color:var(--acc);font-weight:700;
+}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(460px,68vh,650px);display:flex;align-items:flex-end;background:#10161c;color:#f3f6f8;overflow:hidden;border-bottom:4px solid var(--acc)}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;filter:saturate(.96) contrast(1.03)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,19,24,.28) 0%,rgba(14,19,24,.62) 48%,rgba(11,15,20,.95) 100%)}
+.hero-zoom{position:absolute;right:max(3.5vw,16px);top:16px;z-index:3;border:1px solid rgba(255,255,255,.35);background:rgba(15,20,25,.66);backdrop-filter:blur(6px);color:#f3f6f8;font:500 13px/1 "Noto Sans TC",sans-serif;padding:9px 14px;border-radius:999px;cursor:pointer;transition:background .18s}
+.hero-zoom:hover{background:rgba(15,20,25,.9)}
+.hero-zoom img{display:none}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1140px;margin:0 auto;padding:56px max(3.5vw,20px) 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.1em;color:#ffb894;background:rgba(200,75,17,.26);border:1px solid rgba(255,155,107,.45);padding:5px 14px;border-radius:999px;margin-bottom:14px;backdrop-filter:blur(4px)}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.15;font-weight:800;color:#fff}
+.hero h1 span{display:block;font-size:clamp(19px,2.7vw,28px);font-weight:600;color:#dce3ea;margin-top:8px}
+.hero-lead{margin:14px 0 0;max-width:66ch;font-size:16px;line-height:1.78;color:rgba(243,246,248,.92)}
+.hero-lead b{color:#ffbfa0}
+.telemetry{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:860px;margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.16)}
+.tele-box{background:rgba(16,22,28,.68);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.16);border-left:3px solid #ff8a50;border-radius:8px;padding:10px 12px}
+.tele-box.t{border-left-color:#63c7b8}
+.tele-box.v{border-left-color:#7ab8f5}
+.tele-box strong{display:block;font:800 17px/1.25 "Noto Serif TC",serif;color:#fff}
+.tele-box span{display:block;font-size:12px;color:rgba(220,227,234,.82);margin-top:3px}
+
+/* Meta Ribbon */
+.meta-strip{background:#161e26;color:#d6dee6;border-bottom:1px solid rgba(255,255,255,.08)}
+.meta-grid{max-width:1140px;margin:0 auto;padding:15px max(3.5vw,20px);display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 24px;font-size:13.5px}
+.meta-grid div b{display:block;font-size:11.5px;letter-spacing:.08em;color:#ff9e70;margin-bottom:2px}
+.meta-grid a{color:#fff;text-underline-offset:3px}
+
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(3.5vw,20px)}
+
+/* Bento Rarity Strip */
+.rare-band{padding:32px 0 24px;border-bottom:1px solid var(--line)}
+.sec-title{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 18px;margin-bottom:16px}
+.sec-title h2{font-size:clamp(22px,2.8vw,28px)}
+.sec-title p{margin:0;color:var(--mute);font-size:14.5px}
+.rare-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.rare-card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:10px;padding:15px 16px;box-shadow:0 4px 14px rgba(0,0,0,.03)}
+.rare-card.t{border-top-color:var(--teal)}
+.rare-card.v{border-top-color:var(--volt)}
+.rare-tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--acc-soft);color:var(--acc);margin-bottom:8px}
+.rare-card.t .rare-tag{background:var(--teal-soft);color:var(--teal)}
+.rare-card.v .rare-tag{background:var(--volt-soft);color:var(--volt)}
+.rare-card h3{font-size:16.5px;line-height:1.35;margin-bottom:6px}
+.rare-card p{margin:0;font-size:14px;line-height:1.65;color:var(--mute)}
+
+/* Two-Substation Comparison */
+.comp-band{padding:28px 0 32px;border-bottom:1px solid var(--line)}
+.comp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.comp-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px 22px;position:relative}
+.comp-card.old{border-left:5px solid var(--acc)}
+.comp-card.new{border-left:5px solid var(--teal)}
+.comp-kicker{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--acc);margin-bottom:4px}
+.comp-card.new .comp-kicker{color:var(--teal)}
+.comp-card h3{font-size:20px;margin-bottom:10px}
+.comp-card ul{margin:0;padding-left:1.2em;font-size:15px;line-height:1.72}
+.comp-card li{margin:.38em 0}
+.comp-card li::marker{color:var(--acc)}
+.comp-card.new li::marker{color:var(--teal)}
+
+/* Sticky Chapter Jump Ribbon */
+.chapter-bar{position:sticky;top:8px;z-index:12;margin:24px auto 12px;padding:10px 14px;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;box-shadow:0 8px 22px rgba(0,0,0,.06);display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.cb-label{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--teal);margin-right:4px}
+.chapter-bar a{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;transition:border-color .15s,background .15s}
+.chapter-bar a:hover{border-color:var(--acc);background:var(--acc-soft)}
+.chapter-bar a span{color:var(--acc);font-weight:800;font-size:12px}
+
+/* Depth-Rail Timeline Stops */
+.timeline-wrap{position:relative;padding:10px 0 20px}
+.stop-row{display:grid;grid-template-columns:132px minmax(0,1fr);gap:24px;padding:34px 0;border-bottom:1px solid var(--line)}
+.depth-rail{position:relative;padding-top:4px}
+.depth-badge{display:inline-flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:10px 12px;width:100%}
+.depth-badge.t{border-top-color:var(--teal)}
+.depth-badge.v{border-top-color:var(--volt)}
+.depth-badge .lvl{font:800 18px/1.15 "Noto Serif TC",serif;color:var(--acc)}
+.depth-badge.t .lvl{color:var(--teal)}
+.depth-badge.v .lvl{color:var(--volt)}
+.depth-badge .tm{font-size:12.5px;color:var(--mute);font-weight:600}
+.depth-badge .loc{font-size:12px;color:var(--ink);margin-top:2px;line-height:1.4}
+
+.stop-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.stop-no{font:800 13px "Noto Sans TC",sans-serif;background:var(--ink);color:var(--bg);padding:2px 9px;border-radius:4px;letter-spacing:.05em}
+.pill{font-size:12px;font-weight:700;padding:2px 9px;border-radius:4px;background:var(--acc-soft);color:var(--acc)}
+.pill.t{background:var(--teal-soft);color:var(--teal)}
+.pill.v{background:var(--volt-soft);color:var(--volt)}
+.prose h3{font-size:clamp(22px,2.8vw,28px);line-height:1.3;margin-bottom:12px}
+.prose p{margin:.75em 0;font-size:16.5px}
+.prose ul{margin:10px 0;padding-left:1.25em}
+.prose li{margin:.4em 0}
+.prose li::marker{color:var(--acc)}
+
+/* Callouts */
+.callout{margin:16px 0 0;padding:14px 18px;background:var(--teal-soft);border-left:4px solid var(--teal);border-radius:0 10px 10px 0;font-size:15px;line-height:1.72}
+.callout.warn{background:var(--acc-soft);border-left-color:var(--acc)}
+.callout.volt{background:var(--volt-soft);border-left-color:var(--volt)}
+
+/* Figures & Photo Grids */
+.fig{margin:0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--panel);box-shadow:0 8px 22px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.wide img{aspect-ratio:16/9}
+.fig button:hover img{transform:scale(1.025)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.58;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.split-2{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:start}
+.split-2.rev{grid-template-columns:.95fr 1.1fr}
+.grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:20px}
+.grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.stack{display:grid;gap:18px}
+
+/* B3F 5-Bay Engineering Matrix */
+.bay-grid{display:grid;gap:22px;margin-top:22px}
+.bay-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:0 6px 20px rgba(0,0,0,.04)}
+.bay-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding-bottom:10px;margin-bottom:12px}
+.bay-head h4{font-size:19px;color:var(--ink)}
+.bay-code{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--teal);background:var(--teal-soft);padding:3px 9px;border-radius:4px}
+.bay-card p{margin:.5em 0 0;font-size:15.5px;line-height:1.75}
+
+/* EMF Meter Bar */
+.emf-panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 4px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.emf-cell{border-left:3px solid var(--teal);padding-left:12px}
+.emf-cell.lim{border-left-color:var(--acc)}
+.emf-cell small{display:block;font-size:12px;color:var(--mute)}
+.emf-cell strong{display:block;font:800 22px/1.2 "Noto Serif TC",serif;color:var(--teal);margin:2px 0}
+.emf-cell.lim strong{color:var(--acc)}
+.emf-cell span{font-size:13px;color:var(--mute)}
+
+/* Science Primer Band */
+.sci-band{margin:34px 0 12px;padding:28px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--volt);border-radius:14px}
+.sci-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.sci-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.sci-card h3{font-size:17px;color:var(--volt);margin-bottom:8px}
+.sci-card p{margin:0;font-size:14.5px;line-height:1.7}
+
+/* Afterword */
+.afterword{margin:28px 0 16px;padding:28px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.af-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.af-card h3{font-size:17px;color:var(--acc);margin-bottom:8px}
+.af-card p{margin:0;font-size:15px;line-height:1.72}
+
+footer{max-width:1140px;margin:24px auto 12px;padding:16px max(3.5vw,20px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(10,12,15,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 110px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:15px;max-width:900px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:900px){
+  .telemetry,.rare-grid,.comp-grid,.split-2,.split-2.rev,.grid-3,.sci-grid,.af-grid,.emf-panel{grid-template-columns:1fr;gap:18px}
+  .stop-row{grid-template-columns:1fr;gap:14px}
+  .depth-badge{display:flex;flex-direction:row;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 14px}
+}
+@media(max-width:600px){
+  .grid-2{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img{transition:none}
+  .fig button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・93 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html" aria-current="page"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html" aria-current="page"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2023/09/22</span></div>
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/103218.jpg" alt="戴著白色安全帽與橘色反光背心的參訪民眾站在新民地下三樓 161kV 氣封開關設備前仰望">
+  <button class="hero-zoom" type="button" data-ph="103218" aria-label="放大封面原圖：新民變電所地下三樓 161kV GIS 設備大廳">
+    <img src="img/103218.jpg" alt="新民變電所地下三樓 161kV 氣封開關設備大廳現場">
+    放大封面原圖 ⤢
+  </button>
+  <div class="hero-in">
+    <div class="eyebrow">OPEN HOUSE DAY · 2023.09.22 最終場實地筆記</div>
+    <h1>打開變電所<span>從萬華屋外鐵架，潛入板橋新民地下三樓心臟</span></h1>
+    <p class="hero-lead">為溝通<b>華江變電所新建</b>（規劃多目標使用並包含社宅）所面臨的鄰里強烈反彈，台電委託規劃團隊在 8 月 12 日、9 月 9 日與 9 月 22 日舉辦僅此三場的免費「<b>打開變電所</b>」公眾參訪。這一天正是<b>最終壓軸場</b>：從萬華<b>兩棵樹公園</b>出發，先直擊仍暴露在陽光下的傳統<b>萬華變電所</b>，再搭遊覽車跨越新店溪，換上安全帽與反光背心走進剛啟用半年的板橋<b>新民多目標變電所</b>地下三樓禁區與<b>電幻一號所</b>，更替身為板橋人的自己賺到一次打開家鄉變電所的寶貴機會。</p>
+    <div class="telemetry" aria-label="本場關鍵數據">
+      <div class="tele-box"><strong>三場限定最終章</strong><span>8/12・9/9・9/22 最後公開參訪</span></div>
+      <div class="tele-box t"><strong>地下 4 層・地上 17 層</strong><span>深入平常不對外開放的 B3F 心臟</span></div>
+      <div class="tele-box v"><strong>161kV → 23kV</strong><span>4 台 60MVA 氣體絕緣變壓器・年供逾 6 億度</span></div>
+      <div class="tele-box"><strong>實測 0.3–1.2 mG</strong><span>遠低於環境部 833 毫高斯規範</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="meta-strip">
+  <div class="meta-grid">
+    <div><b>日期與時間</b>2023 年 9 月 22 日（五）09:30–13:30</div>
+    <div><b>主辦與執行</b>台灣電力公司主辦｜臺北市都市再生學苑萬華無圍牆小組・行遠國際規劃設計執行</div>
+    <div><b>集合起點</b><a href="https://www.google.com/maps/search/%E5%8F%B0%E5%8C%97%E5%B8%82%E8%90%AC%E8%8F%AF%E5%8D%80%E5%A4%A7%E7%90%86%E8%A1%97160%E5%B7%B720%E5%BC%8421%E8%99%9F" target="_blank" rel="noopener">兩棵樹公園（台北市萬華區大理街 160 巷 20 弄 21 號・龍山寺站／時報大樓站）</a></div>
+    <div><b>跨區終點</b><a href="https://www.google.com/maps/search/%E5%8F%B0%E9%9B%BB%E9%9B%BB%E5%B9%BB1%E8%99%9F%E6%89%80" target="_blank" rel="noopener">板橋新民大樓・電幻一號所（新北市板橋區縣民大道二段 1 號）</a></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="rare-band" aria-label="本場限定亮點">
+    <div class="sec-title">
+      <h2>要來參加才看得到：9 月 22 日最終場的四個不可複製瞬間</h2>
+      <p>地面展館天天都看得到，但穿過鐵門走進送電中的地下三樓高壓中樞，只有這一天。</p>
+    </div>
+    <div class="rare-grid">
+      <article class="rare-card">
+        <span class="rare-tag">最終場限定</span>
+        <h3>三梯次的最後一次敞開</h3>
+        <p>因應<b>華江變電所新建</b>的鄰里反彈，台電請規劃團隊在 8/12、9/9 與 <b>9/22</b> 舉辦僅三回的免費參訪。全程遊覽車接送含午餐交流，這天之後便不再重演，對我而言更是難得打開家鄉板橋變電所的機會。</p>
+      </article>
+      <article class="rare-card t">
+        <span class="rare-tag">禁區通行證</span>
+        <h3>換上「貴賓」帽進 B3F</h3>
+        <p>不同於地面開放空間，地下三樓屬<b>高壓電氣管制區</b>，必須配戴白色「貴賓」安全帽、穿上台北供電區營運處橘色反光背心，才能推開不鏽鋼防火門。</p>
+      </article>
+      <article class="rare-card v">
+        <span class="rare-tag">現場小彩蛋</span>
+        <h3>機櫃上的台電「乖乖」與氧氣瓶</h3>
+        <p>新民大樓 <b>2023 年 2 月</b>才剛正式啟用，走進控制室竟看見 164kV 綠色配電盤頂端鎮守著一包聯名綠色「<b>順利台灣</b>」乖乖，出口旁桌面上更列隊擺著隨身氧氣瓶。</p>
+      </article>
+      <article class="rare-card">
+        <span class="rare-tag">地底 × 地面</span>
+        <h3>把 B3F 天井對回馬路人行道</h3>
+        <p>上午站在地下三樓仰望陽光穿過三層樓高的<b>設備吊孔天井</b>；午後活動散場後繞回民權路側，在藍色欄杆旁找到同一塊天井鐵蓋，拼起只有親臨才懂的立體座標。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="comp-band" aria-label="兩座變電所對照">
+    <div class="sec-title">
+      <h2>從地上鐵架到地底四層：為什麼台電要「打開」變電所？</h2>
+      <p>小時候對變電所的印象總是高壓危險與電磁波疑慮；這趟行程刻意把新舊兩座變電所排在同一天前後對看。</p>
+    </div>
+    <div class="comp-grid">
+      <div class="comp-card old">
+        <div class="comp-kicker">STOP A · 傳統屋外型</div>
+        <h3>萬華變電所（地上露天架構）</h3>
+        <ul>
+          <li><b>視覺與環境壓力</b>：高壓鐵架、礙子與變壓器露天排列，鐵門外就是巷道，牆後緊貼著一整排民宅窗戶與冷氣室外機。</li>
+          <li><b>天候與用地限制</b>：暴露在風吹雨淋之下較易受外力或天災影響，也佔據珍貴地面空間，容易引發鄰避心態。</li>
+          <li><b>改建與鄰里溝通的難題</b>：因應未來<b>華江變電所新建</b>（規劃多目標使用並含社宅），當地鄰里出現強烈反彈。因此台電請規劃公司舉辦實地參訪，試圖用對照組證明地下化不僅可行，甚至比屋外型更安全。</li>
+        </ul>
+      </div>
+      <div class="comp-card new">
+        <div class="comp-kicker">STOP B · 新世代地下化多目標</div>
+        <h3>新民多目標變電所（地下 4 層 × 地上 17 層）</h3>
+        <ul>
+          <li><b>藏身新板特區地底</b>：2023 年 2 月啟用，將 <b>4 台 60 MVA 主變壓器</b>（總容量 240 MVA）深埋地下，年供逾 <b>6 億度電</b>，穩定供應約 20 萬戶與板橋三鐵共構核心。</li>
+          <li><b>地上還給市民與城市</b>：地面規劃台灣首座綠能展館「<b>電幻一號所</b>」、服務雙北 10 行政區約百萬戶的台電台北南區營業處（300 位員工進駐），並留設餐飲與休憩空間。</li>
+          <li><b>多層防護與遠端監控</b>：全區改用氣封開關與氣體絕緣設備，加上多層樓板阻隔，讓路過的行人幾乎感覺不到它的存在。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <nav class="chapter-bar" aria-label="路線與章節導覽">
+    <span class="cb-label">垂直降壓路徑</span>
+    <a href="#s1"><span>+0F</span>萬華變電所</a>
+    <a href="#s2"><span>跨溪</span>專車與新民大門</a>
+    <a href="#s3"><span>B1F</span>換裝與樓層剖面</a>
+    <a href="#s4"><span>B3F</span>深入變電心臟</a>
+    <a href="#s5"><span>1F–2F</span>電磁波與電幻一號所</a>
+    <a href="#s6"><span>+0F</span>午餐與天井回望</a>
+    <a href="#science"><span>知識</span>電力補帖</a>
+    <a href="#afterword"><span>後記</span>延伸觀察</a>
+  </nav>
+
+  <main class="timeline-wrap">
+    <!-- STOP 1 -->
+    <article class="stop-row" id="s1">
+      <aside class="depth-rail">
+        <div class="depth-badge">
+          <span class="lvl">+0F 地面</span>
+          <span class="tm">09:30–09:50</span>
+          <span class="loc">萬華糖廍里・兩棵樹公園 → 萬華變電所</span>
+        </div>
+      </aside>
+      <div>
+        <div class="split-2">
+          <div class="prose">
+            <div class="stop-head">
+              <span class="stop-no">STOP 01</span>
+              <span class="pill">出發與對照起點</span>
+            </div>
+            <h3>萬華巷口報到：在露天鐵架前，直面居民的疑慮與提問</h3>
+            <p>早上九點半前，依循行前通知從捷運龍山寺站沿西園路轉進艋舺大道，過時報大樓就抵達大理街 160 巷 20 弄 21 號的<b>兩棵樹公園</b>（糖廍里）長桌簽到。路口綠底路牌正好指著前方不遠的「<b>板橋・華翠大橋</b>」，彷彿預告了待會兒跨溪見證未來樣板的路線。</p>
+            <p>步行幾分鐘來到<b>萬華變電所</b>大門前，導覽團隊拿著印刷圖卡指著門內高聳的鋼構鐵架與瓷礙子解說：傳統<b>屋外型變電所</b>就矗立在公寓窗台正前方，人們每天從門前經過，難免好奇改建時會不會影響周邊住戶。進入一旁工程車停車場空地後，工作人員特別回應社區最關心的施工安全：未來若推動地下化改建，臺電皆會在周邊<b>鄰房設置結構物監測系統</b>，用工程數據確保鄰居建築安全。</p>
+          </div>
+          <figure class="fig">
+            <button type="button" data-ph="093717" aria-label="放大照片：萬華變電所大門前導覽團隊拿圖卡講解">
+              <img loading="lazy" src="img/093717.jpg" alt="萬華變電所工程車出入口鐵門前，導覽人員舉著圖卡對照後方高壓鐵架與住宅大樓講解">
+            </button>
+            <figcaption><b>鐵門內外的城市對望</b>：門後是露天排列的高壓鐵架與礙子，背景緊鄰著滿牆冷氣機的公寓窗戶，正是萬華變電所面臨轉型的真實處境。</figcaption>
+          </figure>
+        </div>
+        <div class="grid-3">
+          <figure class="fig">
+            <button type="button" data-ph="093014" aria-label="放大照片：兩棵樹公園長桌簽到現場">
+              <img loading="lazy" src="img/093014.jpg" alt="學員在萬華糖廍里兩棵樹公園木桌前簽到領取資料">
+            </button>
+            <figcaption><b>09:30 糖廍里公園集合</b>：在早晨陽光灑落的街角公園完成報到，準備展開橫跨雙北的電力探險。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="093549" aria-label="放大照片：大理街 160 巷 20 弄口聽取行前說明">
+              <img loading="lazy" src="img/093549.jpg" alt="眾人站在大理街 160 巷 20 弄與華翠大橋方向路牌下聆聽出發說明">
+            </button>
+            <figcaption><b>指向板橋的路標</b>：街口路牌上的「板橋・華翠大橋」，正好對齊這趟從舊城區走向新特區的行程。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="094227" aria-label="放大照片：進入萬華變電所旁停車場空地討論改建願景">
+              <img loading="lazy" src="img/094227.jpg" alt="導覽團隊與學員站在萬華變電所旁寬闊空地，在藍天白雲下討論社區溝通">
+            </button>
+            <figcaption><b>把疑慮攤在陽光下</b>：在變電所空地直接對話，說明地下化工程的鄰房結構監測與保護機制。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- STOP 2 -->
+    <article class="stop-row" id="s2">
+      <aside class="depth-rail">
+        <div class="depth-badge v">
+          <span class="lvl">跨溪移動</span>
+          <span class="tm">09:50–10:10</span>
+          <span class="loc">接駁專車 → 台電北南區處大門</span>
+        </div>
+      </aside>
+      <div>
+        <div class="prose">
+          <div class="stop-head">
+            <span class="stop-no">STOP 02</span>
+            <span class="pill v">車上移動講堂</span>
+          </div>
+          <h3>車廂裡的電磁場破題：跨過新店溪，遇見孵蛋中的門前草皮</h3>
+          <p>09:47 登上遊覽車往板橋前進，這段二十分鐘的車程一點也沒浪費。導覽老師站在走道前高舉印著「<b>電磁場 FIELDS</b>」、「<b>合法性</b>」與「<b>效益</b>」的鮮明圖卡，抓緊過橋前的空檔先幫大家打底；身後還有專業攝影團隊架著機身一路跟拍，記錄這場難得的公民共學現場。窗外藍天映照著寬闊的<b>新店溪</b>與橋梁弧線，轉眼就進駐高樓林立的新板特區。</p>
+          <p>09:59 抵達<b>台灣電力公司台北南區營業處（新民大樓）</b>玻璃大門，很難想像這棟外觀像科技總部的現代商辦地下，竟藏著年供逾 6 億度電的超高壓樞紐。踏入大門前低頭一瞥，花圃角落立著一塊畫著母鴨的可愛告示牌寫著「<b>孵蛋中，請勿踩踏草皮</b>」，原來這棟大樓一樓店面租給了<b>王品集團（享鴨、青花驕）</b>，這個逗趣的角落正是「<b>享鴨</b>」打造的門口造景，替剛硬的電力基地添了一筆活潑的街區日常感。</p>
+        </div>
+        <div class="grid-2">
+          <figure class="fig">
+            <button type="button" data-ph="094723" aria-label="放大照片：接駁巴士內導覽老師高舉電磁場圖卡講解">
+              <img loading="lazy" src="img/094723.jpg" alt="接駁車上講師手持麥克風與電磁場 FIELDS 圖卡講解，後方有攝影師架機拍攝">
+            </button>
+            <figcaption><b>行駛中的行前預習</b>：乘車赴板橋途中，講師高舉「FIELDS 電磁場」手冊先行破題，後方攝影機同步記錄。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="094930" aria-label="放大照片：車窗外跨過新店溪的橋梁與藍天">
+              <img loading="lazy" src="img/094930.jpg" alt="從巴士車窗望向新店溪河面與拱形橋墩，天空晴朗">
+            </button>
+            <figcaption><b>跨越新店溪</b>：從老萬華街廓穿過水岸藍天，準備進駐 2023 年才剛剛啟用的新板特區電力地標。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="095909" aria-label="放大照片：台電台北南區營業處新民大樓玻璃門面">
+              <img loading="lazy" src="img/095909.jpg" alt="台灣電力公司台北南區營業處玻璃大門與雙側圓形台電徽章">
+            </button>
+            <figcaption><b>看不出變電所的大門</b>：新民大樓整合營業處與展館，站在門外只見明亮的辦公廳與台電徽章。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="100002" aria-label="放大照片：大門旁草皮上寫著孵蛋中請勿踩踏草皮的鴨子告示牌">
+              <img loading="lazy" src="img/100002.jpg" alt="新民大樓門外玉龍草花圃裡立著畫有母鴨的孵蛋中請勿踩踏草皮立牌">
+            </button>
+            <figcaption><b>一樓「享鴨」的門前造景</b>：新民大樓一樓店面出租給王品集團（享鴨、青花驕），花圃裡這塊「孵蛋中」立牌正是享鴨的幽默佈置。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- STOP 3 -->
+    <article class="stop-row" id="s3">
+      <aside class="depth-rail">
+        <div class="depth-badge t">
+          <span class="lvl">B1F 潛入</span>
+          <span class="tm">10:01–10:17</span>
+          <span class="loc">共用車道坡道 → B1F 簡報室</span>
+        </div>
+      </aside>
+      <div>
+        <div class="split-2 rev">
+          <div class="stack">
+            <figure class="fig">
+              <button type="button" data-ph="100157" aria-label="放大照片：沿著汽機車地下停車場坡道走進新民變電所入口">
+                <img loading="lazy" src="img/100157.jpg" alt="學員沿著新民大樓地下停車場車道往下走，一旁有員工騎機車駛出與紅燈號誌">
+              </button>
+              <figcaption><b>從日常車道潛入地底</b>：B1F 為變電所與大樓共用停車場，與騎車進出的日常動線並肩展開。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-ph="100425" aria-label="放大照片：手拿印有貴賓字樣與台電標誌的白色安全帽">
+                <img loading="lazy" src="img/100425.jpg" alt="簡報室座椅椅背掛滿橘色反光背心，手裡捧著印有紅字貴賓與台電徽章的白色安全帽">
+              </button>
+              <figcaption><b>換裝儀式</b>：每張座椅都掛好橘色反光背心，領取「貴賓」安全帽的那一刻，才真切感覺要進禁區了。</figcaption>
+            </figure>
+          </div>
+          <div class="prose">
+            <div class="stop-head">
+              <span class="stop-no">STOP 03</span>
+              <span class="pill t">樓層剖面解密</span>
+            </div>
+            <h3>從共用停車場下潛 B1F：先讀懂地下四層的垂直分工</h3>
+            <p>這座變電所的入口就藏在大樓側邊的地下停車場坡道裡。大夥沿著綠色人行步道避開紅燈號誌與進出的機車走進 B1F，只見安全門旁已擺著手寫「歡迎蒞臨新民變電所參訪」的畫架。進到簡報室，每張藍色折疊椅上整齊套著橘色反光背心，手裡拿著印有紅字「<b>貴賓</b>」的白色工程安全帽，正式進入參訪預備狀態。</p>
+            <p><b>台電輸變電工程處北區施工處</b>同仁透過大螢幕攤開新民大樓的立體結構：這座位於新板特區、緊鄰秀泰影城與板橋車站的建築，採<b>地下 4 層、地上 17 層</b>多目標規劃。變電設施嚴密分層配置：</p>
+            <ul>
+              <li><b>B1F</b>：變電所與多目標共用停車場、自來水池、GIT 散熱器排風道。</li>
+              <li><b>B2F</b>：靜電電容器室、直流電源室、通信室，以及貫穿上下層的 GIT 散熱進出風道與挑空搬運道。</li>
+              <li><b>B3F（本趟重點心臟區）</b>：<b>控制室</b>、<b>23kV GIS 室</b>、所內用電設備室、<b>氣體絕緣變壓器（GIT）室</b>、<b>161kV GIS 室</b>與設備吊孔。</li>
+              <li><b>B4F</b>：電纜整理室，彙整從地底管路進出的超高壓電纜。</li>
+            </ul>
+            <div class="callout"><b>為什麼要先把電壓升到 161kV 再一路降壓？</b>電力輸送功率固定時，電壓越高、電流就越小，在導體裡產生的熱損耗就越低。因此電廠必須靠變電所升到高壓遠距送電，抵達都市負荷中心後，再由新民這類變電所降為 23kV，最後透過配電變壓器降成民用的 380V、220V 與 110V。</div>
+          </div>
+        </div>
+        <div class="grid-2">
+          <figure class="fig">
+            <button type="button" data-ph="101053" aria-label="放大照片：簡報螢幕顯示新民變電所 B1F 至 B4F 縱向剖面圖">
+              <img loading="lazy" src="img/101053.jpg" alt="台電工程處同仁指著螢幕上 B1F 至 B4F 縱向剖面與散熱風道圖解說">
+            </button>
+            <figcaption><b>地下四層剖面圖</b>：從 B1 停車場、B2 電容器室、B3 變壓與開關核心到 B4 電纜整理室，全數精準嵌進大樓地基。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="101136" aria-label="放大照片：簡報螢幕顯示地下 3 樓平面動線規劃">
+              <img loading="lazy" src="img/101136.jpg" alt="螢幕展示地下 3 樓各設備室位置與參訪動線平面圖">
+            </button>
+            <figcaption><b>地下 3 樓空間藍圖</b>：螢幕標示出控制室、23kV GIS、四座主變壓器、161kV GIS 與右側設備吊孔的相對位置。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- STOP 4 -->
+    <article class="stop-row" id="s4">
+      <aside class="depth-rail">
+        <div class="depth-badge">
+          <span class="lvl">B3F 心臟</span>
+          <span class="tm">10:18–10:35</span>
+          <span class="loc">控制室 → 23kV GIS → GIT → 吊孔 → 161kV GIS</span>
+        </div>
+      </aside>
+      <div>
+        <div class="prose">
+          <div class="stop-head">
+            <span class="stop-no">STOP 04</span>
+            <span class="pill">核心禁區五站直擊</span>
+          </div>
+          <h3>走進地下三樓：從綠色乖乖、消弧開關到陽光灑落的三層樓吊孔</h3>
+          <p>扣緊帽帶、換乘貨梯下到 <b>B3F</b>，推開厚重不鏽鋼防火門的瞬間，眼前景象完全顛覆「陰暗潮濕地下室」的想像。亮白牆面配著潔淨的翠綠環氧樹脂地板，天花板懸著橘黃色天車軌道。台電工程人員在 17 分鐘內帶領我們依序走過變電所心臟的五個關鍵節點。</p>
+        </div>
+
+        <div class="bay-grid">
+          <!-- BAY 01 -->
+          <section class="bay-card">
+            <div class="bay-head">
+              <h4>① 控制室：無人化遠端監控與「順利台灣」綠色乖乖</h4>
+              <span class="bay-code">B3F BAY 01 · CONTROL ROOM</span>
+            </div>
+            <p>第一站來到整排墨綠色配電盤林立的<b>控制室</b>。區域型變電所平時採用<b>無人化操作</b>，透過盤後成組的<b>電驛（Relay）</b>進行保護動作，並將紅綠燈號、警報與電流電壓數據回傳調度端遠距遙控。仔細看 M6「<b>社后新民一路</b>」與「<b>新民景星二路</b>」（實時顯示約 <b>164.7 kV</b>）、以及專供捷運板南線的「<b>新民板捷紅線／白線</b>」盤面頂端，居然安靜坐著一包台電聯名綠色「<b>順利台灣</b>」乖乖，台灣工程界最親切的祈福文化，就在這座超高壓地下樞紐裡真實上演。</p>
+            <div class="grid-2">
+              <figure class="fig">
+                <button type="button" data-ph="101958" aria-label="放大照片：眾人戴著貴賓安全帽站在綠色配電控制盤前聆聽解說">
+                  <img loading="lazy" src="img/101958.jpg" alt="戴著貴賓安全帽與橘色背心的參訪者聚集在綠色配電盤前">
+                </button>
+                <figcaption><b>整排 164kV 監控盤面</b>：紅綠燈號清楚標示各條輸電線與「新民板捷紅線／白線」即時運作狀態。</figcaption>
+              </figure>
+              <figure class="fig">
+                <button type="button" data-ph="102040" aria-label="放大照片：綠色配電盤頂端擺著台電版綠色乖乖與工程師記錄">
+                  <img loading="lazy" src="img/102040.jpg" alt="M6 社后新民一路控制盤上方擺著綠色台電乖乖，右下角是台電人員">
+                </button>
+                <figcaption><b>地下三樓的乖乖彩蛋</b>：抬頭一看，「台灣電力公司・順利台灣」綠色乖乖正穩穩守在 164.7 kV 盤面頂端。</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <!-- BAY 02 -->
+          <section class="bay-card">
+            <div class="bay-head">
+              <h4>② 23kV GIS 室與所內用電室：會「滅弧」的箱型開關與 FM-200 消防</h4>
+              <span class="bay-code">B3F BAY 02 · 23kV GIS &amp; FM-200</span>
+            </div>
+            <p>接著步入 <b>23kV 氣封開關設備（GIS）室</b>。銀灰色箱體成排排列，就像超級放大版的家用總電源箱，將所有帶電體密閉包封在容器內，既阻絕環境灰塵濕氣，也大幅降低維護難度。現場工程師特別說明開關內部的「<b>消弧／滅弧</b>」機制：當大電流在重載切換瞬間，開關會立刻消除危險的電弧，避免設備故障或電擊風險。走過通道時，門旁還可見藍牌標示的「<b>所內用電設備室</b>」與紅色「<b>FM-200 氣體滅火系統</b>」手動啟動及緊急暫停控制盤，為高壓電機房建立不導電的氣體滅火防線。</p>
+            <div class="grid-2">
+              <figure class="fig">
+                <button type="button" data-ph="102643" aria-label="放大照片：23kV 氣封開關設備室整排銀灰色開關箱與銅排">
+                  <img loading="lazy" src="img/102643.jpg" alt="23kV GIS 室內整排密閉金屬開關櫃與上方貫穿的銅匯流排">
+                </button>
+                <figcaption><b>放大版家用電源箱</b>：23kV GIS 將帶電體全數封入箱體，兼顧重載切斷時的滅弧安全與低維護成本。</figcaption>
+              </figure>
+              <figure class="fig">
+                <button type="button" data-ph="102653" aria-label="放大照片：所內用電設備室外的 FM-200 氣體滅火控制盤">
+                  <img loading="lazy" src="img/102653.jpg" alt="藍色所內變電室 FM200 控制盤與紅色手動啟動及緊急暫停按鈕盒">
+                </button>
+                <figcaption><b>FM-200 氣體滅火防線</b>：變電設備室禁止灑水救災，全面配置氣體自動滅火系統與緊急暫停裝置。</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <!-- BAY 03 -->
+          <section class="bay-card">
+            <div class="bay-head">
+              <h4>③ 1 號配電變壓器室（GIT）：百葉窗後的低頻嗡鳴與現場電磁實測</h4>
+              <span class="bay-code">B3F BAY 03 · 60MVA GIT</span>
+            </div>
+            <p>轉進「<b>一號配電變壓器室</b>」走廊，隔著金屬百葉窗望進去，就是以<b>六氟化硫（SF6）</b>為絕緣介質的<b>氣體絕緣變壓器（GIT）</b>。這裡肩負關鍵的降壓任務，把 <b>161kV</b> 超高壓降至 <b>23kV</b>，每台容量高達 <b>60 MVA</b>。站在走廊外已能聽見機器穩定運作的低頻嗡嗡聲，身旁黃帽工程師直接舉起手上的<b>電磁波測試儀</b>緊貼百葉窗前實測給大家看，用當場跳出的數字取代抽象想像。</p>
+            <div class="grid-2">
+              <figure class="fig">
+                <button type="button" data-ph="102806" aria-label="放大照片：氣體絕緣變壓器 GIT 說明海報與導覽人員解說">
+                  <img loading="lazy" src="img/102806.jpg" alt="戴黃色工程帽的導覽員在氣體絕緣變壓器 GIT 說明看板旁解說">
+                </button>
+                <figcaption><b>GIT 規格揭密</b>：以六氟化硫絕緣，將 161kV 降至 23kV，每台容量 60MVA 並具備快速隔離故障能力。</figcaption>
+              </figure>
+              <figure class="fig">
+                <button type="button" data-ph="102901" aria-label="放大照片：工程師在 GIT 變壓器室百葉窗前舉起電磁波測試儀">
+                  <img loading="lazy" src="img/102901.jpg" alt="黃帽工程師背著藍燈擴音器，在變壓器室百葉窗前手持電磁波儀器向民眾示範">
+                </button>
+                <figcaption><b>百葉窗前的即時實測</b>：聽見變壓器低頻運作聲的同時，台電同仁直接舉起檢測儀對著鐵窗讀取數值。</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <!-- BAY 04 -->
+          <section class="bay-card">
+            <div class="bay-head">
+              <h4>④ 設備搬運道與挑高吊孔：10 噸拉錨環、空心磚牆與地底天光</h4>
+              <span class="bay-code">B3F BAY 04 · HOISTING SHAFT</span>
+            </div>
+            <p>穿過寬敞的地下搬運道時，腳邊白牆嵌著一枚厚實鐵環，牌子寫著「<b>柱側拉錨荷重 10 噸</b>」，因為這些數十噸重的主變壓器當年正是先經由垂直貫通至地面的<b>設備吊孔</b>一路垂降進 B3F，再用拉錨拖曳就位。等巨獸般的設備全數安裝妥當後，才砌起樓層隔間；且部分牆面刻意採用<b>空心磚牆</b>，方便未來大型機器汰換維修時局部拆除進出。抬頭仰望這座三層樓高的挑高天井，竟看見地表陽光透過金屬格柵斜斜灑進地下三樓！</p>
+            <div class="grid-2">
+              <figure class="fig">
+                <button type="button" data-ph="103013" aria-label="放大照片：牆腳標示柱側拉錨荷重 10 噸的金屬掛環">
+                  <img loading="lazy" src="img/103013.jpg" alt="白色牆面下方固定著厚實金屬拉環，上方標示柱側拉錨荷重 10 噸">
+                </button>
+                <figcaption><b>10 噸拉錨的秘密</b>：巨型設備進駐地下三樓後，靠牆腳這些重型拉錨一點一點牽引定位。</figcaption>
+              </figure>
+              <figure class="fig">
+                <button type="button" data-ph="103133" aria-label="放大照片：從地下三樓設備吊孔仰望上方直達地面的天光與格柵">
+                  <img loading="lazy" src="img/103133.jpg" alt="從地下三樓垂直設備吊孔向上仰望，陽光穿透頂端金屬格柵形成光影線條">
+                </button>
+                <figcaption><b>從 B3F 仰望地表陽光</b>：當年讓整座變壓器垂降進地底的設備吊孔，如今成了地下三樓唯一看得見天光的井道。</figcaption>
+              </figure>
+            </div>
+          </section>
+
+          <!-- BAY 05 -->
+          <section class="bay-card">
+            <div class="bay-head">
+              <h4>⑤ 161kV SF6 GIS 室：銀色圓柱匯流排與出口旁的氧氣瓶</h4>
+              <span class="bay-code">B3F BAY 05 · 161kV GIS &amp; SAFETY</span>
+            </div>
+            <p>壓軸來到規模最壯觀的 <b>161kV 氣封開關設備（GIS）室</b>。一字排開的銀灰色巨大圓柱體，正面清楚標示著「<b>161KV 一號匯流排</b>」與「<b>二號匯流排</b>」，所有金屬導體全數密封在充有六氟化硫的耐壓筒體裡，徹底免除傳統屋外開關生鏽與感電的風險，上方還架著維修用的黃色大型天車。走出 B3F 搭乘電梯前，轉角木桌上擺滿了<b>隨身氧氣瓶</b>，細節裡藏著地下氣體絕緣機房嚴謹的安全防護標準。</p>
+            <div class="grid-2">
+              <figure class="fig">
+                <button type="button" data-ph="103314" aria-label="放大照片：161kV 氣封開關設備一號與二號匯流排及黃色天車">
+                  <img loading="lazy" src="img/103314.jpg" alt="白淨機房內成排 161KV 一號與二號匯流排氣封開關設備，上方為黃色天車">
+                </button>
+                <figcaption><b>超高壓地下艦隊</b>：全密封的 161kV 匯流排取代露天鐵塔開關，乾淨程度宛如半導體無塵廠房。</figcaption>
+              </figure>
+              <figure class="fig">
+                <button type="button" data-ph="103535" aria-label="放大照片：離開地下三樓前桌面上整排擺放的隨身氧氣瓶">
+                  <img loading="lazy" src="img/103535.jpg" alt="地下三樓出口旁木桌擺著十多瓶藍白瓶身的隨身氧氣罐，戴安全帽學員正在拍照">
+                </button>
+                <figcaption><b>深層空間的安全細節</b>：電梯廳旁的配電盤下備齊一排隨身氧氣瓶，提醒人們地下機房嚴密的安全規範。</figcaption>
+              </figure>
+            </div>
+          </section>
+        </div>
+      </div>
+    </article>
+
+    <!-- STOP 5 -->
+    <article class="stop-row" id="s5">
+      <aside class="depth-rail">
+        <div class="depth-badge t">
+          <span class="lvl">1F–2F 展館</span>
+          <span class="tm">11:10–11:50</span>
+          <span class="loc">B1F 問答 → 電磁場顯示盤 → 電幻一號所</span>
+        </div>
+      </aside>
+      <div>
+        <div class="prose">
+          <div class="stop-head">
+            <span class="stop-no">STOP 05</span>
+            <span class="pill t">電磁波釋疑 × 綠能展館</span>
+          </div>
+          <h3>回到地面看見 0.7 mG：走進台灣首座綠能展示館「電幻一號所」</h3>
+          <p>返回 B1F 簡報室卸下裝備前，工作人員再次替大家梳理最容易被誤解的數字：環境部訂定的極低頻磁場管制參考位準值為 <b>833 毫高斯（mG）</b>，而且是指長時間處於該環境的標準。緊接著在 11:11 走出新民大樓地面層，轉個彎抬頭就看見外牆柱子上掛著一具面向所有路人的「<b>電磁場顯示盤</b>」，上面跳動著當下即時數值：平均僅 <b>0.7 mG</b>，三個測點分別為 <b>1.2、0.8、0.3 mG</b>，與家裡使用吹風機或吸塵器的電磁波強度相近，遠低於法規門檻。</p>
+          <p>緊鄰同一棟大樓的藍色斜坡入口，就是台電把鄰避空間翻轉成市民客廳的代表作「<b>電幻一號所 TAIPOWER D/S ONE</b>」。走進一樓 <b>D/S ONE GALLERY</b>「綠燈泡新銳設計展」，看見年輕設計團隊將永續能源與模型放進透明玻璃盒裡；接著上到二樓互動展區，從桌上拿著導電油墨卡片拼出基本電路、串聯與並聯的桌遊教具，到感應人體動作的巨型光影投影牆「<b>溫室瑜珈 GREENHOUSE YOGA</b>」，看著碳排數據與光粒子隨著呼吸伸展流動，電力知識不再只是冰冷的電費帳單。</p>
+        </div>
+
+        <div class="emf-panel" aria-label="新民大樓外牆電磁場即時顯示數據">
+          <div class="emf-cell">
+            <small>2023/09/22 11:11 現場即時顯示（平均）</small>
+            <strong>0.7 mG</strong>
+            <span>與家中吹風機、吸塵器相當</span>
+          </div>
+          <div class="emf-cell">
+            <small>外牆三組測點即時讀數</small>
+            <strong>1.2 / 0.8 / 0.3 mG</strong>
+            <span>多層地下樓板屏蔽幾乎不外露</span>
+          </div>
+          <div class="emf-cell lim">
+            <small>環境部極低頻磁場曝露指引</small>
+            <strong>833 mG</strong>
+            <span>現場實測不到管制值千分之一</span>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <figure class="fig">
+            <button type="button" data-ph="111122" aria-label="放大照片：電幻一號所 TAIPOWER D/S ONE 藍色斜坡入口與玻璃建築">
+              <img loading="lazy" src="img/111122.jpg" alt="電幻一號所門前亮藍色三角草坡入口與現代玻璃帷幕立面">
+            </button>
+            <figcaption><b>鄰避設施的華麗轉身</b>：新民變電所地面一側直接化身「電幻一號所」，用亮藍色幾何草坡迎進社區與親子。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="111140" aria-label="放大照片：新民大樓外牆掛著顯示 000.7 mG 的電磁場顯示盤與後方藍欄杆">
+              <img loading="lazy" src="img/111140.jpg" alt="台電北南區處大樓柱面上的電磁場顯示盤顯示 000.7 與 001.2 000.8 000.3 毫高斯">
+            </button>
+            <figcaption><b>公開透明的 0.7 mG</b>：外牆 LED 直接秀出即時磁場數據，一旁藍色欄杆下方就是剛剛在地底看見的天井！</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="111423" aria-label="放大照片：電幻一號所內導電油墨與基本電路學互動桌遊展示">
+              <img loading="lazy" src="img/111423.jpg" alt="展檯上陳列導電油墨基本電路學積木與彩色電路卡桌遊">
+            </button>
+            <figcaption><b>把電路變成桌遊</b>：展場把串聯、並聯與導電油墨做成能親手組裝的模組，讓電學變直覺。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="112402" aria-label="放大照片：二樓溫室瑜珈互動投影大螢幕前眾人駐足體驗">
+              <img loading="lazy" src="img/112402.jpg" alt="黑暗展間裡巨型投影幕顯示溫室瑜珈粒子光影與全球碳排數據">
+            </button>
+            <figcaption><b>溫室瑜珈光影牆</b>：站在二樓互動牆前跟著引導做瑜珈伸展，螢幕上的粒子與碳排數字隨動作產生波動。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+
+    <!-- STOP 6 -->
+    <article class="stop-row" id="s6" style="border-bottom:0">
+      <aside class="depth-rail">
+        <div class="depth-badge">
+          <span class="lvl">+0F 尾聲</span>
+          <span class="tm">11:50–13:30</span>
+          <span class="loc">用餐及工作坊交流 → 民權路天井回望</span>
+        </div>
+      </aside>
+      <div>
+        <div class="prose">
+          <div class="stop-head">
+            <span class="stop-no">STOP 06</span>
+            <span class="pill">收束與空間對位</span>
+          </div>
+          <h3>板橋排骨便當與「不成為一堵牆」的工作坊思辨，再回頭對位地面天井</h3>
+          <p>接近中午時分（11:50 起）進入用餐及工作坊交流，執行團隊發下板橋在地店家「<b>TRUE BOX</b>」的香煎大排骨便當與瓶裝冷泡茶。吃飽之餘，規劃團隊也邀請大家一起替未來新設的多目標變電所腦力激盪：地面樓層應該引入哪些公共機能、建築立面又要怎麼設計才能保持「<b>空間通透</b>」，才不會讓日後沿著<b>艋舺大道</b>興建的新變電所，在街區之間變成硬生生的「<b>一堵牆</b>」。</p>
+          <p>走完一整輪地下與地面現場，坦白說，我心裡仍覺得單靠這類親鄰參訪，恐怕還是難以止住在地民眾的抗爭聲浪。但換個角度想，身為板橋人的我，卻透過這場意外的公共溝通之旅，實實在在賺到了一次「打開家鄉板橋變電所」的寶貴機會！由於結束後可以選擇搭遊覽車回萬華，也能直接從板橋搭大眾運輸離開，散場走出新民大樓後，我刻意繞回民權路側的人行道廣場多看一眼。在剛才外牆電磁場顯示盤旁的藍色欄杆內，一整排深褐色金屬蓋正靜靜嵌在地面上：原來這就是上午 10:31 我們站在<b>地下三樓</b>時，抬頭仰望看見陽光透入的那座<b>設備吊孔天井</b>！同一天的時間軸裡，同時站在井底往上望、又站在井口往下看，替這場最終場畫下最立體的句點。</p>
+        </div>
+        <div class="grid-2">
+          <figure class="fig">
+            <button type="button" data-ph="115223" aria-label="放大照片：中午發放的板橋 TRUE BOX 排骨便當與瓶裝茶">
+              <img loading="lazy" src="img/115223.jpg" alt="車廂小桌上放著香煎帶骨豬排便當與一瓶板橋 TRUE BOX 冷泡茶">
+            </button>
+            <figcaption><b>在地風味的午餐交流</b>：免費參訪還附贈板橋在地「TRUE BOX」排骨便當與冷泡茶，誠意十足。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph="131715" aria-label="放大照片：下午回到新民大樓戶外藍色欄杆旁拍攝地面天井蓋">
+              <img loading="lazy" src="img/131715.jpg" alt="新民大樓戶外人行道旁以水藍色欄杆圍起的方形設備吊孔天井蓋與建築立面">
+            </button>
+            <figcaption><b>與 B3F 相互呼應的天井口</b>：午後特意繞回戶外確認，藍色欄杆內這塊平台正下方，直通上午站過的地下三樓。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- SCIENCE PRIMER -->
+  <section class="sci-band" id="science" aria-label="電力科學補帖">
+    <div class="sec-title">
+      <h2>帶著走的 3 個電力冷知識</h2>
+      <p>從變壓邏輯、六氟化硫消弧到生活中的安全守則，一次看懂變電所背後的物理原理。</p>
+    </div>
+    <div class="sci-grid">
+      <article class="sci-card">
+        <h3>1. 為什麼電壓要先升後降？</h3>
+        <p>輸送相同電力時，<b>電壓越高、電流就越低</b>，電線發熱造成的損耗也就越少。因此電廠必須靠變電所升到 161kV 以上遠距送電，進到都會區後再透過新民這類變電所一階階降回 23kV 與家用 110V／220V。</p>
+      </article>
+      <article class="sci-card">
+        <h3>2. 為什麼改用 SF6 取代絕緣油？</h3>
+        <p>早期變壓與開關設備多靠絕緣油冷卻絕緣，但短路或過載時油氣化易生危險。新式 GIS 與 GIT 改用<b>六氟化硫（SF6）</b>氣體，即使瞬間產生電弧，正負離子也會極速中和回到絕緣狀態，大幅降低維護與事故風險。</p>
+      </article>
+      <article class="sci-card">
+        <h3>3. 遇見斷落電線：別忘「跨步電壓」</h3>
+        <p>高壓電線若掉落地面，會以落點為中心向外形成電位遞減圈。若兩腳一前一後踩在不同電位上，身體就會成為電流通路！萬一靠近落線區，務必<b>雙腳併攏跳離</b>（如同雞的步距遠比牛安全），直到腳下毫無麻感為止。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- AFTERWORD -->
+  <section class="afterword" id="afterword" aria-label="走讀後記與自行探訪視角">
+    <div class="sec-title">
+      <h2>走讀後記：當鄰避設施變成透明的城市鄰居</h2>
+      <p>只有走進去又走出來的那三個半小時，才能真正把心裡的問號換成對城市基礎建設的理解。</p>
+    </div>
+    <div class="af-grid">
+      <article class="af-card">
+        <h3>唯一：賺到打開家鄉板橋變電所的寶貴機會</h3>
+        <p>打開變電所系列在 2023 年僅辦過 8/12、9/9 與 <b>9/22</b> 三場。這場為了回應華江變電所新建反彈而生的親鄰溝通，對身為板橋人的我來說，等於免費賺到一次走進家鄉新民變電所 B3F 看控制室乖乖、161kV GIS 室與吊孔天井的難得體驗。</p>
+      </article>
+      <article class="af-card">
+        <h3>真實觀察：親鄰溝通與在地抗爭之間的距離</h3>
+        <p>從萬華露天鐵架到新板特區一樓有「享鴨」與「電幻一號所」的新民大樓，現場確實展現了多目標與地下化的安全性；最後工作坊也努力追問怎麼讓艋舺大道的新建築保持「空間通透」、不成為一堵牆。然而就現實面來看，這樣的參訪溝通恐怕仍很難真正止住在地的反對抗爭。</p>
+      </article>
+      <article class="af-card">
+        <h3>平常自己也能去看的地面線索</h3>
+        <p>雖然這系列三場地下參訪已經結束，但位在新民大樓一、二樓的「<b>電幻一號所（D/S ONE）</b>」平常就有開放參觀體驗。下次搭車經過板橋車站旁民權路側，別忘了抬頭找找外牆上的「<b>電磁場即時顯示盤</b>」，再低頭看看那座藍欄杆圍起的天井鐵蓋，你就會知道底下正默默撐起 20 萬戶的光明。</p>
+      </article>
+      <article class="af-card">
+        <h3>從「看不見」走向「能對話」</h3>
+        <p>現代都市越是仰賴電力與三鐵交通，變電所就越不能只靠圍牆把設備藏起來。從鄰房結構監測承諾、外牆公開的毫高斯數字，到願意敞開機房讓市民發問，才是化解鄰避心態最扎實的一步。</p>
+      </article>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <span>2023/09/22 參加「打開變電所 OPEN HOUSE DAY（最終場）」走讀筆記｜台灣電力公司主辦・萬華無圍牆小組與行遠國際執行</span>
+  <a href="#top">回到頁首 ↑</a>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a href="../guishan/index.html"><small>‹ 較新的一場・2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  const btns=[...document.querySelectorAll('button[data-ph]')];
+  const items=btns.map((b,idx)=>{
+    const img=b.querySelector('img');
+    const fig=b.closest('figure');
+    const cap=fig&&fig.querySelector('figcaption')?fig.querySelector('figcaption').textContent:img.alt;
+    b.dataset.idx=idx;
+    return {src:img.getAttribute('src'),alt:img.alt,cap};
+  });
+  const lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+  let cur=0;
+  const show=i=>{
+    cur=(i+items.length)%items.length;
+    const x=items[cur];
+    im.src=x.src;
+    im.alt=x.alt;
+    cp.textContent=`${x.cap}　（${cur+1}/${items.length}）`;
+  };
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('button[data-ph]');
+    if(b){show(+b.dataset.idx);lb.classList.add('on');document.getElementById('lbx').focus();}
+  });
+  document.getElementById('lbp').onclick=()=>show(cur-1);
+  document.getElementById('lbn').onclick=()=>show(cur+1);
+  const close=()=>lb.classList.remove('on');
+  document.getElementById('lbx').onclick=close;
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(cur-1);
+    if(e.key==='ArrowRight')show(cur+1);
+  });
+}
+</script>
+</body>
+</html>
