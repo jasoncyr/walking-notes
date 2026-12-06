@@ -9,7 +9,7 @@
 <style>
 /* VOICE: 從松菸老屋趕場而來，在修復後首度開箱的大稻埕市定古蹟「福生堂醫院」，聽見女醫先鋒與生產空間的百年對話，更憑著最後留下的好奇心換來最後三人的壓軸專場導覽
    IDEA: 昭和摩登產房病歷誌（Modernist Clinic Dossier）：滿版全幅英雄封面＋四格「限定唯一」現場矩陣＋病歷章節主文與右側黏性邊欄＋壓軸專場圖文誌＋四格真實心得後記
-   PICTURE: 精選 17 張現場關鍵照片（滿版首圖為一樓弧形黑木掛號櫃檯，內含 1972 結婚紀念日照片、陳却大事記與平面圖、3F 木屋架、2F 護產隔間、1F 診間器械與暮色街景），全數支援燈箱放大
+   PICTURE: 精選 22 張現場關鍵照片（滿版首圖為一樓弧形黑木掛號櫃檯，內含門外直擊建築師、講者與家屬致詞、1972 結婚紀念日照片、陳却大事記與平面圖、3F 木屋架、2F 護產隔間、1F 診間器械與暮色街景），全數支援燈箱放大
    COLOUR and TYPE: 暖白玻璃紙 #f7f4ee、磁磚砂 #efe7d5、炭墨 #1d2124、福生朱紅 #9e312b（關鍵詞主色）、復古磁磚青 #265863、黃銅金 #9b7028；Noto Serif TC + Noto Sans TC
    LAYOUT: Full-bleed Hero + Meta Ribbon → 4-Card Rarity Strip → 2-Column Clinic Workspace (Prose + Sticky Right Rail) → 4-Card Reflection Epilogue */
 :root{
@@ -114,6 +114,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:12px;overflow:hidden;background:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.07)}
 .fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
 .fig.portrait img{aspect-ratio:3/4}
+.fig.tall img{aspect-ratio:2/3}
+.fig.wide img{aspect-ratio:16/9}
 .fig button:hover img{transform:scale(1.025)}
 .fig figcaption{margin-top:8px;font-size:13.5px;line-height:1.58;color:var(--mute)}
 .fig figcaption b{color:var(--ink);font-weight:700}
@@ -249,7 +251,23 @@ footer{max-width:1140px;margin:10px auto 12px;padding:18px max(3.5vw,20px) 10px;
         </div>
         <h2>從松菸趕赴大稻埕：推開只敞開一個下午的「阿嬤兜」</h2>
         <div class="prose">
-          <p>週六午後在松菸炊事場參加的<a href="../scent1205/index.html">老屋調香工作坊</a>提早收尾，讓我得以在冬日暮色降臨前一路向西趕赴大稻埕。拐進民樂街一側的講座入口時，<b>14:30 的建築導覽</b>剛告一段落，但推門踏進一樓講堂，黑白小格花磚與木條天花板下依舊座無虛席，連媒體攝影機都守在角落紀錄這座市定古蹟<b>修復後首度對外公開</b>的時刻。</p>
+          <p>週六午後在松菸炊事場參加的<a href="../scent1205/index.html">老屋調香工作坊</a>提早收尾，讓我得以在冬日暮色降臨前一路向西趕赴大稻埕。拐進民樂街一側的講座入口時，<b>14:30 的建築導覽</b>剛告一段落；站在門外等待空位入場的片刻，隔著玻璃門還能看見<b>呂大吉建築師</b>正在一樓大廳為前一批聽眾細數老屋細節。進場踏入一樓講堂後，黑白小格花磚與木條天花板下依舊座無虛席，連媒體攝影機都守在角落紀錄這座市定古蹟<b>修復後首度對外公開</b>的時刻。</p>
+        </div>
+        <div class="duo">
+          <figure class="fig tall">
+            <button type="button" data-ph aria-label="放大檢視門外等待入場時捕捉到的建築師解說畫面">
+              <img src="img/150122a.jpg" alt="在民樂街門外等待空位入場時，隔著大門看見建築師呂大吉（右）正在一樓展牆前解說">
+            </button>
+            <figcaption><b>門外候位的意外一瞥：</b>剛從松菸趕抵民樂街側門，隔著門框正好拍下<b>呂大吉建築師</b>（右）在一樓大廳為前排民眾解說的身影。</figcaption>
+          </figure>
+          <figure class="fig tall">
+            <button type="button" data-ph aria-label="放大檢視紅磚牆旁的活動電子海報立牌">
+              <img src="img/150122b.jpg" alt="福生堂紅磚牆入口旁的電子海報螢幕，顯示產房裡的摩登活動主題與手繪三層建築插畫">
+            </button>
+            <figcaption><b>紅磚入口旁的活動立牌：</b>門廊牆邊螢幕標示著 14:30 至 16:30 的限時開箱場次，左方還畫出了福生堂三層空間剖面。</figcaption>
+          </figure>
+        </div>
+        <div class="prose">
           <p>主持人、故事 StoryStudio 業務總監<b>吳亮衡</b>率先點出《家在臺北的日子：生活在此，記憶成家》的特別之處：這一次除了文字與口述，還邀請獲英國世界插畫獎肯定的插畫師繪製書封與十幅家屋插畫，希望用更柔軟的視角帶讀者讀懂房子裡人的痕跡。臺北市政府文化局<b>邱志軒專門委員</b>也分享，文資團隊過去花兩年磨出第一本《家在・家是臺北》，這回即使有經驗仍來回反覆追問屋主後代「事情發生在房子的哪個角落？當時的光線與聲音是什麼？」，才讓建築不再只是凍結在展間裡的標本。</p>
           <p>這天現場更像是一場跨家屋的團圓：除了劉青和故居姪女<b>劉淑芬</b>女士到場，書中另一處空間「臺灣文學基地」受訪者<b>新元久</b>先生雖因故未能親至，仍特別託友人現場代讀親筆賀詞，感謝這本書把他在臺北留下的記憶傳承給後世。</p>
           <div class="callout r">
@@ -262,6 +280,20 @@ footer{max-width:1140px;margin:10px auto 12px;padding:18px max(3.5vw,20px) 10px;
           </button>
           <figcaption><b>首度開箱的一樓講堂：</b>原本的老屋格局敞亮溫潤，平日深鎖的私人宅邸只在這個週末午後對民眾展開雙臂。</figcaption>
         </figure>
+        <div class="duo">
+          <figure class="fig tall">
+            <button type="button" data-ph aria-label="放大檢視陳却外孫女許子晴代表家族致詞">
+              <img src="img/150620.jpg" alt="陳却醫師外孫女許子晴站在講台旁手持麥克風分享家族記憶與老屋保存感謝">
+            </button>
+            <figcaption><b>後代代表許子晴致詞：</b>站在老木梯與新書展台旁，感謝團隊把「阿嬤兜」的記憶從家族私藏變成城市共享的篇章。</figcaption>
+          </figure>
+          <figure class="fig tall">
+            <button type="button" data-ph aria-label="放大檢視臺北市文化局邱志軒專門委員分享">
+              <img src="img/151629.jpg" alt="臺北市政府文化局邱志軒專門委員站在老窗前說明《家在臺北的日子》企劃緣起">
+            </button>
+            <figcaption><b>文化局邱志軒專委分享：</b>細數編輯團隊如何反覆追問受訪者「光線、聲音與空間位置」，寫活建築裡的人情脈絡。</figcaption>
+          </figure>
+        </div>
       </section>
 
       <!-- CHAPTER 2 -->
@@ -289,7 +321,13 @@ footer{max-width:1140px;margin:10px auto 12px;padding:18px max(3.5vw,20px) 10px;
             </button>
             <figcaption><b>「恩典之路」陳却大事記：</b>從 1916 年誕生臺北、1938 年返臺實習、1941 年開院，直到 1976 年離開產房、1998 年退休，一生行醫超過半世紀。</figcaption>
           </figure>
-          <figure class="fig portrait">
+          <figure class="fig wide">
+          <button type="button" data-ph aria-label="放大檢視吳嘉苓教授與游鑑明老師、吳亮衡同框對談">
+            <img src="img/153951.jpg" alt="吳嘉苓教授於窗前主講產房社會史，左側為主持人吳亮衡，右側輪椅上為游鑑明研究員">
+          </button>
+          <figcaption><b>大稻埕醫療史對談現場：</b><b>吳嘉苓教授</b>（中）從人類 30 萬年生育史切入生產空間，右側坐著剛分享完女醫先鋒史的<b>游鑑明研究員</b>，左側則是主持人<b>吳亮衡</b>。</figcaption>
+        </figure>
+        <figure class="fig portrait">
             <button type="button" data-ph aria-label="放大檢視游鑑明老師展示的 1972 年夫婦合照">
               <img src="img/154157.jpg" alt="游鑑明老師於現場舉起 1972 年 7 月 12 日謝伯津與陳却在顯微鏡前的黑白合照">
             </button>
@@ -315,6 +353,12 @@ footer{max-width:1140px;margin:10px auto 12px;padding:18px max(3.5vw,20px) 10px;
           <p>更耐人尋味的是大稻埕的多元客群：福生堂既有李乾朗老師等在地家族前來生產（沒錯，建築史學者李乾朗也是在這裡出生的），同時大稻埕還聚集著大量從外地來的<b>撿茶女工</b>，以及<b>江山樓、黑美人、文明樓</b>等酒家與性產業女性。當這些離鄉背井的女性失去了原鄉的「二嬸婆」支持網，或背負著難以向家人啟齒的婦科與非婚懷孕焦慮時，由女性主導、結合生產、避孕與診療諮詢的福生堂，便成了她們最不需要心理負擔的社區避風港。</p>
           <p>座談尾聲與現場聽眾的交流同樣精彩：陽明交通大學的<b>陳博勳</b>醫師提問「醫病同住一棟樓的貼身照顧感」，帶出吳教授與游老師補充的諸多時代細節。例如早年住院三、四天時，診所裡會親手煎一顆<b>麻油荷包蛋</b>替臉色蒼白的產婦補氣、順便教導新手媽媽如何幫寶寶洗澡；以及助產師「隱忍妹」當年手把手指導緊張到臉漲紅的年輕男醫師<b>許千田</b>完成第一場難產接生，讓許醫師日後終身尊她為師的佳話。反觀 <b>1971 年</b>臺灣成立衛生署後醫師接生人數出現黃金交叉，如今臺灣與韓國已成全球助產師接生比例最低的國家，而英國凱特王妃、紐西蘭前總理阿爾登至今仍選擇由助產師接生，對照百年前福生堂的「醫助共照」現場，格外令人深思。</p>
         </div>
+        <figure class="fig wide">
+          <button type="button" data-ph aria-label="放大檢視吳嘉苓教授與游鑑明老師、吳亮衡同框對談">
+            <img src="img/153951.jpg" alt="吳嘉苓教授於窗前主講產房社會史，左側為主持人吳亮衡，右側輪椅上為游鑑明研究員">
+          </button>
+          <figcaption><b>大稻埕醫療史對談現場：</b><b>吳嘉苓教授</b>（中）從人類 30 萬年生育史切入生產空間，右側坐著剛分享完女醫先鋒史的<b>游鑑明研究員</b>，左側則是主持人<b>吳亮衡</b>。</figcaption>
+        </figure>
         <figure class="fig portrait">
           <button type="button" data-ph aria-label="放大檢視日治時期福生堂醫院三層平面格局圖">
             <img src="img/171204.jpg" alt="日治時期福生堂醫院三層平面格局圖，標示一樓門診與客廳、二樓手術室產房與書房、三樓神明廳與病房">
