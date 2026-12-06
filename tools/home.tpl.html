@@ -37,6 +37,24 @@ header p{margin:14px 0 0;max-width:62ch;opacity:.9;font-size:17px}
 .months span.off{opacity:.35;cursor:default}
 section.m .sn{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--sc);color:#fff;font-size:24px;align-self:center}
 main{padding:8px max(5vw,16px) 60px}
+.lay{max-width:1500px;display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:0 36px;align-items:start}
+.cats{position:sticky;top:64px;max-height:calc(100vh - 64px);overflow-y:auto;padding:30px 2px 24px;scrollbar-width:thin}
+.cats summary{list-style:none;cursor:default;font:800 20px/1.3 "Noto Serif TC",serif;display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.cats summary::-webkit-details-marker{display:none}
+.cats summary small{font:500 13.5px "Noto Sans TC",sans-serif;color:var(--mute)}
+.cats .clr{font:500 13.5px "Noto Sans TC",sans-serif;color:var(--acc);background:none;border:0;padding:6px 0;cursor:pointer;text-decoration:underline;min-height:32px}
+.cats .clr[hidden]{display:none}
+.cats ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.chip{width:100%;display:flex;justify-content:space-between;align-items:center;gap:10px;text-align:left;font:500 15.5px/1.35 "Noto Sans TC",sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px;cursor:pointer}
+.chip:hover{border-color:var(--acc)}
+.chip:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.chip i{font-style:normal;font-size:13px;color:var(--mute);min-width:1.6em;text-align:right}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.chip[aria-pressed=true] i{color:#fff;opacity:.9}
+.cats .hint{margin:10px 2px 0;font-size:13px;color:var(--mute);line-height:1.55}
+@media(max-width:1000px){.lay{grid-template-columns:minmax(0,1fr)}.cats{order:-1}
+.cats{position:static;max-height:none;overflow:visible;padding:18px 0 0}
+.cats summary{cursor:pointer}.cats ul{flex-direction:row;flex-wrap:wrap}.chip{width:auto}}
 section.m{padding-top:30px}
 section.m h2{font-size:clamp(22px,3vw,28px);display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;border-bottom:1px solid var(--line);padding-bottom:8px}
 section.m h2 small{font:500 14px "Noto Sans TC",sans-serif;color:var(--mute)}
@@ -70,13 +88,15 @@ footer{padding:0 max(5vw,16px) 40px;color:var(--mute);font-size:14px}
 <input id="q" type="search" placeholder="找地點或主題，例如：眷村、古蹟日、林家" aria-label="篩選走讀">
 <div class="months" id="months"></div>
 </div></div>
-<main><div class="wrap" id="list"></div></main>
+<main><div class="wrap lay"><div id="list"></div><aside class="cats" aria-label="主題篩選"><details id="cats" open><summary><span>主題篩選</span><small id="cnt"></small></summary><button class="clr" id="clr" type="button" hidden>清除篩選，看全部</button><ul id="chips"></ul><p class="hint">可複選，符合任一主題就會顯示；一場走讀可同時屬於多個主題。</p></details></aside></div></main>
 <footer><div class="wrap">遠任的走讀筆記・2023/09–2026/12・照片皆為現場自行拍攝</div></footer>
 <script>
 {
 const W=/*DATA*/[];
 const HERE=/*HERE*/"A",URL=/*URL*/{};
 const TH=window.YR_THUMBS||{};
+const CATS=[["rel","宗教信仰與廟宇教堂"],["heri","文資古蹟與修復活化"],["arch","建築、空間與景觀"],["infra","基礎建設與工程技術"],["stage","劇場、表演與媒體"],["home","眷村、社宅與居住"],["water","水路、河川與生態"],["street","街區商業與城市變遷"],["rights","人權民主與多元族群"],["craft","產業與工藝"]];
+const sel=new Set();
 const go=w=>`walks/${w.k}/index.html`;
 const SE=[{n:"春",r:"三月到五月",c:"#5f8f4e"},{n:"夏",r:"六月到八月",c:"#2f7fa3"},{n:"秋",r:"九月到十一月",c:"#c0702e"},{n:"冬",r:"十二月到二月",c:"#5a6c8a"}];
 const seasonKey=d=>{let y=+d.slice(0,4),m=+d.slice(5,7);if(m<=2)y--;const i=m>=3&&m<=5?0:m<=8&&m>=6?1:m>=9&&m<=11?2:3;return `${y}${i}`};
@@ -88,14 +108,24 @@ const card=w=>{const [y,m,d]=w.d.split("-");return `<a class="card" href="${go(w
 <div class="c"><span>${w.n} 站・${w.p} 張照片</span><span>翻開 ›</span></div></div></a>`};
 const render=q=>{
   q=q.trim().toLowerCase();
-  const f=W.filter(w=>!q||(w.t+w.o+w.s+w.d).toLowerCase().includes(q));
+  const f=W.filter(w=>(!q||(w.t+w.o+w.s+w.d).toLowerCase().includes(q))&&(!sel.size||(w.c||[]).some(c=>sel.has(c))));
   const groups={};f.forEach(w=>{const k=seasonKey(w.d);(groups[k]=groups[k]||[]).push(w)});
   const keys=Object.keys(groups).sort().reverse();
   const have=new Set(keys.map(k=>k.slice(-1)));
   const first={};keys.forEach(k=>{const i=k.slice(-1);if(!first[i])first[i]=k});
   document.getElementById("months").innerHTML=SE.map((x,i)=>have.has(String(i))?`<a href="#s${first[i]}" style="--sc:${x.c}"><b>${x.n}</b></a>`:`<span class="off" title="這一季還沒有走讀"><b>${x.n}</b></span>`).join("");
-  document.getElementById("list").innerHTML=keys.length?keys.map(k=>{const x=SE[+k.slice(-1)];return `<section class="m" id="s${k}" style="--sc:${x.c}"><h2><span class="sn">${x.n}</span>${x.n==="冬"?`${k.slice(0,4)}–${String(+k.slice(0,4)+1).slice(2)} 年`:`${k.slice(0,4)} 年`}${x.n}天<small>${x.r}・${groups[k].length} 場</small></h2><div class="grid">${groups[k].map(card).join("")}</div></section>`}).join(""):`<p class="empty">沒有符合「${q.replace(/[<>&"]/g,"")}」的走讀。</p>`;
+  document.getElementById("list").innerHTML=keys.length?keys.map(k=>{const x=SE[+k.slice(-1)];return `<section class="m" id="s${k}" style="--sc:${x.c}"><h2><span class="sn">${x.n}</span>${x.n==="冬"?`${k.slice(0,4)}–${String(+k.slice(0,4)+1).slice(2)} 年`:`${k.slice(0,4)} 年`}${x.n}天<small>${x.r}・${groups[k].length} 場</small></h2><div class="grid">${groups[k].map(card).join("")}</div></section>`}).join(""):`<p class="empty">沒有符合條件的走讀${q?`（搜尋「${q.replace(/[<>&"]/g,"")}」）`:""}，可以清除篩選再看看。</p>`;
+  document.getElementById("cnt").textContent=(q||sel.size)?`${f.length} / ${W.length} 場`:`${W.length} 場`;
+  document.getElementById("clr").hidden=!sel.size;
+  document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",sel.has(b.dataset.c)));
 };
+const cnt={};W.forEach(w=>(w.c||[]).forEach(c=>cnt[c]=(cnt[c]||0)+1));
+document.getElementById("chips").innerHTML=CATS.map(([id,n])=>`<li><button class="chip" type="button" data-c="${id}" aria-pressed="false"><span>${n}</span><i>${cnt[id]||0}</i></button></li>`).join("");
+document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const c=b.dataset.c;sel.has(c)?sel.delete(c):sel.add(c);render(document.getElementById("q").value)});
+document.getElementById("clr").addEventListener("click",()=>{sel.clear();render(document.getElementById("q").value)});
+const dt=document.getElementById("cats"),mq=matchMedia("(max-width:1000px)");
+const fit=()=>{dt.open=!mq.matches};fit();mq.addEventListener("change",fit);
+dt.querySelector("summary").addEventListener("click",e=>{if(!mq.matches)e.preventDefault()});
 render("");
 document.getElementById("q").addEventListener("input",e=>render(e.target.value));
 }
