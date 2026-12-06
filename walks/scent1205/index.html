@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊（2026/12/05 下午場）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 以親身參與者的實驗桌手記視角，記錄在松菸百年炊事場「直接上手調香、自由讀冊發問」的冬日午後
+   IDEA: 琥珀香氛實驗誌（Apothecary Lab Journal）——不對稱雙欄封面＋五張「唯一與倒數」亮點卡＋四層香材調性矩陣＋主文與右側黏性邊欄＋四格真實心得後記
+   PICTURE: 右側封面實景（132435.jpg），內文精選 11 張現場關鍵照片配點睛短說，全頁 12 張皆可點擊放大
+   COLOUR and TYPE: 暖紙白 #f8f4ec、炭棕墨 #1f1c18、琥珀赤陶 #9c431e（關鍵詞主色）、蒸餾松青 #285e54、麥酒金 #b37b1d；Noto Serif TC + Noto Sans TC
+   LAYOUT: Asymmetric Split Cover + Meta Ribbon → 5-Tile Rarity Strip → 2-Column Workspace (Lab Entries + Scent Matrix + Sticky Right Rail) → 4-Card Reflection Epilogue */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f8f4ec,#131210);
+  --paper:light-dark(#fffdf9,#1c1916);
+  --ink:light-dark(#1f1c18,#ede7dc);
+  --mute:light-dark(#665f55,#a69d90);
+  --acc:light-dark(#9c431e,#eb9468);
+  --acc-soft:light-dark(#faeadd,#2e1e15);
+  --sage:light-dark(#285e54,#7ec4b5);
+  --sage-soft:light-dark(#e6f1ee,#162925);
+  --gold:light-dark(#b37b1d,#e3b55a);
+  --gold-soft:light-dark(#faf2e1,#2b2314);
+  --line:light-dark(#e2dacb,#302b25);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.prose b,.prose strong,.reflection b,.rare-card b,.rail-card b,.scent-card b{color:var(--acc);font-weight:700}
+
+/* Asymmetric Apothecary Cover */
+.cover{background:#1b1612;color:#f5efe4;border-bottom:4px solid var(--acc)}
+.cover-in{max-width:1180px;margin:0 auto;padding:clamp(30px,5vw,54px) max(3.5vw,20px);display:grid;grid-template-columns:1.15fr .95fr;gap:clamp(22px,3.5vw,42px);align-items:center}
+.cover-tag{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:#f4bfa3;background:rgba(235,148,104,.14);border:1px solid rgba(235,148,104,.35);padding:5px 13px;border-radius:999px;margin-bottom:14px}
+.cover h1{font-size:clamp(31px,4.8vw,50px);line-height:1.14;font-weight:800;color:#fff}
+.cover h1 span{display:block;font-size:clamp(18px,2.5vw,25px);font-weight:600;color:#ded2c1;margin-top:8px}
+.cover-lead{margin:16px 0 0;font-size:16px;line-height:1.78;color:rgba(245,239,228,.9)}
+.cover-lead b{color:#f7bea0}
+.cover-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.14)}
+.stat-pill{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:10px 12px}
+.stat-pill strong{display:block;font:800 19px/1.2 "Noto Serif TC",serif;color:#f4bfa3}
+.stat-pill small{display:block;font-size:12px;color:rgba(245,239,228,.72);margin-top:3px}
+
+.cover-frame{margin:0}
+.cover-frame button{all:unset;cursor:pointer;display:block;width:100%;border-radius:14px;overflow:hidden;position:relative;border:1px solid rgba(255,255,255,.16);box-shadow:0 18px 42px rgba(0,0,0,.45)}
+.cover-frame img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .38s ease}
+.cover-frame button:hover img{transform:scale(1.03)}
+.cover-chip{position:absolute;right:12px;bottom:12px;background:rgba(19,16,13,.78);backdrop-filter:blur(6px);color:#f5efe4;border:1px solid rgba(255,255,255,.25);padding:6px 12px;border-radius:999px;font-size:12.5px;font-weight:500}
+.cover-frame figcaption{margin-top:9px;font-size:13px;color:rgba(245,239,228,.72);line-height:1.55}
+
+/* Dossier Meta Ribbon */
+.meta-ribbon{background:#251f19;color:#dfd6c8;border-bottom:1px solid rgba(255,255,255,.08)}
+.meta-grid{max-width:1180px;margin:0 auto;padding:14px max(3.5vw,20px);display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px 22px;font-size:13.5px}
+.meta-grid div b{display:block;font-size:11.5px;letter-spacing:.08em;color:#f4bfa3;margin-bottom:2px}
+.meta-grid a{color:#fff;text-underline-offset:3px}
+
+/* 5-Tile Unique & Fleeting Strip */
+.rare-band{background:var(--paper);border-bottom:1px solid var(--line)}
+.rare-in{max-width:1180px;margin:0 auto;padding:24px max(3.5vw,20px)}
+.rare-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 18px;margin-bottom:14px}
+.rare-head h2{font-size:clamp(19px,2.4vw,24px);color:var(--ink)}
+.rare-head span{font-size:13.5px;color:var(--mute)}
+.rare-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.rare-card{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:12px 13px}
+.rare-card.sage{border-top-color:var(--sage)}
+.rare-card.gold{border-top-color:var(--gold)}
+.rare-badge{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:4px;background:var(--acc-soft);color:var(--acc);margin-bottom:6px}
+.rare-card.sage .rare-badge{background:var(--sage-soft);color:var(--sage)}
+.rare-card.gold .rare-badge{background:var(--gold-soft);color:var(--gold)}
+.rare-card h3{font-size:15px;line-height:1.35;margin-bottom:4px}
+.rare-card p{margin:0;font-size:13px;line-height:1.58;color:var(--mute)}
+
+/* Main Workspace: Narrative + Sticky Right Rail */
+.wrap{max-width:1180px;margin:0 auto;padding:30px max(3.5vw,20px) 52px}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:36px;align-items:start}
+
+/* Lab Entries */
+.lab-entry{padding:28px 0;border-bottom:1px solid var(--line)}
+.lab-entry:first-child{padding-top:4px}
+.lab-entry:last-of-type{border-bottom:none}
+.entry-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.entry-no{font:800 12.5px "Noto Serif TC",serif;background:var(--acc);color:#fff;padding:3px 10px;border-radius:6px;letter-spacing:.04em}
+.entry-time{font-size:13.5px;font-weight:700;color:var(--sage)}
+.entry-pill{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--gold-soft);color:var(--gold)}
+.lab-entry h2{font-size:clamp(22px,2.8vw,28px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0;font-size:16.2px}
+.prose ul{margin:12px 0;padding-left:1.25em}
+.prose li{margin:.42em 0}
+.prose li::marker{color:var(--acc)}
+
+/* Callout Notes */
+.note{margin:16px 0;padding:14px 16px;border-radius:0 10px 10px 0;border-left:4px solid var(--sage);background:var(--sage-soft);font-size:15px;line-height:1.72}
+.note b{color:var(--sage)}
+.note.amber{border-left-color:var(--acc);background:var(--acc-soft)}
+.note.amber b{color:var(--acc)}
+.note.gold{border-left-color:var(--gold);background:var(--gold-soft)}
+.note.gold b{color:var(--gold)}
+
+/* 4-Tier Scent Matrix (Custom Visualization) */
+.scent-matrix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.scent-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.scent-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;padding-bottom:7px;border-bottom:1px dashed var(--line)}
+.scent-top h3{font-size:16px;color:var(--ink)}
+.scent-top span{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--acc-soft);color:var(--acc)}
+.scent-card.s2 .scent-top span{background:var(--sage-soft);color:var(--sage)}
+.scent-card.s3 .scent-top span{background:var(--gold-soft);color:var(--gold)}
+.scent-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px;line-height:1.6}
+.scent-list li strong{color:var(--acc)}
+
+/* Mineral Rollers Grid */
+.roller-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.roller-chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:13.5px;font-weight:500}
+.roller-dot{width:11px;height:11px;border-radius:50%;flex:none;border:1px solid rgba(0,0,0,.15)}
+
+/* Figures */
+.fig{margin:18px 0 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:12px;overflow:hidden;background:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4}
+.fig button:hover img{transform:scale(1.025)}
+.fig figcaption{margin-top:8px;font-size:13.5px;line-height:1.58;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px;align-items:start}
+.mix-split{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:16px;align-items:start}
+
+/* Sticky Right Sidebar Rail */
+.rail{position:sticky;top:20px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 17px}
+.rail-card h3{font-size:16px;font-weight:800;padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}
+.rail-card h3 small{font:700 11px "Noto Sans TC",sans-serif;color:var(--acc);letter-spacing:.06em}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.toc a{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);font-size:13.5px;padding:5px 8px;border-radius:7px;transition:background .15s}
+.toc a:hover{background:var(--acc-soft);color:var(--acc)}
+.toc span{font-weight:700;color:var(--acc);font-size:12px;min-width:22px}
+
+.timeline{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid var(--line);display:grid;gap:8px}
+.timeline li{position:relative;font-size:13px;line-height:1.52;padding-left:8px}
+.timeline li::before{content:"";position:absolute;left:-17px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.timeline li b{color:var(--acc);margin-right:4px}
+
+.compare-box{display:grid;gap:8px;font-size:13.5px;line-height:1.6}
+.compare-row{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 11px}
+.compare-row small{display:block;font-size:11.5px;font-weight:700;color:var(--sage);margin-bottom:2px}
+
+/* Personal Reflection Section */
+.reflection{margin-top:34px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:14px;padding:26px clamp(18px,3vw,30px)}
+.ref-head{margin-bottom:18px}
+.ref-kicker{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--acc);margin-bottom:4px}
+.ref-head h2{font-size:clamp(22px,3vw,28px);line-height:1.3}
+.ref-head p{margin:6px 0 0;color:var(--mute);font-size:15px}
+.ref-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ref-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:15px 17px}
+.ref-card h3{font-size:16.5px;color:var(--acc);margin-bottom:6px}
+.ref-card p{margin:0;font-size:14.8px;line-height:1.72}
+
+footer{max-width:1180px;margin:10px auto 12px;padding:18px max(3.5vw,20px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:40;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 115px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:12px;font-size:14.5px;max-width:900px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#333}
+
+@media(max-width:1320px){
+  .workspace{grid-template-columns:minmax(0,1fr)}
+  .rail{position:static;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+}
+@media(max-width:960px){
+  .cover-in,.duo,.mix-split,.scent-matrix,.ref-grid{grid-template-columns:1fr}
+  .rare-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cover-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:520px){
+  .rare-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img,.cover-frame img{transition:none}
+  .fig button:hover img,.cover-frame button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・90 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../scent1205/index.html" aria-current="page"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../scent1205/index.html" aria-current="page"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li></ul></details><span>2026/12/05</span></div>
+<header class="cover" id="top">
+  <div class="cover-in">
+    <div>
+      <span class="cover-tag">2026 台北老屋新生大獎 × eyecandle｜第❷場次・唯一民眾體驗檔期</span>
+      <h1>老屋芡芳、越釀越香<span>松菸炊事場的老屋調香工作坊</span></h1>
+      <p class="cover-lead">走進獲得 <b>2026 台北老屋新生大獎 BEST 10</b> 的松山文創園區舊廚房「<b>eyecandle 松菸炊事場</b>」，原以為會先展開一場建築導覽，沒想到一坐定就直接在<b>白鐵號托盤</b>上聞遍前、中、後調 <b>12 支香材</b>，親手調出 <b>10ml 原礦滾珠香水</b>，再藉著現場翻書與發問，補齊這座<b>租期倒數中</b>的獲獎空間故事。</p>
+      <div class="cover-stats">
+        <div class="stat-pill"><strong>10 ml</strong><small>專屬滾珠香水</small></div>
+        <div class="stat-pill"><strong>12 支</strong><small>現場分調香材</small></div>
+        <div class="stat-pill"><strong>8 席</strong><small>單場限定名額</small></div>
+        <div class="stat-pill"><strong>$880</strong><small>對照常態課程原價</small></div>
+      </div>
+    </div>
+    <figure class="cover-frame">
+      <button data-ph="132435" aria-label="放大首圖：eyecandle 松菸炊事場空間全貌">
+        <img src="img/132435.jpg" alt="保留製菸工廠木格大窗的 eyecandle 松菸炊事場內部，木紋展台、鐵架與發光植物櫃並置">
+        <span class="cover-chip">點擊放大空間實景 ↗</span>
+      </button>
+      <figcaption>保留西向製菸工廠高窗與白色磁磚半牆，以模組化木平台與鍍鋅鐵架重新界定「舊廚房」的試香動線。</figcaption>
+    </figure>
+  </div>
+</header>
+
+<div class="meta-ribbon">
+  <div class="meta-grid">
+    <div><b>日期與場次</b>2026 年 12 月 5 日（六）13:30–15:30（第❷場次｜實作約 14:25 提前完工）</div>
+    <div><b>空間獎項</b>2026 台北老屋新生大獎 BEST 10（12/5–12/6 兩天共 4 場、每場 8 名）</div>
+    <div><b>活動地點</b><a href="https://www.google.com/maps/search/%E6%9D%BE%E5%B1%B1%E6%96%87%E5%89%B5%E5%9C%92%E5%8D%80+%E8%A5%BF%E5%90%91%E8%A3%BD%E8%8F%B8%E5%B7%A5%E5%BB%A0+W113" target="_blank" rel="noopener">eyecandle 松菸炊事場（松山文創園區西向製菸工廠 W113）</a></div>
+    <div><b>體驗規格</b>10ml 滾珠香水・6 款天然原礦滾珠擇一（免費限定名額）</div>
+  </div>
+</div>
+
+<section class="rare-band" aria-label="這場限定的五個不可複製">
+  <div class="rare-in">
+    <div class="rare-head">
+      <h2>要來參加才知道的五個「唯一」與「稍縱即逝」</h2>
+      <span>同一座獲獎店鋪天天開門，但只有這兩天、這 32 個名額，遇得到這樣的組合</span>
+    </div>
+    <div class="rare-grid">
+      <article class="rare-card">
+        <span class="rare-badge">今年唯一一場</span>
+        <h3>全年度唯一民眾場次</h3>
+        <p>工作人員現場證實，今年<b>台北老屋新生大獎</b>僅此一檔對一般民眾開放的系列活動，明年得等重新發標再規劃。</p>
+      </article>
+      <article class="rare-card sage">
+        <span class="rare-badge">場地期限倒數</span>
+        <h3>只進駐到明年初的炊事場</h3>
+        <p>因園區採標案徵選且後續另有規劃，W113 炊事場目前預計駐點至<b>隔年二月底</b>，能走進來聞香看蒸餾室的機會正在倒數。</p>
+      </article>
+      <article class="rare-card gold">
+        <span class="rare-badge">零前導直接開調</span>
+        <h3>免費體驗 $880 常態課程</h3>
+        <p>不同於預期中的老屋導覽開場，坐定便直接上手實作門市原價 <b>$880</b> 的 10ml 原礦滾珠課，還早早完工得以趕赴下一場。</p>
+      </article>
+      <article class="rare-card">
+        <span class="rare-badge">聯名專屬小物</span>
+        <h3>房子造型迴紋針與引言卡</h3>
+        <p>一般門市只附品牌白紙袋；這場特別別上「<b>台北老屋新生大獎</b>」立體<b>房子迴紋針</b>與城市引言書籤卡。</p>
+      </article>
+      <article class="rare-card sage">
+        <span class="rare-badge">窗邊的隱藏現場</span>
+        <h3>現場才看見的蒸餾實驗室</h3>
+        <p>工作桌後方就是松菸限定的<b>精油蒸餾設備</b>，與台灣有機農場合作萃取當季烘乾植物，未固定對外展示卻就在眼前運轉。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="workspace">
+    <main>
+      <!-- CHAPTER 1 -->
+      <article class="lab-entry" id="ch1">
+        <div class="entry-head">
+          <span class="entry-no">LAB 01</span>
+          <span class="entry-time">13:19 · 西向製菸工廠一樓 W113 入口</span>
+          <span class="entry-pill">空間初見</span>
+        </div>
+        <h2>推開「松菸炊事場」的木格門：從煙火氣到氣味實驗室</h2>
+        <div class="prose">
+          <p>週六午後一點二十分前走到<b>松山文創園區西向製菸工廠一樓</b>，沿著磨石子長廊往前，很快就能看見牆面上寫著「<b>炊事場 W113</b>」的小方牌與門口的黑框立牌。這處空間昔日正是菸廠的<b>舊廚房</b>，如今由香氛品牌 <b>eyecandle</b> 進駐改造，並以「<b>歷史、氣味、重生</b>」為核心概念，奪下「<b>2026 台北老屋新生大獎 BEST 10</b>」。</p>
+          <p>門扇玻璃上還貼著這兩天限定的活動海報——「<b>12/5–12/6 兩天四場・每場限額 8 名</b>」。隔著木格玻璃望進屋內，原有建築的高挑木格窗、半高白磁磚與天花管線都被保留下來，地板上則以<b>低干預、模組化</b>的夾板木台與鍍鋅鐵架搭起展示動線；靠裡頭還放了一整排種滿蕨類與芒草的水泥槽，把昔日的炊煙與勞動記憶，轉換成帶點濕潤草木氣息的感官現場。</p>
+          <div class="note amber"><b>原以為會先聽老屋導覽，結果卻是另一種展開：</b>去年也曾參加台北老屋新生大獎系列活動，原本預期這場表定兩小時（13:30–15:30）的行程，會先由空間團隊或導覽者介紹「這座舊廚房如何改造、為何能成為商業店鋪裡的得獎案例」。沒想到八位學員坐定之後，講師便直接把焦點帶回桌上的調香系統——雖然沒聽到想像中的建築專場剖析有些可惜，卻也成了這場最寫實的現場節奏。</div>
+        </div>
+        <div class="duo">
+          <figure class="fig">
+            <button data-ph="131914" aria-label="放大照片：西向製菸工廠長廊與 W113 炊事場門面">
+              <img loading="lazy" src="img/131914.jpg" alt="松山文創園區西向製菸工廠走廊上的 eyecandle W113 炊事場木門與品牌立牌">
+            </button>
+            <figcaption><b>西向製菸工廠 W113 走廊入口</b>：舊工廠灰白牆面與木格門框幾乎原封保留，門牌低調標出「炊事場」的前世。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button data-ph="131921" aria-label="放大照片：從木門望進室內植物槽與高窗光影">
+              <img loading="lazy" src="img/131921.jpg" alt="推開木門望進 eyecandle 室內水泥通道、植物造景與對側木格大窗">
+            </button>
+            <figcaption><b>舊廚房裡長出的植物走廊</b>：右手邊玻璃上貼著兩日限定的老屋調香工作坊海報，視線穿過綠意直抵後方老窗。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CHAPTER 2 -->
+      <article class="lab-entry" id="ch2">
+        <div class="entry-head">
+          <span class="entry-no">LAB 02</span>
+          <span class="entry-time">13:23 · 調香長桌入座</span>
+          <span class="entry-pill">器具就位</span>
+        </div>
+        <h2>白鐵號方盤上的儀式感：與「台北老屋新生大獎」立牌對坐</h2>
+        <div class="prose">
+          <p>坐進中段工作區長桌，每個人眼前都已擺好一只印著「<b>白鐵號</b>」字樣的銀色鋁製托盤，工具像微型化學實驗般整齊列隊：三條印著 <i>be a perfumer.</i> 的<b>試香紙</b>、一張留著香材與滴數欄位的<b>調香紀錄卡</b>、品牌黑筆、木質攪拌棒、塑膠吸管、玻璃漏斗、刻度量杯、小鐵皿，還有一只寫著 <code>10ml / 0.34oz</code> 與炊事場英文地址的方形玻璃空瓶。</p>
+          <p>抬頭看向桌心，一張「<b>台北老屋新生大獎</b>」的透明壓克力立牌就立在手邊，簡要寫著北市都更處自 <b>2001 年</b>起推動整建維護、迄今邁入<b>第 26 屆</b>、累積超過 <b>1,000 件報名</b>並表揚 <b>273 件</b>案例的歷程。而立牌正後方的黑框老窗下，靜靜矗立著兩座不鏽鋼與玻璃管線組成的<b>精油蒸餾設備</b>——那正是 eyecandle 在松菸限定的「<b>精油蒸餾實驗室</b>」。</p>
+        </div>
+        <div class="duo">
+          <figure class="fig">
+            <button data-ph="132353" aria-label="放大照片：白鐵號托盤上的調香工具組">
+              <img loading="lazy" src="img/132353.jpg" alt="鋁製托盤上的試香紙、調香配方卡、量杯、漏斗、吸管與 10ml 香水空瓶">
+            </button>
+            <figcaption><b>「白鐵號」上的微型實驗桌</b>：從試香紙、紀錄卡到量杯與小漏斗一應俱全，準備把空間感受轉譯成液體比例。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button data-ph="132356" aria-label="放大照片：台北老屋新生大獎立牌與後方蒸餾設備">
+              <img loading="lazy" src="img/132356.jpg" alt="桌上的台北老屋新生大獎介紹立牌、褐色滴瓶與後方窗邊的不鏽鋼精油蒸餾設備">
+            </button>
+            <figcaption><b>獎項立牌、講師與蒸餾壺同框</b>：工作台正後方就是松菸限定的精油蒸餾設備，映著製菸工廠老窗。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CHAPTER 3 -->
+      <article class="lab-entry" id="ch3">
+        <div class="entry-head">
+          <span class="entry-no">LAB 03</span>
+          <span class="entry-time">13:31–13:45 · 嗅覺引導與選香</span>
+          <span class="entry-pill">氣味地圖</span>
+        </div>
+        <h2>把「老屋記憶」拆成前、中、後調：桌上的 12 支關鍵香材</h2>
+        <div class="prose">
+          <p>一點半過後，講師正式帶大家進入氣味的世界。桌前整齊排開兩列深褐色滴瓶與對應的透明玻璃聞香漏斗——雖然品牌常態工作坊共有 64 種香氛精油與數種天然精油，這場工作坊特地為「<b>老屋記憶</b>」精選出四個層次、共 <b>12 支</b>（含前、中、後與特殊調）最具畫面感的香材，並放了一塊「<b>禁止觸摸</b>」小圖卡，提醒大家先依序拿起玻璃漏斗輕輕掃過鼻前感受，別湊太近猛吸，嗅覺疲乏時就用一旁的<b>咖啡豆</b>清清鼻子。</p>
+          <p>講師說，許多人對老屋氣味的想像，其實不只是木頭或磚牆本身，而是<b>院子裡的果樹</b>與<b>在屋子裡生活過的人物</b>。他先帶著大家把桌上每一支香氣的特質與持香時間一次講透：</p>
+        </div>
+
+        <div class="scent-matrix" aria-label="本場精選香材四層調性">
+          <section class="scent-card">
+            <div class="scent-top"><h3>前調・院落與兒時記憶</h3><span>持香約 5–15 分鐘</span></div>
+            <ul class="scent-list">
+              <li><strong>柚子（pomelo）</strong>：臺灣人老家庭院常見的果樹，最熟悉的酸甜果香，也是許多人一聞就想起兒時的氣味線索。</li>
+              <li><strong>佛手柑（bergamot）</strong>：帶有果皮的微酸清澀感，在開場能替整體調性拉出明亮爽朗的空氣感。</li>
+            </ul>
+          </section>
+          <section class="scent-card s2">
+            <div class="scent-top"><h3>中調・草本與花房氣息</h3><span>持香略強於前調</span></div>
+            <ul class="scent-list">
+              <li><strong>薰衣草（lavender）</strong>／<strong>羅勒（basil）</strong>：草本代表；薰衣草近似長輩身上的安心皂感，羅勒則能添一點突破的綠意。</li>
+              <li><strong>玫瑰（rose）</strong>／<strong>鬱金香（tulipe）</strong>：玫瑰親切熟悉、適合當體香襯底；鬱金香存在感極強且偏清甜，多半<b>一滴就夠</b>。</li>
+            </ul>
+          </section>
+          <section class="scent-card s3">
+            <div class="scent-top"><h3>後調・決定量體的空間基底</h3><span>持香最久・量體最大</span></div>
+            <ul class="scent-list">
+              <li><strong>紅茶（black tea）</strong>：回甘甜味較厚實，適合當主軸，但若同時選太多甜味香材容易過膩。</li>
+              <li><strong>白麝香（white musk）</strong>：像剛洗完澡的肥皂、溫潤木頭或被子曬過太陽後的潔淨乾爽氣息。</li>
+              <li><strong>檀木（sandalwood）</strong>／<strong>維吉尼亞雪松（cedarwood virginia）</strong>：檀木帶點溫柔奶香甜韻；雪松偏淡卻沉穩耐聞，最適合久聞。</li>
+            </ul>
+          </section>
+          <section class="scent-card">
+            <div class="scent-top"><h3>特殊調・收斂甜感的煙燻感</h3><span>尾韻層次加分</span></div>
+            <ul class="scent-list">
+              <li><strong>大麻花（cannabis flower）</strong>：講師形容為「感受型的味道」，帶一點<b>燻燻麻麻的煙燻感</b>，能替過甜的花果調壓出個性與尾韻。</li>
+              <li><strong>苔蘚（moss）</strong>：帶出老屋牆角、植栽與陰涼潮氣的木質森林感，常與紅茶、柑橘一起平衡層次。</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="prose">
+          <p>挑選規則其實很自由：不一定要每個顏色都選，大可以整瓶偏木質、或專攻花草，只要在調香卡背面先記下最喜歡的 <b>3 到 4 支選手</b>就好；不過講師也給了一句關鍵原則——「<b>如果喜歡甜味，甜味通常選一種當主角就好</b>」，才不會前中後都甜成一團。</p>
+        </div>
+        <figure class="fig">
+          <button data-ph="132653" aria-label="放大照片：棕色滴瓶、玻璃聞香漏斗與禁觸標示">
+            <img loading="lazy" src="img/132653.jpg" alt="工作桌上排列整齊的琥珀色精油滴瓶與玻璃聞香漏斗，前排立著禁止直接觸摸小卡">
+          </button>
+          <figcaption><b>從 64 款裡淬鍊出的老屋香材陣列</b>：後排柑橘與花草、前排茶香、白麝香、檀木與大麻花，靠一隻只玻璃漏斗輕掃辨識。</figcaption>
+        </figure>
+      </article>
+
+      <!-- CHAPTER 4 -->
+      <article class="lab-entry" id="ch4">
+        <div class="entry-head">
+          <span class="entry-no">LAB 04</span>
+          <span class="entry-time">13:48–14:09 · 滴定微調與定容封瓶</span>
+          <span class="entry-pill">實作現場</span>
+        </div>
+        <h2>從一滴鬱金香到小麥酒精：配出「清爽又帶微燻」的 10ml 比例</h2>
+        <div class="prose">
+          <p>各自試聞了十來分鐘後，長桌進入最忙碌也最有意思的「<b>一對一微調時間</b>」。講師輪流走到每位學員身旁，先看大家手上的 3 至 4 支清單，依喜好強弱排出「主角到配角」的順序——因為<b>後調是撐起整瓶氣味的基底，滴數永遠最多</b>，而像<b>鬱金香</b>這種張力極強的花香往往先試 <b>1 滴</b>，免得一不小心就把其他層次全部蓋掉。</p>
+          <p>聽著鄰座此起彼落的調整，每一杯都有自己的脾氣：有人以<b>紅茶 10 滴</b>為底，加上佛手柑、苔蘚與少許玫瑰；另一邊選了「<b>鬱金香＋佛手柑＋紅茶＋大麻花</b>」的組合，原本想要清爽中帶著一點微微煙燻感，第一輪攪拌後卻意外偏酸——原來鬱金香與佛手柑碰在一起會把果皮的酸度推得更明顯，於是在第二輪放大比例時拉高紅茶與大麻花（各 8 滴）、把佛手柑調至 4 滴並暫緩鬱金香，立刻就聽見一聲「<b>這個味道剛剛好！</b>」</p>
+          <ul>
+            <li><b>攪拌也有講究</b>：因為杯底液體量很少，木棒要斜斜壓著杯底左右攪拌、再翻面沾均並輕刮杯壁，聞完把試香紙平放讓氣味自然擴散，才不會被手溫或過度吸聞干擾。</li>
+            <li><b>小麥酒精定容與「冷藏熟成」秘訣</b>：微調定案後，倒入<b>小麥酒精</b>補齊至量杯 <b>10ml</b> 刻度線，再裝進方形玻璃瓶。講師特別交代：剛調好的香水分子還沒完全擁抱在一起，回家要放進<b>冰箱冷藏 7 天至兩週</b>（若急著想用甚至可放<b>冷凍庫</b>，酒精不會結凍，取出等退冰就能試香），讓精油與小麥酒精徹底融合；不過放久了仍會緩慢自然揮發，隔個一年半載發現水位少一點是正常現象。</li>
+            <li><b>六選一的天然原礦滾珠</b>：裝瓶最後一步，是在銀色橢圓盤上替瓶口壓上一顆專屬的天然原礦滾珠，為這趟氣味筆記選一個日常隨身的小石頭觸感：</li>
+          </ul>
+          <div class="roller-row" aria-label="六款天然原礦滾珠">
+            <span class="roller-chip"><i class="roller-dot" style="background:#a66c2e"></i>虎眼石</span>
+            <span class="roller-chip"><i class="roller-dot" style="background:#232325"></i>黑曜石</span>
+            <span class="roller-chip"><i class="roller-dot" style="background:#9ad1b4"></i>綠水晶</span>
+            <span class="roller-chip"><i class="roller-dot" style="background:#edd277"></i>黃水晶</span>
+            <span class="roller-chip"><i class="roller-dot" style="background:#efc5cf"></i>粉水晶</span>
+            <span class="roller-chip"><i class="roller-dot" style="background:#a98cc9"></i>紫水晶</span>
+          </div>
+        </div>
+        <div class="mix-split">
+          <figure class="fig">
+            <button data-ph="140856" aria-label="放大照片：10ml 玻璃香水瓶與寫著紅茶的試香紙">
+              <img loading="lazy" src="img/140856.jpg" alt="鋁盤上剛裝瓶的 Songyan Kitchen 10ml 香水瓶、寫有紅茶的試香紙與右側咖啡豆罐">
+            </button>
+            <figcaption><b>貼上「Songyan Kitchen」住址的 10ml 小瓶</b>：旁邊擺著手寫「紅茶」的試香紙與咖啡豆罐，定格調香桌最後一刻。</figcaption>
+          </figure>
+          <figure class="fig portrait">
+            <button data-ph="141339" aria-label="放大照片：六款天然原礦滾珠成品瓶並排">
+              <img loading="lazy" src="img/141339.jpg" alt="銀色橢圓托盤上三組裝好粉水晶、綠水晶、黃水晶、紫水晶、虎眼石與黑曜石滾珠的 10ml 香水瓶">
+            </button>
+            <figcaption><b>六款原礦滾珠一字排開</b>：粉水晶、綠水晶、黃水晶、紫水晶、虎眼石與黑曜石，讓隨身塗抹多了一層手感。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CHAPTER 5 -->
+      <article class="lab-entry" id="ch5">
+        <div class="entry-head">
+          <span class="entry-no">LAB 05</span>
+          <span class="entry-time">14:11–14:20 · 裝袋封口與自由翻閱</span>
+          <span class="entry-pill">限定小卡＋自我補課</span>
+        </div>
+        <h2>房子迴紋針封住香氣，再自己翻開桌上的《台北老屋新生誌》</h2>
+        <div class="prose">
+          <p>大約兩點十分出頭，所有人的滾珠香水都已完工入袋——比原本表定 15:30 結束足足早了一個多小時。品牌白色紙袋上印著 eyecandle 標誌性的黑色圓柱圖騰，封口處特地別上一枚只有這場聯名活動才看得到的<b>房子造型金屬迴紋針</b>，夾著一張圓弧排版的「台北老屋新生大獎」小卡，上頭寫著：「<b>一座城市之所以偉大，是因為具有包容的性格。一座城市之所以經典，更是因為對美好的價值的堅持。</b>」</p>
+          <p>因為時間一下子空出許多，大家紛紛起身在店裡自由逛了起來。中島白鐵展台上擺著品牌今年陸續研發的<b>護手霜</b>（包含 <i>black tea</i>、<i>religious cedar</i>、<i>chocolate and chili</i>、<i>apple peony</i> 等系列）、<b>護唇膏</b>、<b>身體油</b>與流線造型的<b>天然按摩石</b>；另一頭則靠著牆面掛起「<b>MERRY CHRISTMAS!</b>」大型布簾，並陳列著 10 月號《<b>台北老屋新生誌</b>》與 25 週年散文集《<b>我喜歡舊 Feeling Old</b>》（收錄 14 位作家 × 14 座老屋）。既然課堂裡沒能聽到這棟建築的詳細導覽，我便趁著這段空檔站在書桌前翻閱起來，試著自己替這座空間補齊「為什麼它能從舊廚房變身 BEST 10」的線索。</p>
+        </div>
+        <figure class="fig">
+          <button data-ph="141111" aria-label="放大照片：以房子造型迴紋針封口的白色紙袋">
+            <img loading="lazy" src="img/141111.jpg" alt="eyecandle 白色紙袋頂端以台北老屋新生大獎房子造型金屬迴紋針別著城市引言書籤卡">
+          </button>
+          <figcaption><b>這場限定的封口細節</b>：把 10ml 香水收進白袋後，用老屋新生專屬「房子迴紋針」別上書籤卡，是活動現場才有的紀念。</figcaption>
+        </figure>
+        <div class="duo">
+          <figure class="fig">
+            <button data-ph="141950" aria-label="放大照片：品牌護手霜、護唇膏與按摩石展示台">
+              <img loading="lazy" src="img/141950.jpg" alt="銀色金屬陳列台上依序擺放黑茶與雪松護手霜、護唇膏、身體油與按摩石">
+            </button>
+            <figcaption><b>鋁板上的日常延伸品</b>：除了調香工作坊，店內也陳列護手霜、身體油與造型各異的按摩石試用品。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button data-ph="142017" aria-label="放大照片：學員在展示桌翻閱台北老屋新生誌與我喜歡舊">
+              <img loading="lazy" src="img/142017.jpg" alt="桌面上擺滿台北老屋新生誌與我喜歡舊刊物，學員正低頭翻閱認識歷屆得獎老屋">
+            </button>
+            <figcaption><b>靠自己補課的老屋讀本</b>：展桌上放著《台北老屋新生誌》與《我喜歡舊》，讓人把剛剛沒聽到的建築脈絡一頁頁補回來。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- CHAPTER 6 -->
+      <article class="lab-entry" id="ch6">
+        <div class="entry-head">
+          <span class="entry-no">LAB 06</span>
+          <span class="entry-time">14:23 · 離場前的幕後對談</span>
+          <span class="entry-pill">現場問才聽得到</span>
+        </div>
+        <h2>問出來的兩個秘密：二月底倒數中的租約，與今年唯一一場</h2>
+        <div class="prose">
+          <p>離開前忍不住走回櫃檯與工作人員多聊了幾句，才意外問出好幾件宣傳簡介上沒寫明、<b>只有到現場開口問才知道的幕後實況</b>：</p>
+          <ul>
+            <li><b>為什麼窗邊有蒸餾器，卻還沒推出「松菸限定味」？</b><br>工作人員分享，品牌確實在後方設置了蒸餾實驗室，也試著用與台灣有機農場合作的<b>在地植物、烘乾素材</b>去做精油萃取，並且剛研發出<b>護唇膏與身體油</b>等更多元品項；不過目前門市調香主力仍以品牌既有研發香調為主，尚未正式單獨上市專屬「松菸味道」的香水。</li>
+            <li><b>標案輪替下的「倒數期限」</b><br>原來 eyecandle 是從<b>去年（2025）九月</b>起進駐松菸 W113 炊事場，因為松菸場館採標案與徵選制，加上園區後續另有規劃，目前這座空間的駐點時間<b>大約只到隔年二月底</b>。換言之，這間剛剛摘下 2026 台北老屋新生大獎的「松菸炊事場」，其實已經進入最後幾個月的倒數，想親眼看看舊廚房如何與蒸餾設備共處，真得把握這段期間來走一遭。</li>
+            <li><b>平常也有調香課，只是這次「免費大賺」</b><br>原來門市日常就有常態性的調香工作坊（分成入門的 <b>10ml</b>、進階的 <b>30ml 與 50ml</b>），對照官網資訊才驚覺：今天做的這份 <b>10ml 原礦滾珠香水</b>，平時單人預約體驗定價是 <b>$880 / 份</b>！這回搭上老屋新生大獎的免費名額把同樣規格帶回家，心裡忍不住直呼賺到了。</li>
+            <li><b>「今年還會有其他老屋新生活動嗎？」</b><br>一問之下才知道，相較去年還有脫口秀與多場串連，<b>今年度台北老屋新生大獎就只有 12/5–12/6 這唯一一檔對一般民眾開放的活動</b>！工作人員也坦言每年都得重新發標規劃，明年會不會由同一個執行團隊承辦還不一定。臨走前彼此聊起老屋新生的趣味——像鹿港老街、臺北南村落，有些好空間因為持續有新點子而重複得獎，比起一旁不斷趕工的巨蛋開發，這種把既有老空間用到極致的巧思，還是讓人格外著迷。</li>
+          </ul>
+        </div>
+        <figure class="fig">
+          <button data-ph="142316" aria-label="放大照片：店內聖誕海報布簾、左側蒸餾室與右側櫃台">
+            <img loading="lazy" src="img/142316.jpg" alt="eyecandle 松菸炊事場內部，中央懸掛印有地址與營業時間的聖誕大布簾，左側為窗邊蒸餾實驗室">
+          </button>
+          <figcaption><b>左側是蒸餾實驗室、右側是木階展區</b>：布簾上印著每日 11:00–19:00 營業資訊，也是這座倒數中的獲獎空間最後一季冬日風景。</figcaption>
+        </figure>
+      </article>
+
+      <!-- REFLECTION -->
+      <section class="reflection" id="ref" aria-label="個人參與心得">
+        <div class="ref-head">
+          <div class="ref-kicker">AFTERWORD · 實地參與的真實筆記</div>
+          <h2>寫在最後：兩點小小遺憾，與一個意外的幸運</h2>
+          <p>參加過去年與今年的老屋新生大獎活動，走出松菸長廊時，心裡同時裝著一瓶剛調好的 10ml 香水，和幾點很誠實的感想。</p>
+        </div>
+        <div class="ref-grid">
+          <article class="ref-card">
+            <h3>1. 期待落差：想聽「這棟老屋」為何得獎</h3>
+            <p>去年也參加過老屋新生大獎系列活動，本以為兩小時裡會先花一段時間介紹<b>老屋本身的建築特色</b>、或解析這間商業店鋪為什麼能從眾多報名者裡脫穎而出。結果一坐下就<b>直接進入調香體驗</b>——我其實不只是想看「老屋新生大獎是什麼」的簡介牌，更想聽現場導覽員親口講出 W113 炊事場的空間巧思啊。</p>
+          </article>
+          <article class="ref-card">
+            <h3>2. 意外大賺：免費體驗原價 $880 的常態課</h3>
+            <p>直到活動結束對照門市常態課程與官網資訊，才發現原來我們做的 <b>10ml 天然原礦滾珠香水</b>，平常每日 13:00、16:00 的常態收費工作坊定價就是 <b>$880 / 份</b>！能夠用免費錄取的 8 名額之一走進獲獎空間親手調一瓶帶走，老實說真是大賺一筆。</p>
+          </article>
+          <article class="ref-card">
+            <h3>3. 幸運早退：多出的一小時剛剛好趕場</h3>
+            <p>雖然原本表定 13:30–15:30，實際不到兩點半就完成封袋、拍照與翻閱刊物。沒有冗長的收尾拖延，也多虧活動<b>早早圓滿結束</b>，才讓我能從容離開松山文創園區，順順利利趕上下午的另一場活動。</p>
+          </article>
+          <article class="ref-card">
+            <h3>4. 最後的惋惜：今年唯一一場民眾活動</h3>
+            <p>離場前向工作人員確認，原來這兩天就是<b>今年度唯一一場開放一般民眾報名的老屋新生活動</b>，不像去年還有多場不同形式可以追，難免覺得有些可惜；但也因此更慶幸自己沒錯過這個僅限 8 席、又正在租期倒數中的松菸午後。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- STICKY RIGHT SIDEBAR RAIL -->
+    <aside class="rail" aria-label="本場索引與情報對照">
+      <div class="rail-card">
+        <h3>章節導覽 <small>INDEX</small></h3>
+        <ul class="toc">
+          <li><a href="#ch1"><span>01</span>推開 W113 舊炊事場木門</a></li>
+          <li><a href="#ch2"><span>02</span>白鐵號上的調香課桌</a></li>
+          <li><a href="#ch3"><span>03</span>前中後調 12 支香材矩陣</a></li>
+          <li><a href="#ch4"><span>04</span>滴定、小麥酒精與 6 種滾珠</a></li>
+          <li><a href="#ch5"><span>05</span>房子迴紋針與《老屋新生誌》</a></li>
+          <li><a href="#ch6"><span>06</span>倒數租期與「今年唯一一場」</a></li>
+          <li><a href="#ref"><span>後記</span>兩點遺憾與一個意外幸運</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>午後實況時間軸 <small>TIMELINE</small></h3>
+        <ul class="timeline">
+          <li><b>13:19</b>抵達西向製菸工廠 W113，拍下門面與植栽通道</li>
+          <li><b>13:23</b>入座白鐵號托盤桌位，見大獎立牌與蒸餾壺</li>
+          <li><b>13:31</b>講師解說前中後調與 12 支香材，咖啡豆清鼻試聞</li>
+          <li><b>13:48</b>一對一估算比例，歷經兩輪滴定微調平衡</li>
+          <li><b>14:09</b>小麥酒精定容 10ml，擇一天然原礦滾珠封瓶</li>
+          <li><b>14:11</b>房子迴紋針別好引言卡封袋，自由逛店與翻讀刊物</li>
+          <li><b>14:23</b>向工作人員確認今年唯一一場與租期倒數，順利趕赴下場</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>限定場 vs. 門市常態課 <small>COMPARE</small></h3>
+        <div class="compare-box">
+          <div class="compare-row">
+            <small>體驗費用與名額</small>
+            老屋新生聯名場<b>免費（每場限 8 名）</b>；官網常態 DIY 為 <b>$880 / 份</b>（每日 13:00、16:00，單人成團）。
+          </div>
+          <div class="compare-row">
+            <small>共通規格</small>
+            10ml 滾珠香水＋6 款原礦滾珠擇一（虎眼石、黑曜石、綠/黃/粉/紫水晶）＋品牌紙袋。
+          </div>
+          <div class="compare-row">
+            <small>聯名場限定彩蛋</small>
+            「台北老屋新生大獎」<b>房子造型金屬迴紋針</b>與城市引言書籤卡，以及同場翻閱最新 25 週年刊物。
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer>
+  <span>2026/12/05 參加「2026 台北老屋新生大獎 × eyecandle｜老屋芡芳、越釀越香 老屋調香工作坊（第❷場次）」的現場筆記</span>
+  <a href="#top">回到頁首 ↑</a>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a class="nx" href="../love1205/index.html"><small>較早的一場・2026/12/05 ›</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  const btns=[...document.querySelectorAll('button[data-ph]')];
+  const items=btns.map((b,idx)=>{
+    const img=b.querySelector('img');
+    const fig=b.closest('figure');
+    const cap=fig&&fig.querySelector('figcaption')?fig.querySelector('figcaption').textContent:img.alt;
+    b.dataset.idx=idx;
+    return {src:img.getAttribute('src'),alt:img.alt,cap};
+  });
+  const lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+  let cur=0;
+  const show=i=>{
+    cur=(i+items.length)%items.length;
+    const x=items[cur];
+    im.src=x.src;
+    im.alt=x.alt;
+    cp.textContent=`${x.cap}　（${cur+1}/${items.length}）`;
+  };
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('button[data-ph]');
+    if(b){show(+b.dataset.idx);lb.classList.add('on');document.getElementById('lbx').focus();}
+  });
+  document.getElementById('lbp').onclick=()=>show(cur-1);
+  document.getElementById('lbn').onclick=()=>show(cur+1);
+  const close=()=>lb.classList.remove('on');
+  document.getElementById('lbx').onclick=close;
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(cur-1);
+    if(e.key==='ArrowRight')show(cur+1);
+  });
+}
+</script>
+</body>
+</html>
