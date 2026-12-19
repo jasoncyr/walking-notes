@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 參加完「打開臺大」園藝場次後順道推開工學博物館大門，在開幕首週的平日午後，與值班機械系博士生展開一場從賽車、輕航機聊到 1943 舊館與 2024 新館的深度現場筆記
+   IDEA: 以「工程藍曬與舊館木構」製圖誌為靈感，將細格線製圖紙質感、藍曬鋼青與木構赭褐結合，呈現工程科學與老校舍重生的空間對話
+   PICTURE: 頂部滿版大圖（高懸於 1943 年挑高木屋架與白牆木窗之下的 NTU Flyer 臺大自製輕航機）
+   COLOUR & TYPE: 製圖紙白 #f4f2ec、卡片米白 #fbfaf6、墨炭 #19212a、藍曬鋼青 #234b7a（主色關鍵詞標記）、木構赭褐 #b5651d、銅綠 #2c6e63；Noto Serif TC 標題 + Noto Sans TC 內文
+   LAYOUT: 滿版 Hero（精煉兩句簡介＋4 格數據）＋ 活動資訊列 ＋ 獨立前言區塊 ＋ 4 格限定亮點矩陣 ＋ 雙欄工作區（左側 6 章節長文、3 組專屬工程圖表元件與精選圖組；右側黏性目錄、時間軸與檔案卡）＋ 4 格散場後記 ＋ 互動燈箱 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f2ec,#11161c);
+  --paper:light-dark(#fbfaf6,#182028);
+  --ink:light-dark(#19212a,#e8edf2);
+  --mute:light-dark(#5a6572,#98a6b5);
+  --acc:light-dark(#234b7a,#7eb2e8);
+  --ochre:light-dark(#b5651d,#e6a85c);
+  --teal:light-dark(#2c6e63,#75bfb2);
+  --tint:light-dark(#eaf0f7,#1b2836);
+  --warm:light-dark(#f3ece0,#241f18);
+  --line:light-dark(#d8d4c8,#293440);
+  --grid:light-dark(rgba(35,75,122,.055),rgba(126,178,232,.07));
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(460px,70vh,650px);display:flex;align-items:flex-end;background:#101923;color:#f5f3ee;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;filter:saturate(.94)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,22,32,.26) 0%,rgba(14,22,32,.58) 52%,rgba(12,18,26,.94) 100%)}
+.hero-tools{position:absolute;top:18px;right:max(3vw,16px);z-index:3;display:flex;gap:8px;flex-wrap:wrap}
+.hero-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.32);background:rgba(15,23,34,.62);backdrop-filter:blur(8px);color:#f4f6f8;font:500 13px/1 "Noto Sans TC",sans-serif;cursor:pointer;min-height:36px;transition:background .18s,border-color .18s}
+.hero-btn:hover{background:rgba(35,75,122,.82);border-color:rgba(255,255,255,.6)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1140px;margin:0 auto;padding:64px max(4vw,18px) 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:#a8ccf0;font-weight:700;margin-bottom:12px}
+.eyebrow::before{content:"";width:24px;height:2px;background:#e6a85c}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.16;font-weight:800;letter-spacing:.01em}
+.hero h1 span{display:block;font-size:clamp(19px,2.7vw,30px);font-weight:600;color:#dce6f0;margin-top:8px}
+.hero-sub{margin:16px 0 0;max-width:58ch;font-size:16.5px;line-height:1.75;color:rgba(244,242,236,.92)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.hstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:10px 13px}
+.hstat small{display:block;font-size:11.5px;letter-spacing:.1em;color:#a8ccf0;margin-bottom:2px}
+.hstat strong{display:block;font-size:14.5px;font-weight:700;color:#fff}
+
+/* Meta bar */
+.meta-bar{background:#15202b;color:#d6dfe8;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid var(--line)}
+.meta-in{max-width:1140px;margin:0 auto;padding:15px max(4vw,18px);display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 24px;font-size:13.8px;line-height:1.55}
+.meta-item b{display:block;font-size:11.5px;letter-spacing:.09em;color:#e6a85c;margin-bottom:2px}
+
+/* Container */
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Independent Preface */
+.preface{margin:34px 0 26px;padding:26px 28px;background:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:10px}
+.pref-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--ochre);margin-bottom:8px}
+.preface h2{font-size:clamp(21px,2.8vw,28px);line-height:1.35;margin-bottom:12px}
+.preface p{margin:.65em 0;font-size:16.2px;max-width:74ch}
+.preface p:last-child{margin-bottom:0}
+.preface b,.prose b,.prose strong,.callout b,.spec-card b,.compare-col b{color:var(--acc);font-weight:700}
+
+/* 4-Card Rarity / Highlight Strip */
+.rarity{margin:0 0 34px}
+.rarity-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;margin-bottom:14px}
+.rarity-head h2{font-size:clamp(19px,2.4vw,24px)}
+.rarity-head span{font-size:13.5px;color:var(--mute)}
+.rarity-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rcard{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:8px;padding:15px 16px}
+.rcard:nth-child(2){border-top-color:var(--ochre)}
+.rcard:nth-child(3){border-top-color:var(--teal)}
+.rcard:nth-child(4){border-top-color:var(--acc)}
+.rcard .rtag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--acc);padding:2px 7px;border-radius:4px;margin-bottom:8px}
+.rcard:nth-child(2) .rtag{background:var(--ochre)}
+.rcard:nth-child(3) .rtag{background:var(--teal)}
+.rcard h3{font-size:16.5px;line-height:1.38;margin-bottom:6px}
+.rcard p{margin:0;font-size:13.8px;line-height:1.62;color:var(--mute)}
+
+/* 2-Column Workspace */
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:34px;align-items:start;padding-bottom:36px}
+.main-col{min-width:0}
+
+/* Custom Component 1: M.E. Blueprint Strip */
+.blueprint-strip{margin:0 0 34px;padding:20px 22px;background:var(--tint);border:1px solid var(--line);border-radius:10px}
+.bp-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;margin-bottom:14px;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.bp-head h3{font-size:18px;color:var(--acc)}
+.bp-head span{font-size:12.5px;color:var(--mute);letter-spacing:.06em}
+.bp-zones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.bp-z{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:13px 14px}
+.bp-z .zno{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--ochre);margin-bottom:4px}
+.bp-z h4{font-size:16px;margin-bottom:5px}
+.bp-z p{margin:0;font-size:13.5px;line-height:1.58;color:var(--mute)}
+
+/* Chapters */
+.chapter{padding:34px 0;border-top:1px solid var(--line)}
+.chapter:first-of-type{padding-top:8px;border-top:none}
+.ch-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.ch-no{display:inline-flex;align-items:center;justify-content:center;padding:2px 9px;border-radius:4px;background:var(--acc);color:#fff;font:700 12.5px/1.3 ui-monospace,monospace;letter-spacing:.08em}
+.ch-time{font-size:13px;color:var(--mute);font-weight:500}
+.ch-tag{font-size:11.5px;font-weight:700;color:var(--ochre);background:var(--warm);border:1px solid var(--line);padding:1px 8px;border-radius:4px}
+.prose h2{font-size:clamp(22px,2.8vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.8em 0;font-size:16.4px}
+.prose ul{margin:12px 0;padding-left:1.25em}
+.prose li{margin:.45em 0;font-size:15.8px}
+.prose li::marker{color:var(--ochre)}
+
+/* Callout */
+.callout{margin:18px 0;padding:14px 18px;background:var(--warm);border-left:4px solid var(--ochre);border-radius:0 8px 8px 0;font-size:15px;line-height:1.72}
+.callout.blue{background:var(--tint);border-left-color:var(--acc)}
+.callout .cl-title{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--ochre);margin-bottom:4px}
+.callout.blue .cl-title{color:var(--acc)}
+
+/* Custom Component 2: Vehicle Spec Matrix */
+.spec-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:11px;margin:20px 0 22px}
+.spec-card{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:8px;padding:13px 14px}
+.spec-card .stype{font-size:11px;font-weight:700;letter-spacing:.09em;color:var(--teal);margin-bottom:4px}
+.spec-card h4{font-size:15.8px;margin-bottom:5px}
+.spec-card p{margin:0;font-size:13.5px;line-height:1.58;color:var(--mute)}
+
+/* Custom Component 3: Old vs New Building Comparison */
+.compare-box{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0 22px}
+.compare-col{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:16px 18px}
+.compare-col.old{border-top:4px solid var(--acc)}
+.compare-col.new{border-top:4px solid var(--ochre)}
+.compare-col .cbadge{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--acc);padding:2px 8px;border-radius:4px;margin-bottom:8px}
+.compare-col.new .cbadge{background:var(--ochre)}
+.compare-col h4{font-size:17px;margin-bottom:8px}
+.compare-col ul{margin:0;padding-left:1.15em}
+.compare-col li{font-size:14.2px;line-height:1.65;margin:.38em 0}
+
+/* Figures & Photo Grids */
+.fig{margin:20px 0 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:9px;overflow:hidden;background:var(--line);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.wide img{aspect-ratio:16/10}
+.fig button:hover img{transform:scale(1.022)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.6;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+.duo .fig{margin:0}
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start;margin-top:16px}
+.split .fig{margin:0}
+
+/* Sticky Right Rail */
+.rail{position:sticky;top:20px;display:grid;gap:14px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.rail-title{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--acc);padding-bottom:8px;margin-bottom:10px;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.toc a{display:flex;gap:8px;align-items:baseline;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.45;padding:4px 6px;border-radius:6px;transition:background .15s}
+.toc a:hover{background:var(--tint);color:var(--acc)}
+.toc span{font-family:ui-monospace,monospace;font-size:11.5px;color:var(--ochre);font-weight:700;flex:none}
+
+.tl{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid var(--line);display:grid;gap:9px}
+.tl li{position:relative;font-size:13px;line-height:1.45}
+.tl li::before{content:"";position:absolute;left:-17px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--acc);border:2px solid var(--paper)}
+.tl b{display:block;font-family:ui-monospace,monospace;font-size:11.5px;color:var(--ochre)}
+
+.dossier-dl{margin:0;display:grid;gap:8px;font-size:13px;line-height:1.5}
+.dossier-dl dt{font-size:11px;font-weight:700;letter-spacing:.08em;color:var(--mute)}
+.dossier-dl dd{margin:1px 0 0;color:var(--ink)}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--acc);border:1px solid var(--line);font-weight:500}
+
+/* Afterword 4-Card */
+.afterword{margin:12px 0 28px;padding:26px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.aw-head{margin-bottom:16px}
+.aw-head h2{font-size:clamp(21px,2.8vw,27px);margin-bottom:5px}
+.aw-head p{margin:0;color:var(--mute);font-size:14.8px}
+.aw-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.aw-card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 18px}
+.aw-card h3{font-size:16.8px;color:var(--acc);margin-bottom:7px}
+.aw-card p{margin:0;font-size:14.6px;line-height:1.7}
+
+/* Footer */
+footer{max-width:1140px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:13.8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:rgba(10,14,20,.95);display:none;align-items:center;justify-content:center;flex-direction:column;padding:18px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 115px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#edf2f7;margin-top:14px;font-size:14.5px;max-width:920px;text-align:center}
+#lb button{min-width:42px;min-height:42px;border-radius:21px;border:1px solid #4a5568;background:#1c2530;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#2b3b4e}
+
+@media(max-width:1020px){
+  .workspace{grid-template-columns:1fr;gap:26px}
+  .rail{position:static;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .rarity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:740px){
+  .hero-stats,.bp-zones,.compare-box,.duo,.split,.aw-grid,.rarity-grid{grid-template-columns:1fr}
+  .preface,.afterword{padding:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img{transition:none}
+  .fig button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・106 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../gongxue1121/index.html" aria-current="page"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../gongxue1121/index.html" aria-current="page"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2024/11/21</span></div>
+
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/152422.jpg" alt="高懸於 1943 年臺大機械舊館原始木屋架下的 NTU Flyer 臺大自製輕航機">
+  <div class="hero-tools">
+    <button class="hero-btn" type="button" id="themeToggle" aria-label="切換亮暗色模式">◐ 亮／暗色</button>
+    <button class="hero-btn" type="button" id="heroZoom" aria-label="放大檢視封面照片">⤢ 放大封面</button>
+  </div>
+  <div class="hero-in">
+    <div class="eyebrow">FIELD NOTES · 2024.11.21 THURSDAY AFTERNOON</div>
+    <h1>與 M.E. 同行<span>走進開幕首週的臺大工學博物館與 1943 機械舊館</span></h1>
+    <p class="hero-sub">在 1943 年竣工的戰時機械舊館挑高木屋架下，從市區窄車格電動車、第五代臺大賽車到高懸半空的木造輕航機，一次看見臺灣工程教育八十年的傳承與重生。</p>
+    <div class="hero-stats">
+      <div class="hstat"><small>參訪時間</small><strong>2024/11/21（四）14:49–16:10</strong></div>
+      <div class="hstat"><small>建築身世</small><strong>1943 年竣工・保留東側 1/3</strong></div>
+      <div class="hstat"><small>展覽主題</small><strong>Here with M.E. 首檔特展</strong></div>
+      <div class="hstat"><small>空間亮點</small><strong>挑高木屋架・NTU Flyer 懸空</strong></div>
+    </div>
+  </div>
+</header>
+
+<div class="meta-bar">
+  <div class="meta-in">
+    <div class="meta-item"><b>展覽名稱</b>Here with M.E. 與 M.E. 同行（臺大工學博物館籌備處 2024 特展）</div>
+    <div class="meta-item"><b>展覽地點</b>臺大工學博物館（羅斯福路四段一號・第一學生活動中心對面）</div>
+    <div class="meta-item"><b>主辦與承辦</b>臺大機械工程學系主辦・臺大工學博物館籌備處承辦</div>
+    <div class="meta-item"><b>展示與設計</b>宜東文化創意規劃執行・偶得設計照明設計</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="preface" aria-label="前言">
+    <div class="pref-kicker">PREFACE · 順道推開的一扇門</div>
+    <h2>從「打開臺大」回程路上的偶遇，變成一場近一小時的工學院私房對談</h2>
+    <p>這天下午原本是為了臺大學生會舉辦的「<b>打開臺大</b>」活動而來，場次位在校園後段的園藝系。結束後沿著校內往出口方向走，行經第一學生活動中心對面時，遠遠看見剛掛上特展旗幟的<b>臺大工學博物館</b>。想到這檔首展「<b>Here with M.E. 與 M.E. 同行</b>」一週前才剛開幕，便決定順道推門進去看看。</p>
+    <p>原本只是抱著逛展的心情走進這座 <b>1943 年機械舊館</b>，沒想到週四午後館內格外安靜，現場顧展的正是協助承辦特展的<b>機械系博士生與研究生</b>。從一樓電動車的開門設計聊起，話題一路延伸到舊館當年拆除三分之二的拉鋸、荒廢期間的「<b>舊機鬼屋</b>」傳說，再到 2024 年 8 月才剛搬進去的<b>機械新館</b>防爆門與毒氣抽風管線，甚至順著二樓碩果僅存的老製圖桌，聊起了技職體系與跨領域求學的點滴。這份原本不在計畫內的停留，成了這趟校園行最意外的收穫。</p>
+  </section>
+
+  <section class="rarity" aria-label="現場獨特之處">
+    <div class="rarity-head">
+      <h2>這場參訪的四個獨特片刻</h2>
+      <span>只有在開幕首週的平日午後推門而入，才碰得上的限定現場</span>
+    </div>
+    <div class="rarity-grid">
+      <article class="rcard">
+        <span class="rtag">首檔創館</span>
+        <h3>開幕剛滿一週的試營運現場</h3>
+        <p>2024 年 11 月 14 日甫揭幕，展期至隔年 4 月底，五、六月休館換展後才迎來常設展，這是工學博物館向社會敞開大門的第一個樣貌。</p>
+      </article>
+      <article class="rcard">
+        <span class="rtag">獨家對談</span>
+        <h3>機械系博士生親自帶看</h3>
+        <p>平日午後訪客稀少，值班博士生不只細講展品，還直接揭露剛搬入三個月的機械新館實驗室規格、走廊防爆門與舊工學院大樓翻修計畫。</p>
+      </article>
+      <article class="rcard">
+        <span class="rtag">建築唯一</span>
+        <h3>保留三分之一的戰時舊館</h3>
+        <p>1943 年竣工時四周仍是稻田，在拆除爭議中保留東側三分之一量體與西側立面外牆，成為今日新舊交融的歷史建築。</p>
+      </article>
+      <article class="rcard">
+        <span class="rtag">碩果僅存</span>
+        <h3>全系唯二的老製圖桌</h3>
+        <p>昔日整片二樓都是站著畫圖的製圖教室，淘汰後全系僅存兩座老製圖桌，一座留在系辦，另一座就靜靜立在二樓展場眼前。</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="workspace">
+    <main class="main-col">
+
+      <section class="blueprint-strip" aria-label="三大展區藍圖">
+        <div class="bp-head">
+          <h3>M.E. 雙重解碼：三大展區空間藍圖</h3>
+          <span class="mono">MECHANICAL ENGINEERING × MUSEUM OF ENGINEERING</span>
+        </div>
+        <div class="bp-zones">
+          <div class="bp-z">
+            <div class="zno">ZONE 01 · 一樓前段</div>
+            <h4>傳承：M.E. 夢想家</h4>
+            <p>集結 iPLEV 電動車、臺大賽車 E05、Formosun III 太陽能車與 1972 年探空一號紀錄片，見證歷代機械人的造車與飛天夢。</p>
+          </div>
+          <div class="bp-z">
+            <div class="zno">ZONE 02 · 一樓中後段</div>
+            <h4>重生：1943 舊館與新館模型</h4>
+            <p>透過歷史大事紀、舊機鬼屋記憶、修復留存的原始木料鐵件與全區建築模型，讀懂機械舊館八十年來的去留與蛻變。</p>
+          </div>
+          <div class="bp-z">
+            <div class="zno">ZONE 03 · 二樓挑高展間</div>
+            <h4>超越：輕航機、製圖與跨界</h4>
+            <p>平視高懸的 NTU Flyer 與原始木屋架，細看老製圖桌、1980 年代齒輪教具，以及工程走向人道福祉與人文對話的當代實踐。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 01 -->
+      <article class="chapter prose" id="ch1">
+        <div class="ch-kicker">
+          <span class="ch-no">01</span>
+          <span class="ch-time">14:49 · 入口大廳</span>
+          <span class="ch-tag">特展破題</span>
+        </div>
+        <h2>推門即見的工程方格紙：M.E. 的雙重身份</h2>
+        <p>跨進一樓門廳，迎面是一組以工程方格紙與機械製圖線條構成的深灰主視覺屏風，亮黃色的 <b>HERE WITH M.E.</b> 俐落定調了展覽性格。展名裡的 <b>M.E.</b> 一語雙關，既是「<b>Mechanical Engineering</b>（機械工程）」，也代表歷經兩年籌備終於登場的「<b>Museum of Engineering</b>（工學博物館）」。</p>
+        <p>這檔特展以「<b>傳承</b>」、「<b>重生</b>」與「<b>超越</b>」三個子題貫穿一、二樓空間。由於正值籌備處試營運階段，策展團隊把多年來藏在倉庫與系館角落的珍貴載具、教具與歷史照片一次端上檯面，希望先喚醒系友、師生與大眾對這座八十年老建築的情感連結。</p>
+        <figure class="fig wide">
+          <button type="button" data-ph><img src="img/144901.jpg" alt="Here with M.E. 與 M.E. 同行特展入口主視覺屏風"></button>
+          <figcaption><b>特展入口主視覺。</b>以機械工程製圖、測量刻度盤與方格線構成的折頁屏風，清楚揭示 M.E. 同時指涉機械工程與工學博物館的雙重意涵。</figcaption>
+        </figure>
+      </article>
+
+      <!-- Chapter 02 -->
+      <article class="chapter prose" id="ch2">
+        <div class="ch-kicker">
+          <span class="ch-no">02</span>
+          <span class="ch-time">14:49 – 14:52 · 一樓展區 1</span>
+          <span class="ch-tag">傳承：M.E. 夢想家</span>
+        </div>
+        <h2>把夢想開上路、送上天：一樓四大傳奇載具</h2>
+        <p>轉進第一展區「<b>傳承：M.E. 夢想家</b>」，迎面最吸睛的是一輛鮮紅色、水滴外型的 <b>iPLEV 個人輕量化電動載具</b>。這輛車的造型不只是為了可愛，而是為了回應都市停車空間不足的痛點：如果採傳統左右開門，兩側都得預留開門寬度；設計團隊索性把<b>車門改在正前方</b>，讓原本只能停放一輛汽車的標準車格，可以一次<b>直停三輛</b>。駕駛從前門進出，車尾的後車廂還能直接收納一輛摺疊腳踏車，把短程通勤的最後一哩路一次設想周全。</p>
+        <p>一旁停放的是<b>臺大賽車隊（NTU Racing）</b>的電動賽車 <b>E05</b>。現場解說提到，國際大學生方程式賽車每年都會調整車重、長寬與安全賽制，因此車隊幾乎是<b>一年更新一代</b>，每一代都得從底盤、避震系統到電控系統全部重新設計製造。車身上密密麻麻的贊助商與團隊印記，背後是學生們年復一年親手焊接與調校的心血。</p>
+        <p>再往裡走，長條流線型的 <b>Formosun III 太陽能車</b>（編號 66）在白光下反射出滿滿太陽能電池格線；窗邊展板則播放著民國 61 年（1972 年）1 月 20 日的珍貴紀錄片，當年臺大火箭社同學有系統地投入探空火箭計畫，遠赴彰化海邊試射，在無數次反覆測試後成功將自製的「<b>臺大探空一號</b>」送上天際。</p>
+
+        <div class="spec-grid" aria-label="創新載具規格一覽">
+          <div class="spec-card">
+            <div class="stype">URBAN EV · 都市微移動</div>
+            <h4>iPLEV 個人輕量化載具</h4>
+            <p>取消左右車門、改採<b>前開門進出</b>，一格標準車位可直停三輛，車尾可收納腳踏車。</p>
+          </div>
+          <div class="spec-card">
+            <div class="stype">FORMULA SAE · 年年重造</div>
+            <h4>臺大賽車隊 E05</h4>
+            <p>因應每年變動的國際賽制，從底盤、避震到<b>電控系統</b>逐代從零重做，展現實作極限。</p>
+          </div>
+          <div class="spec-card">
+            <div class="stype">SOLAR CAR · 綠能流線</div>
+            <h4>Formosun III（66 號）</h4>
+            <p>低風阻流線車身覆滿太陽能電池陣列，見證臺大機械早年投入新能源載具的前瞻嘗試。</p>
+          </div>
+          <div class="spec-card">
+            <div class="stype">1972 ROCKET · 歷史影像</div>
+            <h4>臺大探空一號</h4>
+            <p><b>民國 61 年</b>於彰化海邊成功發射，展場以歷史影像與老照片重現當年學生逐夢太空的現場。</p>
+          </div>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/144933.jpg" alt="鮮紅色水滴造型的 iPLEV 個人輕量化電動載具側面"></button>
+            <figcaption><b>iPLEV 個人輕量化載具。</b>前開門與極窄車身設計，讓一個標準汽車格得以停進三輛車。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/144944.jpg" alt="iPLEV 電動車車尾視角，印有臺大機械 NTU-ME 標誌"></button>
+            <figcaption><b>車尾視角。</b>收窄的後輪配置與臺大機械標誌，後方空間原設計用來收納摺疊腳踏車。</figcaption>
+          </figure>
+        </div>
+
+        <figure class="fig wide">
+          <button type="button" data-ph><img src="img/145011.jpg" alt="臺大賽車隊 E05 電動賽車側面全景"></button>
+          <figcaption><b>臺大賽車隊 E05。</b>因應國際賽事每年變動的車重與尺寸規範，車隊幾乎一年就重做一代全新戰車。</figcaption>
+        </figure>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145107.jpg" alt="Formosun III 編號 66 太陽能車"></button>
+            <figcaption><b>Formosun III 太陽能車。</b>低趴寬平的太陽能板車體，帶著濃厚的未來科幻感。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145147.jpg" alt="民國 61 年臺大探空一號火箭發射紀錄片與展板"></button>
+            <figcaption><b>臺大探空一號。</b>螢幕播映著 1972 年彰化海邊的發射影像，記下臺灣早期學生自製火箭的里程碑。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Chapter 03 -->
+      <article class="chapter prose" id="ch3">
+        <div class="ch-kicker">
+          <span class="ch-no">03</span>
+          <span class="ch-time">14:54 – 14:59 · 一樓中後段與模型區</span>
+          <span class="ch-tag">重生：1943 機械舊館</span>
+        </div>
+        <h2>從稻田裡的工學部到「舊機鬼屋」：留住三分之一的老校舍</h2>
+        <p>穿過載具展區，視線立刻被一樓挑高空間與長形歷史展桌吸引。這棟竣工於 <b>1943 年</b>的機械舊館（昔臺北帝大工學部），落成時四周幾乎一片荒蕪，滿眼盡是草地與稻田。後來工學院綜合大樓陸續興建，機械系搬出老館舍，舊館曾空置兩年多，成為學生社團辦公室、聯誼與機械之夜的基地，老舊斑駁的二樓更被學生打造成口耳相傳的「<b>舊機鬼屋</b>」。</p>
+        <p>隨著新建機械系館的計畫啟動，這棟日治後期建築一度面臨去留爭議。由於校地開發需求，最終採取折衷方案：<b>拆除西半部三分之二</b>，僅<b>保留東側三分之一的建築本體</b>與<b>西側一段立面外牆</b>。保留下來的外牆經過適度加固整修，圍塑出外頭可供漫步的綠地廣場，也讓這座歷史建築以「工學博物館」的身份迎來第二人生。</p>
+
+        <div class="callout">
+          <span class="cl-title">BUILDING SCALE · 挑高兩層的空間秘密</span>
+          從外頭看舊館，常會誤以為它和旁邊一般樓層無異，其實它的一樓經過特別<b>挑高</b>，二樓更直接<b>不做天花板</b>、完整露出深色原始木屋架。站在中庭抬頭仰望，兩排木框高窗引進柔和天光，這正是當年為了容納大型機械實驗與整片製圖教室所留下的寬闊尺度。
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145406.jpg" alt="機械舊館歷史大事紀展桌與口述訪談螢幕"></button>
+            <figcaption><b>歷史大事紀長桌。</b>沿著 1943 年以來的老照片與口述訪談，拼湊出機械館從孤立稻田到校園核心的八十年軌跡。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145420.jpg" alt="從舊機鬼屋到歷史建築展板"></button>
+            <figcaption><b>「從舊機鬼屋到歷史建築」。</b>舊館轉作學生活動空間的歲月，留下無數屆機械系學生的青春傳說。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145708.jpg" alt="一樓挑高大廳仰望木框高窗與二樓迴廊"></button>
+            <figcaption><b>挑高室內尺度。</b>保留下來的東側三分之一空間裡，成排木窗與深色屋架構成極具張力的展覽舞台。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145756.jpg" alt="修復工程保留下來的 1943 年舊館原始木料構件與鐵件"></button>
+            <figcaption><b>卸下的歷史證據。</b>展桌上陳列著舊館修復時替換下來的原始木構件與鍛造鐵件，讓老屋的真實重量觸手可及。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Chapter 04 -->
+      <article class="chapter prose" id="ch4">
+        <div class="ch-kicker">
+          <span class="ch-no">04</span>
+          <span class="ch-time">14:57 – 15:23 · 建築模型區深度對談</span>
+          <span class="ch-tag">博士生現場揭密</span>
+        </div>
+        <h2>站在建築模型前，聽機械系博士生拆解 2024 新館內幕</h2>
+        <p>一樓後側的玻璃櫃裡擺著一座精細的全區建築模型，清楚對照著灰藍色的 1943 機械舊館、曾經矗立一旁的四層樓老志鴻館，以及 <b>2024 年 8 月才剛正式進駐</b>的橘白新館群。站在模型前細看時，值班的機械系博士生熱心走過來解說，原本以為只是簡單的動線導引，卻一路展開了超過二十分鐘的校園建築與實驗室幕後故事。</p>
+        <p>原來，新的機械系館原本預計更早啟用，先是遇上疫情停工一年半，完工後又歷經多輪消防、環安與法規檢測修改，一路推遲到今年八月才終於讓全系搬遷進駐。在此之前，機械系向工學院借用了舊有的<b>工學院綜合大樓</b>長達五年；如今機械系全面移入新館，舊大樓正式歸還工學院，並準備在隔年一月啟動翻修，未來將交由空間吃緊的<b>化工系與材料系</b>接手使用。</p>
+
+        <div class="compare-box" aria-label="1943 機械舊館與 2024 機械新館對照">
+          <div class="compare-col old">
+            <span class="cbadge">1943 · 歷史建築</span>
+            <h4>機械舊館（今工學博物館）</h4>
+            <ul>
+              <li>日治後期竣工，最初一樓為走廊與教室，二樓整片為<b>站立式製圖教室</b>。</li>
+              <li>原本緊鄰四層樓老志鴻館，改建時保留<b>東側三分之一量體</b>與西側立面外牆。</li>
+              <li>舊有實驗空間早年缺乏現代排氣與防蝕設計，搬遷後老工學院大樓已顯斑駁漏水。</li>
+              <li>2024 年 11 月化身<b>工學博物館</b>，開啟對外開放與跨界對話的新頁。</li>
+            </ul>
+          </div>
+          <div class="compare-col new">
+            <span class="cbadge">2024.08 · 全新進駐</span>
+            <h4>新志鴻館與機械新館</h4>
+            <ul>
+              <li>前棟志鴻館為 <b>6 樓加 7 樓空中花園</b>（尚未對外開放），後棟機械新館為完整 <b>7 樓</b>，中間設有聯絡通道。</li>
+              <li>中庭下方藏著一座可容納 <b>400 人的國際會議廳</b>，戶外還仿照舊館造型打造了一座直通二樓的斜向樓梯。</li>
+              <li>因應現代安全法規，走廊全面裝設厚重的<b>防爆與防火門</b>，但推開後每間實驗室皆有大片對外採光窗。</li>
+              <li>所有涉及化學藥劑的實驗室集中配置於<b>三樓</b>，並拉設專屬耐腐蝕管線將排氣直抽至頂樓；五、六樓多為教授辦公室與單純實驗室。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145704.jpg" alt="工學博物館與機械舊館保留三分之一量體之建築模型"></button>
+            <figcaption><b>全區建築模型（舊館視角）。</b>左側灰藍建築即為今日工學博物館，可清楚看出原本延伸向西的長條校舍如何轉化為如今的廣場與殘牆。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/145802.jpg" alt="新志鴻館與機械新館建築模型近景"></button>
+            <figcaption><b>新館群模型近景。</b>結合前棟志鴻館、後棟機械新館與中庭會議廳，下午七點前皆可自由走入系館公共空間參觀。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <!-- Chapter 05 -->
+      <article class="chapter prose" id="ch5">
+        <div class="ch-kicker">
+          <span class="ch-no">05</span>
+          <span class="ch-time">15:24 – 16:03 · 二樓展區 3</span>
+          <span class="ch-tag">超越：輕航機、製圖桌與齒輪</span>
+        </div>
+        <h2>登上二樓：平視木造輕航機，在老製圖桌前聊起技職與跨域</h2>
+        <p>沿著樓梯走上二樓，視野豁然開朗。剛才在一樓得仰著頭才能瞥見腹部的「<b>NTU Flyer 臺大自製輕航機</b>」，此刻就在綠色欄杆前方近距離平視眼前。這架重約 <b>150 公斤</b>的飛機，是當年機械系 <b>37 位學生</b>在鄭榮和教授帶領下，以全進口航太級木材一點一滴手工打造而成。2000 年 3 月完工後於臺北縣大漢溪畔的小型跑道試飛，儘管當時僅飛行了約 10 公尺便順利升空著陸，那份純粹的熱血仍被紀錄片導演劉嵩拍成《<b>夢想・機起</b>》留下永恆見證。</p>
+        <p>抬頭細看，二樓沒有天花板遮蔽，整片<b>原始木屋架</b>在燈光襯托下展現俐落的幾何力學。轉身走到靠窗一側，立著全系碩果僅存的兩座<b>老製圖桌</b>之一。解說的博士生笑說，以前這整層樓全是讓學生站著畫圖的製圖教室；如今大一上改在大型課桌椅畫 A3 圖面，大一下便全面轉入 AutoCAD 軟體，笨重的老製圖桌陸續淘汰，最後只留下一座在系辦、一座放進博物館。桌面上仍保留著早年的手繪機械圖與控制尺規滑動的機構，凹槽裡當年得擺滿不同粗細的繪圖筆，每一條線都靠雙手精準拉出。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/152410.jpg" alt="二樓近距離平視 NTU Flyer 臺大自製輕航機與解說板"></button>
+            <figcaption><b>NTU Flyer 臺大自製輕航機。</b>37 位學生用航太級木材手工打造，2000 年於大漢溪畔試飛成功。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/152442.jpg" alt="仰望二樓挑高無天花板的 1943 年原始木屋架"></button>
+            <figcaption><b>無天花板的原始木屋架。</b>保留 1943 年大跨距木構桁架，本身就是一堂最直觀的結構力學課。</figcaption>
+          </figure>
+        </div>
+
+        <div class="split">
+          <div class="prose">
+            <p>站在老製圖桌前，話題意外轉到了<b>技職教育與跨領域</b>。原來在場聊天的幾位學生裡，有人出身高職製圖科、有人從臺科大一路唸到交大碩士再進臺大讀博班，也有商科背景跨足資訊與會計的經驗。大家聊起大安高工與士商的記憶、機械群與商管群的考試風景，也聊起在歷史悠久的綜合大學裡，為什麼那份「東西慢慢累積下來」的傳承感特別迷人。</p>
+            <p>一旁長桌上陳列著 <b>1980 年代機械運動教學教具</b>，包含擺線齒輪與連桿機構模型。相比於只在白板上畫示意圖或看課本插畫，這些可以親手轉動的實體教具，讓齒輪齧合的角度與運動軌跡瞬間一目了然。再往後走，則是歷年學生的<b>創意實作機構模型</b>與泛黃的早期實驗講義、手繪零件藍圖，把半世紀的工程訓練濃縮在幾張長桌上。</p>
+          </div>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/152458.jpg" alt="全系碩果僅存的兩座老製圖桌之一與手繪機械圖面"></button>
+            <figcaption><b>全系唯二的老製圖桌。</b>昔日得站著揮灑不同粗細繪圖筆的工整圖面，如今已成手繪時代的珍貴縮影。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/153400.jpg" alt="1980 年代機械運動教學教具與齒輪連桿模型"></button>
+            <figcaption><b>1980 年代機構教學教具。</b>實體化的齒輪與連桿模型，讓學生動手轉動就能讀懂擺線與傳動原理。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/160338.jpg" alt="學生創意實作機構模型展桌"></button>
+            <figcaption><b>創意與想像的實作展桌。</b>從傳統教具延伸到當代學生的複合機構設計，展現寓教於樂的動手精神。</figcaption>
+          </figure>
+        </div>
+
+        <figure class="fig wide">
+          <button type="button" data-ph><img src="img/160514.jpg" alt="早期機械實驗講義與手繪零件圖檔案"></button>
+          <figcaption><b>泛黃的實驗講義與手繪圖紙。</b>工整的鉛筆標註與計算軌跡，記錄下數位繪圖普及前的工程基本功。</figcaption>
+        </figure>
+      </article>
+
+      <!-- Chapter 06 -->
+      <article class="chapter prose" id="ch6">
+        <div class="ch-kicker">
+          <span class="ch-no">06</span>
+          <span class="ch-time">16:04 – 16:10 · 二樓跨界展區與館外回望</span>
+          <span class="ch-tag">人文關懷 × 新舊立面</span>
+        </div>
+        <h2>當工程走向人文與社會：步出館外，看見新舊校舍的並立</h2>
+        <p>二樓後半段切換成柔和的灰綠色調，主題轉向「<b>人道、福祉、社會關懷</b>」與「<b>工程、人文、跨界溝通</b>」。現場擺著一張看似尋常的<b>人體工學課桌椅</b>、一輛輪椅，以及<b>臺大鐵馬道</b>的機構示意；木質展板上則掛滿學生從「身體空間」、「居家空間」、「休閒空間」到「全球化空間」切入的互動小卡，從牙刷、自來水到日常器物，試著把冰冷的工程參數轉譯成每個人都感同身受的生活議題。</p>
+        <p>這正呼應了工學博物館籌備處的定位：<b>立足於工程科學、跨界於人社藝術、展示於博物館、貢獻於社會</b>。工程從來不只是齒輪與鋼鐵，最終都要回到人與社會的尺度裡。</p>
+        <p>下午四點多，在閉館前夕步出大門，細雨剛歇的校園空氣微涼。回頭望向剛才走過的空間，<b>1943 年灰藍色的機械舊館</b>與緊鄰一旁、紅白磚色交錯的 <b>2024 機械新館</b>並肩而立；繞到舊館側面，厚實的<b>扶壁（伏壁）結構</b>與二樓伸出的一抹綠意陽台格外醒目。方才在室內模型上指認的新舊座標，此刻全部在眼前對回真實尺寸，替這趟意外的午後走讀畫下最完整的句點。</p>
+
+        <figure class="fig wide">
+          <button type="button" data-ph><img src="img/160455.jpg" alt="二樓工程人文跨界溝通與人道福祉社會關懷展區全景"></button>
+          <figcaption><b>二樓跨界展區全景。</b>在木窗與高聳屋架之間，人體工學課桌椅、輪椅與生活議題卡片把工程帶回日常關懷。</figcaption>
+        </figure>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/160913.jpg" alt="步出館外回望 1943 灰藍機械舊館與 2024 橘白機械新館並立"></button>
+            <figcaption><b>新舊並立的校園風景。</b>右側為 1943 年保留下來的灰藍機械舊館（工學博物館），左側則是 2024 年 8 月剛進駐的機械新館。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/160936.jpg" alt="機械舊館側面厚實的扶壁結構與二樓綠意陽台"></button>
+            <figcaption><b>舊館側面扶壁。</b>厚實垂直的結構柱列撐起館內無柱大空間，見證日治後期校園工程建築的紮實工法。</figcaption>
+          </figure>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Sticky Right Rail -->
+    <aside class="rail" aria-label="本篇導覽與檔案欄">
+      <div class="rail-card">
+        <div class="rail-title"><span>CHAPTERS · 章節目錄</span></div>
+        <ul class="toc">
+          <li><a href="#ch1"><span>01</span>推門即見的工程方格紙</a></li>
+          <li><a href="#ch2"><span>02</span>一樓四大傳奇載具</a></li>
+          <li><a href="#ch3"><span>03</span>留住三分之一的 1943 舊館</a></li>
+          <li><a href="#ch4"><span>04</span>博士生拆解 2024 新館內幕</a></li>
+          <li><a href="#ch5"><span>05</span>輕航機、老製圖桌與齒輪</a></li>
+          <li><a href="#ch6"><span>06</span>跨界人文與館外新舊立面</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title"><span>TIMELINE · 現場時間軸</span></div>
+        <ul class="tl">
+          <li><b>14:49</b>推門進入開幕首週的工學博物館</li>
+          <li><b>14:50</b>細看 iPLEV、賽車 E05、太陽能車與探空一號</li>
+          <li><b>14:54</b>讀舊機鬼屋史料與原始木構件</li>
+          <li><b>14:57</b>建築模型前與博士生長談新館內幕</li>
+          <li><b>15:24</b>登二樓平視 NTU Flyer 與老製圖桌</li>
+          <li><b>15:34</b>看 1980 年代齒輪教具並聊起跨域求學</li>
+          <li><b>16:04</b>走過人道福祉與工程人文展區</li>
+          <li><b>16:09</b>步出館外回望 1943 舊館與 2024 新館</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title"><span>DOSSIER · 展覽檔案</span></div>
+        <dl class="dossier-dl">
+          <div><dt>特展展期</dt><dd>2024/11/14 – 2025/04/30（首檔試營運特展）</dd></div>
+          <div><dt>開放時段</dt><dd>週一、四、五 10:00–16:00；週六、日 10:00–17:00</dd></div>
+          <div><dt>建築年代</dt><dd>1943 年竣工（昔臺北帝大工學部機械館）</dd></div>
+          <div><dt>策展與設計</dt><dd>臺大工學博物館籌備處・宜東文化創意・偶得設計</dd></div>
+        </dl>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title"><span>THEMES · 關鍵詞</span></div>
+        <div class="tags">
+          <span>臺大工學博物館</span>
+          <span>1943 機械舊館</span>
+          <span>NTU Flyer</span>
+          <span>臺大賽車 E05</span>
+          <span>iPLEV</span>
+          <span>舊機鬼屋</span>
+          <span>老製圖桌</span>
+          <span>機械新館</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 4-Card Afterword -->
+  <section class="afterword" aria-label="散場後記">
+    <div class="aw-head">
+      <h2>散場後記</h2>
+      <p>離開工學博物館時，腦海裡留下的不只是展品規格，還有四個層次的餘韻。</p>
+    </div>
+    <div class="aw-grid">
+      <article class="aw-card">
+        <h3>偶然比計畫更深刻</h3>
+        <p>這趟原本只是參加完「打開臺大」園藝場次後的順道彎進，卻因為平日午後人少，換來機械系博士生近一小時的現場交流，讓靜態展板瞬間長出了活生生的校園記憶。</p>
+      </article>
+      <article class="aw-card">
+        <h3>留住三分之一的重量</h3>
+        <p>在拆與留的拉鋸裡，1943 年機械舊館雖然只保住東側三分之一與西側外牆，但挑高的木屋架、厚實扶壁與老製圖桌，已經足夠撐起一整段橫跨八十年的工學史。</p>
+      </article>
+      <article class="aw-card">
+        <h3>看見「使用中」的新舊交替</h3>
+        <p>從模型對照到實地回望，一邊是剛迎來首檔特展的八十年老館，一邊是三個月前才剛搬入、裝著防爆門與三樓專屬抽風管的機械新館，歷史與當下就在同一片廣場並存。</p>
+      </article>
+      <article class="aw-card">
+        <h3>工程與人的距離</h3>
+        <p>從解決停車格的 iPLEV、手做飛上天的 NTU Flyer，到二樓的人體工學課桌椅與生活空間卡片，這座博物館最動人的地方，是讓外行人也能看見工程如何溫柔地回應人的生活。</p>
+      </article>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <span>2024/11/21 參觀「Here with M.E. 與 M.E. 同行」臺大工學博物館籌備處 2024 首檔特展的現場走讀筆記</span>
+  <a href="#top">回到頁首 ↑</a>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a href="../backto1920/index.html"><small>‹ 較新的一場・2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a><a class="nx" href="../regent1117/index.html"><small>較早的一場・2024/11/17 ›</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  /* Light / Dark Theme Toggle */
+  const root = document.documentElement;
+  const toggleBtn = document.getElementById('themeToggle');
+  const saved = localStorage.getItem('gongxue1121-theme');
+  if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  toggleBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('gongxue1121-theme', next);
+  });
+
+  /* Lightbox (Hero + all gallery photos) */
+  const heroImg = document.querySelector('.hero-bg');
+  const items = [{
+    src: heroImg.getAttribute('src'),
+    alt: heroImg.alt,
+    cap: '封面主視覺：高懸於 1943 年臺大機械舊館原始木屋架下的 NTU Flyer 臺大自製輕航機'
+  }];
+  const btns = [...document.querySelectorAll('main button[data-ph]')];
+  btns.forEach(b => {
+    const img = b.querySelector('img');
+    const fig = b.closest('figure');
+    const cap = fig ? fig.querySelector('figcaption').textContent : img.alt;
+    b.dataset.idx = items.length;
+    items.push({ src: img.getAttribute('src'), alt: img.alt, cap });
+  });
+
+  const lb = document.getElementById('lb'), im = document.getElementById('lbi'), cp = document.getElementById('lbc');
+  let cur = 0;
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    const x = items[cur];
+    im.src = x.src;
+    im.alt = x.alt;
+    cp.textContent = `${x.cap}　（${cur + 1}/${items.length}）`;
+  };
+  const openAt = idx => { show(idx); lb.classList.add('on'); document.getElementById('lbx').focus(); };
+  document.getElementById('heroZoom').addEventListener('click', () => openAt(0));
+  document.querySelector('main').addEventListener('click', e => {
+    const b = e.target.closest('button[data-ph]');
+    if (b) openAt(+b.dataset.idx);
+  });
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  const close = () => lb.classList.remove('on');
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+</body>
+</html>
