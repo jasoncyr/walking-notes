@@ -143,6 +143,16 @@ p b,p strong,li b,.callout b,.debate-col b,.qa-body b,.strata-desc b,.compass-ca
 .qa-body{font-size:14.8px;line-height:1.72;color:var(--ink)}
 .qa-body p{margin:.45em 0;font-size:14.8px}
 
+/* Three-Ministry Governance Strip */
+.gov-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.gov-card{background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--jade);border-radius:8px;padding:11px 13px;font-size:13.5px;line-height:1.58}
+.gov-card.is-acc{border-top-color:var(--acc)}
+.gov-card.is-amber{border-top-color:var(--amber)}
+.gov-card small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--jade);margin-bottom:3px}
+.gov-card.is-acc small{color:var(--acc)}
+.gov-card.is-amber small{color:var(--amber)}
+.gov-card b{display:block;font-family:"Noto Serif TC",serif;font-size:15px;color:var(--ink);margin-bottom:3px}
+
 /* Custom Component 4: 4F Terrace 360° Compass */
 .compass{margin:22px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .compass-card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--jade);border-radius:10px;padding:14px 16px}
@@ -216,7 +226,7 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
   .rarity-grid,.hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:680px){
-  .duo,.mix-split,.debate-cols,.compass,.af-grid{grid-template-columns:1fr;gap:16px}
+  .duo,.mix-split,.debate-cols,.compass,.af-grid,.gov-grid{grid-template-columns:1fr;gap:16px}
   .rarity-grid,.hero-stats{grid-template-columns:1fr}
   .strata-row{grid-template-columns:1fr;gap:4px}
   .preface{padding:20px 18px}
@@ -308,7 +318,22 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <h2>從 1F 玻璃迴廊上樓：把「選邊站」還原為公民對話</h2>
         </div>
 
-        <p>週六午後的南海路陽光正好。依活動通知，這場採<b>團進團出</b>機制，40 位秒殺報名的參加者先在 1F 右側玻璃迴廊集合，再一同搭電梯直上四樓的<b>《荷悅》餐廳</b>。推門進去，頭頂是溫潤的木格柵天花，窗邊是一整排中式朱紅木格花窗，窗外直接映入臺北植物園的樹冠綠意。主辦團隊貼心備妥迎賓飲品與點心，大家端著冰涼的洛神花茶入座，整場活動還沒開始，就先有了「大客廳」般自在交流的溫度。</p>
+        <p>週六午後的南海路陽光正好。趁著報到前還有一點空檔，我先繞到緊鄰史博館側面的<b>臺北植物園荷花池</b>畔散步，望著高聳朱紅牆面與池水相映，心裡也閃過待會從四樓俯瞰這片水景的畫面。依活動通知，這場採<b>團進團出</b>機制，40 位秒殺報名的參加者先在 1F 右側玻璃迴廊集合，再一同搭電梯直上四樓的<b>《荷悅》餐廳</b>。推門進去，頭頂是溫潤的木格柵天花，窗邊是一整排中式朱紅木格花窗，窗外直接映入臺北植物園的樹冠綠意。主辦團隊貼心備妥迎賓飲品與點心，大家端著冰涼的洛神花茶入座，整場活動還沒開始，就先有了「大客廳」般自在交流的溫度。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/135029.jpg" data-cap="報到前先繞到一旁的臺北植物園荷花池，晴朗藍天下大片水面與綠蔭令人心曠神怡。">
+              <img src="img/135029.jpg" alt="報到前的臺北植物園荷花池" loading="lazy">
+            </button>
+            <figcaption><b>13:50・植物園荷花池畔</b>：活動前先從地面望一眼荷花池，待會就能從四樓秘境陽台換個高度俯瞰同一片水面。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/135032.jpg" data-cap="從植物園側邊步道仰望史博館高聳的朱紅側牆與樓上露台，兩處緊鄰卻無法直接連通。">
+              <img src="img/135032.jpg" alt="從植物園側邊望向史博館紅牆與陽台" loading="lazy">
+            </button>
+            <figcaption><b>13:50・一牆之隔的紅牆與陽台</b>：站在植物園側邊仰望史博館背側，還沒想到這道緊鄰卻不通的界線會成為稍後座談的熱門話題。</figcaption>
+          </figure>
+        </div>
 
         <div class="duo">
           <figure class="fig">
@@ -574,10 +599,27 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
             </div>
           </article>
           <article class="qa-card">
-            <div class="qa-q"><span>提問 03</span> 從小去植物園荷花池總仰望史博館背面，為何永遠不能從後面直接走進來？</div>
+            <div class="qa-q"><span>提問 03</span> 從小去植物園荷花池總仰望史博館背面，為何不能整合兩邊、從後面直接走進來？</div>
             <div class="qa-body">
-              <p><b>林宜珍</b>點破現實癥結：史博館周遭產權極為複雜，幾乎只有建築線以內屬於<b>文化部</b>，一跨出去的植物園就隸屬<b>農業部林業試驗所</b>，「完全一刀切開」，這也是史博館難以擴建或下挖的根本限制。</p>
-              <p><b>許伯元</b>補充曾聽聞植物園定位偏向研究機構而非純遊憩公園，但林宜珍隨即提醒：植物園與動物園同樣屬於廣義博物館的一支，近年植物園也邀建築師興建新建築爭取新觀眾，或許不該從產權硬碰硬，而是從「<b>共同爭取新觀眾</b>」的合作角度開啟跨部會對話！</p>
+              <p>這道提問勾起全場共鳴：明明史博館後方就有門與小徑緊貼植物園，為什麼遊客逛完植物園總得大費周章繞回南海路大門才能進館？現場討論與稍後館員的坦誠回應，才讓人恍然大悟：原來南海學園這一帶雖然視覺上連成一片，但<b>土地產權與管理主管機關完全不同</b>，幾乎只有史博館建築線以內歸文化部管轄，一跨出圍牆就進入不同部會的權責，這也直接造成跨館整合與開闢後門動線的現實困難。</p>
+              <div class="gov-grid" aria-label="南海學園相鄰三館主管機關對照">
+                <div class="gov-card is-amber">
+                  <small>教育部</small>
+                  <b>國立臺灣藝術教育館</b>
+                  南海學園內相鄰藝文場館，主管機關隸屬教育部。
+                </div>
+                <div class="gov-card is-acc">
+                  <small>中華民國文化部</small>
+                  <b>國立歷史博物館</b>
+                  僅建築線以內屬文化部管轄，也因此缺乏腹地擴建或下挖。
+                </div>
+                <div class="gov-card">
+                  <small>農業部・林業試驗所</small>
+                  <b>臺北植物園</b>
+                  主管機關為農業部，實際經營與管理單位為所屬農業部林業試驗所。
+                </div>
+              </div>
+              <p><b>許伯元</b>補充曾聽聞植物園定位偏向研究機構而非純遊憩公園，但<b>林宜珍</b>隨即提醒：植物園與動物園同樣屬於廣義博物館的一支，近年植物園也邀建築師興建新建築爭取新觀眾，或許不該在產權上硬碰硬，而是從「<b>共同爭取新觀眾</b>」的合作角度開啟跨部會對話！</p>
             </div>
           </article>
         </div>
@@ -617,6 +659,36 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
           </button>
           <figcaption><b>15:58・荷花池限定視角</b>：這正是許伯元念念不忘的風景。從四樓俯瞰，秋日微紅的落羽松與大片水面盡收眼底，連天上的魚鱗雲都清楚倒映在池中。</figcaption>
         </figure>
+
+        <div class="duo">
+          <figure class="fig wide">
+            <button type="button" data-lb="img/155345.jpg" data-cap="剛推開四樓防火門踏出戶外，第一眼就與朱紅屋簷和層層綠琉璃筒瓦面對面。">
+              <img src="img/155345.jpg" alt="踏出四樓陽台近看綠琉璃瓦與紅簷" loading="lazy">
+            </button>
+            <figcaption><b>15:53・推門第一眼</b>：伸手幾乎就能觸及的綠琉璃瓦坡面與朱紅山牆，瞬間把剛剛的室內思辨轉成最直觀的空間震撼。</figcaption>
+          </figure>
+          <figure class="fig wide">
+            <button type="button" data-lb="img/155430.jpg" data-cap="40 位參加者沿著四樓陽台魚貫走出，紛紛舉起手機捕捉平日難得一見的高空視角。">
+              <img src="img/155430.jpg" alt="參加者在四樓陽台興奮拍照" loading="lazy">
+            </button>
+            <figcaption><b>15:54・限定開箱現場</b>：40 位參加者難掩興奮，在館員引導下分流移動，每轉一個彎都是一片驚嘆聲。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig wide">
+            <button type="button" data-lb="img/155500.jpg" data-cap="史博館館員在白石欄杆旁親自導覽，細數四樓陽台四季風光、周邊南海學園地景與跨部會後門小徑現況。">
+              <img src="img/155500.jpg" alt="館員在四樓陽台現場解說" loading="lazy">
+            </button>
+            <figcaption><b>15:55・館員現場導覽</b>：館員笑稱連自己在館內上班都很少有機會站上來走一圈，並逐一指認眼前的南海學園建築群。</figcaption>
+          </figure>
+          <figure class="fig wide">
+            <button type="button" data-lb="img/155842.jpg" data-cap="從四樓陽台另一角度俯瞰荷花池曲折木棧道與池面雲影，秋色樹冠在岸邊漸層鋪開。">
+              <img src="img/155842.jpg" alt="俯瞰植物園荷花池曲橋與雲影" loading="lazy">
+            </button>
+            <figcaption><b>15:58・荷花池曲橋全景</b>：從高處看清池畔木棧道與水色層次，完全能懂為何這片景致會成為無數老台北人的心頭好。</figcaption>
+          </figure>
+        </div>
 
         <p>帶領大家繞行的館員笑著說，連他們自己平時在館內上班都很少有機會站上來走一圈；未來若有興趣再訪，目前只受理 <b>30 人以上的常設展團體預約導覽</b>，由館員陪同才能一窺這處四季風光各異的空中迴廊。當大家走到後方望向植物園時，館員也誠實補充了剛剛 Q&amp;A 的後續：後方原本那條通往植物園的小路之所以封閉，確實是隔壁林試所基於管理考量提出的要求，跨部會協調至今仍無解，讓大家更能體會建築與土地產權交錯的現實。</p>
 
@@ -661,6 +733,28 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
 
         <div class="duo">
           <figure class="fig wide">
+            <button type="button" data-lb="img/160330.jpg" data-cap="仰望四樓屋簷轉角的彩繪斗拱與綠琉璃飛簷，在藍天白雲襯托下細節一清二楚。">
+              <img src="img/160330.jpg" alt="屋簷彩繪斗拱與綠琉璃飛簷特寫" loading="lazy">
+            </button>
+            <figcaption><b>16:03・飛簷與斗拱彩繪</b>：平日得用長焦鏡頭才拍得到的屋簷彩畫，站上四樓陽台只要抬頭就能細細端詳。</figcaption>
+          </figure>
+          <figure class="fig wide">
+            <button type="button" data-lb="img/160420.jpg" data-cap="冬日斜陽正落向西南天際，參加者沿著屋頂金屬通道漫步，剪影映在金色逆光裡。">
+              <img src="img/160420.jpg" alt="夕陽逆光中漫步屋頂通道的參加者" loading="lazy">
+            </button>
+            <figcaption><b>16:04・斜陽下的屋頂漫步</b>：下午四點的金光照進西側通道，整段繞行就像一場在城市屋脊上舉行的微型散步。</figcaption>
+          </figure>
+        </div>
+
+        <figure class="fig wide">
+          <button type="button" data-lb="img/160533.jpg" data-cap="從西側露台越過成排綠琉璃脊獸望向後方植物園綠蔭與荷花池，傳統屋頂與城市生態同框。">
+            <img src="img/160533.jpg" alt="屋脊脊獸與後方植物園樹冠同框" loading="lazy">
+          </button>
+          <figcaption><b>16:05・脊獸與林蔭同框</b>：成排綠琉璃脊獸靜伏屋脊，背後就是鬱鬱蔥蔥的植物園樹海，構圖極具戲劇張力。</figcaption>
+        </figure>
+
+        <div class="duo">
+          <figure class="fig wide">
             <button type="button" data-lb="img/160354.jpg" data-cap="從北側陽台俯瞰南海路車流、一樓新建玻璃迴廊的平整屋頂與對街的建國中學。">
               <img src="img/160354.jpg" alt="俯瞰南海路與建國中學" loading="lazy">
             </button>
@@ -701,7 +795,22 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <h2>帶著雙重眼鏡下樓：在彩繪門廳、點燈立面與暮色漢闕之間</h2>
         </div>
 
-        <p>四樓活動落幕後，我不急著離開，順著剛剛座談裡反覆被討論的空間清單，一層一層往下走看，親身替這座重生的博物館「體檢」。走過中軸那座 X 型懸吊大樓梯，確實如許伯元所言量體頗具存在感，但從雙邊交錯的扶手望向一樓人流與展場，也隱約能理解館方在大型熱門特展時分流的營運考量；在一樓轉角遇見裸露保存的<b>早期館舍增改建牆柱遺構</b>，三道不同年代的磚柱與天然礫石混凝土柱緊貼在一起，彷彿把剛剛課堂上的建築史直接立體化在眼前。</p>
+        <p>四樓活動落幕後，我不急著離開，順著剛剛座談裡反覆被討論的空間清單，一層一層往下走看，親身替這座重生的博物館「體檢」。先上五樓感受紅木花窗與當代展品的對話，再沿著中軸那座 X 型懸吊大樓梯拾級而下：確實如許伯元所言量體頗具存在感，但從雙邊交錯的扶手望向一樓人流與展場，也隱約能理解館方在大型熱門特展時分流的營運考量；在一樓轉角遇見裸露保存的<b>早期館舍增改建牆柱遺構</b>，三道不同年代的磚柱與天然礫石混凝土柱緊貼在一起，彷彿把剛剛課堂上的建築史直接立體化在眼前。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/162107.jpg" data-cap="散場後走進高樓層展間，傳統紅木花窗引進自然光，與當代藝術裝置並置。">
+              <img src="img/162107.jpg" alt="史博館高樓層展間與紅木花窗" loading="lazy">
+            </button>
+            <figcaption><b>16:21・展間與花窗</b>：走進重開後的展場，感受林宜珍所說新世代觀眾喜愛的明亮通透與自由漫遊感。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/164559.jpg" data-cap="從中層平臺回望 X 型懸吊大樓梯與挑空結構，深色金屬扶手搭配階梯底部線性燈光，俐落感十足。">
+              <img src="img/164559.jpg" alt="不同視角看中軸 X 型懸吊大樓梯" loading="lazy">
+            </button>
+            <figcaption><b>16:45・實測大樓梯尺度</b>：親身走上一趟才真正體會這座樓梯既俐落又佔空間的雙面性格。</figcaption>
+          </figure>
+        </div>
 
         <p>走到正門內側，抬頭仰望<b>莊武南先生的傳統彩繪門廳與繁複藻井</b>，雖然因為中軸大樓梯的配置不再作為主要進出大門，卻意外成了能安心停下腳步、細細端詳筆觸與色彩的獨立空間。推開玻璃門走出戶外時，天色正好轉入深邃的藍調時刻。</p>
 
@@ -713,6 +822,21 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
             <figcaption><b>17:00・彩繪門廳</b>：昔日匆匆穿過的正門，如今成為能停下來抬頭細看莊武南彩繪的靜謐過道。</figcaption>
           </figure>
           <figure class="fig">
+            <button type="button" data-lb="img/170027.jpg" data-cap="正門天花繁複華麗的傳統彩繪藻井與斗拱細節，修復後色彩飽滿如新。">
+              <img src="img/170027.jpg" alt="史博館正門彩繪藻井仰望特寫" loading="lazy">
+            </button>
+            <figcaption><b>17:00・藻井彩繪特寫</b>：仰頭細看繁複的傳統幾何與花卉彩畫，難怪許伯元特地提醒大家別錯過這區修復成果。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/170613.jpg" data-cap="傍晚斜角望向史博館正面，點亮室內暖光的現代玻璃迴廊與上方綠琉璃重簷形成強烈對比。">
+              <img src="img/170613.jpg" alt="傍晚斜角看玻璃迴廊與宮殿重簷" loading="lazy">
+            </button>
+            <figcaption><b>17:06・斜角望見新舊並置</b>：暮色漸深時，玻璃迴廊的燈火像一盞溫柔的街角燈箱，把宮殿建築拉近了市民的日常。</figcaption>
+          </figure>
+          <figure class="fig">
             <button type="button" data-lb="img/171518.jpg" data-cap="華燈初上的國立歷史博物館正立面，室內暖黃燈光透過玻璃門廳向外綻放，與傳統紅柱彩簷融為一體。">
               <img src="img/171518.jpg" alt="夜幕降臨時點燈的史博館正立面" loading="lazy">
             </button>
@@ -720,7 +844,9 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
           </figure>
         </div>
 
-        <p>走出廣場前，我特地停在曾光宗開場時提到的那一對<b>漢闕</b>旁。白日裡大家總忙著爭論紅牆與玻璃盒子，反倒忽略了這兩座靜靜守候在南海路入口的歷史符號。臨去前，我再繞到旁邊的植物園荷花池畔回望一眼：剛才從四樓俯瞰的同一片水面，此刻已映出路燈與暮色天光。一個下午的對話沒有標準答案，卻讓我學會用更立體、也更溫柔的眼光，看待每一座正在蛻變的城市老建築。</p>
+        <p>走出廣場前，我特地停在曾光宗開場時提到的那一對<b>漢闕</b>旁。白日裡大家總忙著爭論紅牆與玻璃盒子，反倒忽略了這兩座靜靜守候在南海路入口的歷史符號。接著經過隔壁隸屬教育部的<b>國立臺灣藝術教育館</b>，我心裡惦記著剛剛座談裡關於「為何無法從植物園直通史博館」的討論，決定順路<b>繞向史博館後方，實地看看那處無法開放通行的後門與小徑</b>。</p>
+
+        <p>傍晚五點十九分，走進緊貼著植物園灌木叢的後方磚道，眼前果然出現一條架高的金屬斜坡通道與深鎖的後門，旁邊是沿著高聳紅牆盤旋而上的黑色外掛逃生梯；抬頭一望，上方點著暖光的白石欄杆，正是我們一個多小時前才走過的四樓秘境陽台！站在這道文化部與農業部林業試驗所交界的無形國界前，再轉頭望向映著暮色燈火的荷花池，一個下午的建築思辨與現實管轄難題，全在腳下這條無法敞開的後側小徑裡變得無比具體。</p>
 
         <div class="duo">
           <figure class="fig">
@@ -730,12 +856,34 @@ footer{max-width:1100px;margin:24px auto 12px;padding:16px max(4vw,18px) 10px;bo
             <figcaption><b>17:16・暮色下的漢闕</b>：離開前特地為這對漢闕留影，記住曾光宗所說的「每個人都有自己與歷史連結的入口」。</figcaption>
           </figure>
           <figure class="fig">
-            <button type="button" data-lb="img/172027.jpg" data-cap="傍晚五點二十分繞回植物園荷花池畔，從地面仰望暮色水景，為這場午後沙龍畫下餘韻悠長的句點。">
-              <img src="img/172027.jpg" alt="傍晚植物園荷花池暮色倒影" loading="lazy">
+            <button type="button" data-lb="img/171736.jpg" data-cap="暮色中的國立臺灣藝術教育館白色建築，主管機關隸屬教育部，與文化部史博館、農業部植物園比鄰而居。">
+              <img src="img/171736.jpg" alt="鄰近的國立臺灣藝術教育館" loading="lazy">
             </button>
-            <figcaption><b>17:20・荷花池畔收尾</b>：一小時前還在四樓俯瞰這片池水，如今回到地面聽見晚風，整場活動從思辨落回了最真實的生活感。</figcaption>
+            <figcaption><b>17:17・隔壁的藝術教育館</b>：聽完座談才驚覺，南海學園這片咫尺相鄰的場館，分屬教育部、文化部與農業部三個不同主管機關。</figcaption>
           </figure>
         </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/171921.jpg" data-cap="結束後特地繞到史博館後方，實地探看緊鄰植物園植栽、設有欄杆與後門卻無法開放通行的後側通道。">
+              <img src="img/171921.jpg" alt="史博館後方無法開放通行的通道與後門" loading="lazy">
+            </button>
+            <figcaption><b>17:19・無法開放的後門通道</b>：結束時特地繞到建築背面，親眼看見這條緊鄰植物園卻因主管機關不同而無法直通的小徑與後門。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/171924.jpg" data-cap="從史博館後方小徑仰望暮色中的朱紅背牆、外掛逃生梯與四樓白石陽台，一旁就是植物園散步的市民。">
+              <img src="img/171924.jpg" alt="從後方小徑仰望史博館背牆與四樓陽台" loading="lazy">
+            </button>
+            <figcaption><b>17:19・仰望背牆與四樓陽台</b>：從背面抬頭望見剛才走過的四樓陽台與外掛階梯，右前方就是散步經過的植物園遊客，咫尺之間卻隔著跨部會界線。</figcaption>
+          </figure>
+        </div>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/172027.jpg" data-cap="傍晚五點二十分繞回植物園荷花池畔，從地面仰望暮色水景，為這場午後沙龍畫下餘韻悠長的句點。">
+            <img src="img/172027.jpg" alt="傍晚植物園荷花池暮色倒影" loading="lazy">
+          </button>
+          <figcaption><b>17:20・荷花池畔收尾</b>：一小時前還在四樓俯瞰這片池水，如今回到地面聽見晚風，整場活動從思辨落回了最真實的生活感。</figcaption>
+        </figure>
       </section>
 
     </div>
