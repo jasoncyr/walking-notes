@@ -51,10 +51,11 @@ main{padding:8px max(5vw,16px) 60px}
 .chip i{font-style:normal;font-size:13px;color:var(--mute);min-width:1.6em;text-align:right}
 .chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
 .chip[aria-pressed=true] i{color:#fff;opacity:.9}
+.cats .sep{height:1px;border-top:1px dashed var(--line);margin:4px 2px}
 .cats .hint{margin:10px 2px 0;font-size:13px;color:var(--mute);line-height:1.55}
 @media(max-width:1000px){.lay{grid-template-columns:minmax(0,1fr)}.cats{order:-1}
 .cats{position:static;max-height:none;overflow:visible;padding:18px 0 0}
-.cats summary{cursor:pointer}.cats ul{flex-direction:row;flex-wrap:wrap}.chip{width:auto}}
+.cats summary{cursor:pointer}.cats ul{flex-direction:row;flex-wrap:wrap}.chip{width:auto}.cats .sep{width:100%;margin:2px 0}}
 section.m{padding-top:30px}
 section.m h2{font-size:clamp(22px,3vw,28px);display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;border-bottom:1px solid var(--line);padding-bottom:8px}
 section.m h2 small{font:500 14px "Noto Sans TC",sans-serif;color:var(--mute)}
@@ -95,7 +96,7 @@ footer{padding:0 max(5vw,16px) 40px;color:var(--mute);font-size:14px}
 const W=/*DATA*/[];
 const HERE=/*HERE*/"A",URL=/*URL*/{};
 const TH=window.YR_THUMBS||{};
-const CATS=[["rel","宗教信仰與廟宇教堂"],["heri","文資古蹟與修復活化"],["arch","建築、空間與景觀"],["infra","基礎建設與工程技術"],["stage","劇場、表演與媒體"],["home","眷村、社宅與居住"],["water","水路、河川與生態"],["street","街區商業與城市變遷"],["rights","人權民主與多元族群"],["craft","產業與工藝"]];
+const CATS=[["heri","文資古蹟與修復活化"],["arch","建築、空間與景觀"],["street","街區商業與城市變遷"],["craft","藝文展演與產業工藝"],["infra","基礎建設與工程技術"],["rel","宗教信仰與廟宇教堂"],["rights","人權民主與多元族群"],["home","眷村、社宅與居住"],["water","水路、河川與生態"],["openhouse","Open House 打開台北"]];
 const sel=new Set();
 const go=w=>`walks/${w.k}/index.html`;
 const SE=[{n:"春",r:"三月到五月",c:"#5f8f4e"},{n:"夏",r:"六月到八月",c:"#2f7fa3"},{n:"秋",r:"九月到十一月",c:"#c0702e"},{n:"冬",r:"十二月到二月",c:"#5a6c8a"}];
@@ -120,7 +121,7 @@ const render=q=>{
   document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",sel.has(b.dataset.c)));
 };
 const cnt={};W.forEach(w=>(w.c||[]).forEach(c=>cnt[c]=(cnt[c]||0)+1));
-document.getElementById("chips").innerHTML=CATS.map(([id,n])=>`<li><button class="chip" type="button" data-c="${id}" aria-pressed="false"><span>${n}</span><i>${cnt[id]||0}</i></button></li>`).join("");
+document.getElementById("chips").innerHTML=CATS.map(([id,n])=>`${id==="openhouse"?'<li class="sep" aria-hidden="true"></li>':""}<li><button class="chip" type="button" data-c="${id}" aria-pressed="false"><span>${n}</span><i>${cnt[id]||0}</i></button></li>`).join("");
 document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;const c=b.dataset.c;sel.has(c)?sel.delete(c):sel.add(c);render(document.getElementById("q").value)});
 document.getElementById("clr").addEventListener("click",()=>{sel.clear();render(document.getElementById("q").value)});
 const dt=document.getElementById("cats"),mq=matchMedia("(max-width:1000px)");
