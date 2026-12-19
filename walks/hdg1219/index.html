@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 以初次走進懷德居世界的參觀者視角，如實記錄二十週年週末特別導覽的驚豔與落差：既有創辦人林東陽教授令人著迷的跨國尋椅傳奇、車床名師黃文彬出神入化的現場拆解，也誠實記下偏重班級授課的片段，留住唯二公開場次的現場溫度。
+   IDEA: 以「木作標本冊與雙展間剖面」為設計隱喻，結合木紋色票線、跨國尋椅編年軸、雙視角對照卡與十大展區圖譜，讓閱讀像在展場中循序撫摸每一塊木料與結構。
+   PICTURE: 滿版封面為新北市藝文中心第一展覽室入口的《歲月成器 TIME CARVES THE CRAFT》主視覺牆與滿室溫潤木作。
+   COLOUR and TYPE: 刨花暖紙 #f6f1e9、胡桃木深墨 #231c17、紅雞油棕紅 #9e4228（關鍵詞主色）、森林松煙綠 #2f5d50、檜木金褐 #a67c37；Noto Serif TC 標題 + Noto Sans TC 內文，支援亮暗色切換。
+   LAYOUT: 滿版 Hero（含亮暗色切換與放大燈箱）＋ 四格現場限定亮點帶 ＋ 雙欄工作區（左側長文圖文專題與三大客製元件、右側黏性檔案欄）＋ 散場後記四格卡 ＋ 全站互動燈箱。 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f6f1e9,#141210);
+  --paper:light-dark(#fdfaf5,#1d1916);
+  --ink:light-dark(#231c17,#ece5dc);
+  --mute:light-dark(#665c53,#a79d92);
+  --acc:light-dark(#9e4228,#e48a6b);
+  --forest:light-dark(#2f5d50,#7eb8a6);
+  --ochre:light-dark(#a67c37,#d9b168);
+  --tint:light-dark(#efe7db,#26211c);
+  --tint-g:light-dark(#e7efec,#1a2622);
+  --line:light-dark(#ddd3c4,#312b25);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+p b,p strong,li b,.callout b{color:var(--acc);font-weight:700}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(460px,68vh,660px);display:flex;align-items:flex-end;background:#1a1512;color:#f7f2ea;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;filter:saturate(.96) brightness(.88)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,12,.25) 0%,rgba(20,15,12,.58) 52%,rgba(16,12,10,.94) 100%)}
+.hero-tools{position:absolute;top:18px;right:max(3vw,16px);z-index:3;display:flex;gap:8px}
+.hero-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.32);background:rgba(20,15,12,.62);color:#f7f2ea;font:500 13px "Noto Sans TC",sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:background .2s,border-color .2s}
+.hero-btn:hover{background:rgba(158,66,40,.85);border-color:rgba(255,255,255,.65)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:64px max(4vw,18px) 36px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#f0c4a8;font-weight:700;margin-bottom:10px}
+.eyebrow::before{content:"";width:24px;height:2px;background:#e48a6b}
+.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.15;font-weight:800;letter-spacing:.01em}
+.hero h1 span{display:block;font-size:clamp(19px,2.8vw,30px);font-weight:600;color:#e7d9c9;margin-top:8px}
+.hero-sub{margin:16px 0 0;max-width:66ch;font-size:16px;line-height:1.78;color:rgba(247,242,234,.92)}
+
+/* 4-col Hero Stats Strip */
+.stats-bar{background:#1b1512;color:#dfd6cb;border-top:1px solid rgba(255,255,255,.1)}
+.stats-in{max-width:1160px;margin:0 auto;padding:16px max(4vw,18px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 22px;font-size:14px}
+.stat-cell b{display:block;font-size:11.5px;letter-spacing:.1em;color:#e49a7e;margin-bottom:3px;font-weight:700}
+.stat-cell span{display:block;line-height:1.5;color:#f5efe6}
+
+/* Woodgrain accent strip */
+.grain-strip{height:6px;background:linear-gradient(90deg,#9e4228 0%,#9e4228 38%,#a67c37 38%,#a67c37 68%,#2f5d50 68%,#2f5d50 100%)}
+
+/* Main container */
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* 4-card Rarity / Highlight Matrix */
+.rarity{padding:36px 0 28px;border-bottom:1px solid var(--line)}
+.sec-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700;margin-bottom:6px}
+.rarity-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.rarity-head h2{font-size:clamp(22px,2.8vw,28px)}
+.rarity-head p{margin:0;color:var(--mute);font-size:14.5px}
+.rarity-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.r-card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:16px 16px 15px;display:flex;flex-direction:column;gap:6px}
+.r-card.f{border-top-color:var(--forest)}
+.r-card.o{border-top-color:var(--ochre)}
+.r-tag{font-size:11.5px;font-weight:700;color:var(--acc);letter-spacing:.06em}
+.r-card.f .r-tag{color:var(--forest)}
+.r-card.o .r-tag{color:var(--ochre)}
+.r-card h3{font-size:16.5px;line-height:1.38}
+.r-card p{margin:0;font-size:13.8px;color:var(--mute);line-height:1.62}
+
+/* 2-Column Editorial Workspace */
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:40px;padding:34px 0 20px;align-items:start}
+
+/* Left Main Column */
+.chapter{padding:0 0 42px;margin-bottom:38px;border-bottom:1px solid var(--line)}
+.chapter:last-of-type{border-bottom:0;margin-bottom:12px}
+.ch-head{margin-bottom:18px}
+.ch-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.ch-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:13px;background:var(--acc);color:#fff;padding:2px 10px;border-radius:4px;letter-spacing:.06em}
+.ch-num.f{background:var(--forest)}
+.ch-num.o{background:var(--ochre)}
+.ch-time{font-size:13px;color:var(--mute);font-weight:500}
+.ch-zone{font-size:12px;color:var(--forest);background:var(--tint-g);padding:2px 9px;border-radius:999px;font-weight:700}
+.chapter h2{font-size:clamp(22px,2.9vw,30px);line-height:1.28}
+.chapter p{margin:.82em 0;font-size:16.2px}
+
+/* Callout Box */
+.callout{margin:20px 0;padding:16px 18px;background:var(--tint);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;font-size:15.2px;line-height:1.75}
+.callout.f{background:var(--tint-g);border-left-color:var(--forest)}
+.callout-title{display:block;font-family:"Noto Serif TC",serif;font-weight:800;font-size:15.5px;color:var(--acc);margin-bottom:5px}
+.callout.f .callout-title{color:var(--forest)}
+
+/* Figures & Photo Layouts */
+.fig{margin:22px 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4;object-fit:cover}
+.fig button:hover img{transform:scale(1.024)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0;align-items:start}
+.duo .fig{margin:0}
+.mix-split{display:grid;grid-template-columns:.78fr 1.22fr;gap:20px;margin:22px 0;align-items:start}
+.mix-split .fig{margin:0}
+.mix-split.rev{grid-template-columns:1.15fr .85fr}
+
+/* Custom Component 1: Cross-National Chair Chronology (1995-2025) */
+.chrono{margin:24px 0;padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.chrono-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px dashed var(--line)}
+.chrono-head h3{font-size:18.5px;color:var(--ink)}
+.chrono-head span{font-size:12.5px;color:var(--acc);font-weight:700}
+.chrono-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ch-node{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 13px}
+.ch-node .yr{display:inline-block;font-family:"Noto Serif TC",serif;font-weight:800;font-size:15px;color:var(--acc);margin-bottom:4px}
+.ch-node h4{font-size:14.5px;line-height:1.38;margin-bottom:5px}
+.ch-node p{margin:0;font-size:13.2px;color:var(--mute);line-height:1.58}
+
+/* Custom Component 2: Dual Lens Comparison Card */
+.lens-box{margin:24px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.lens-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;position:relative}
+.lens-card.a{border-top:4px solid var(--acc)}
+.lens-card.b{border-top:4px solid var(--forest)}
+.lens-label{font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--acc);margin-bottom:4px}
+.lens-card.b .lens-label{color:var(--forest)}
+.lens-card h3{font-size:18px;margin-bottom:10px}
+.lens-card ul{margin:0;padding-left:1.15em;font-size:14.2px;line-height:1.68;color:var(--ink)}
+.lens-card li{margin:.38em 0}
+.lens-card li::marker{color:var(--acc)}
+.lens-card.b li::marker{color:var(--forest)}
+
+/* Custom Component 3: 10-Unit Twin Gallery Map */
+.map-box{margin:24px 0;padding:20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.map-box h3{font-size:18.5px;margin-bottom:4px}
+.map-sub{font-size:13.5px;color:var(--mute);margin:0 0 14px}
+.map-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.hall{background:var(--bg);border:1px solid var(--line);border-radius:9px;padding:14px 15px}
+.hall h4{font-size:15.5px;color:var(--acc);padding-bottom:8px;margin-bottom:10px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}
+.hall.h2 h4{color:var(--forest)}
+.hall h4 small{font-family:"Noto Sans TC",sans-serif;font-size:12px;color:var(--mute);font-weight:500}
+.unit-list{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13.8px}
+.unit-list li{display:grid;grid-template-columns:22px 1fr auto;gap:8px;align-items:baseline}
+.unit-list i{font-style:normal;font-weight:700;color:var(--acc);font-size:12.5px}
+.hall.h2 .unit-list i{color:var(--forest)}
+.unit-list em{font-style:normal;font-size:12px;color:var(--mute);white-space:nowrap}
+
+/* Right Sticky Rail */
+.rail{position:sticky;top:22px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:16px 16px 14px}
+.rail-title{font-family:"Noto Serif TC",serif;font-size:14.5px;font-weight:800;letter-spacing:.06em;color:var(--acc);padding-bottom:8px;margin-bottom:10px;border-bottom:1px dashed var(--line)}
+.toc-list{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:13.6px}
+.toc-list a{display:flex;gap:8px;text-decoration:none;color:var(--ink);padding:4px 6px;border-radius:6px;line-height:1.45;transition:background .15s,color .15s}
+.toc-list a:hover{background:var(--tint);color:var(--acc)}
+.toc-list span{color:var(--acc);font-weight:700;flex:none}
+
+.tl-list{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:13px;position:relative}
+.tl-list li{display:grid;grid-template-columns:44px 1fr;gap:8px;line-height:1.48}
+.tl-list time{font-weight:700;color:var(--forest);font-variant-numeric:tabular-nums}
+.tl-list span{color:var(--mute)}
+
+.voice-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:13px;line-height:1.5}
+.voice-list b{display:block;color:var(--ink);font-size:13.5px}
+.voice-list span{color:var(--mute)}
+
+.tag-cloud{display:flex;flex-wrap:wrap;gap:6px}
+.tag-cloud span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--ink);border:1px solid var(--line)}
+
+/* Afterword 4-Card Grid */
+.afterword{margin:18px 0 26px;padding:26px 24px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.afterword-head{margin-bottom:18px}
+.afterword-head h2{font-size:clamp(21px,2.8vw,27px);margin-bottom:4px}
+.afterword-head p{margin:0;font-size:14.5px;color:var(--mute)}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.af-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:17px 18px}
+.af-card h3{font-size:17px;color:var(--acc);margin-bottom:7px}
+.af-card p{margin:0;font-size:14.8px;line-height:1.72}
+
+footer{max-width:1160px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:13.8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:rgba(12,10,9,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:18px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 115px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#f2ece4;margin-top:13px;font-size:14.5px;max-width:920px;text-align:center}
+#lb .cap{flex:1;line-height:1.55}
+#lb .idx{font-size:12.5px;color:#d6c7b8;margin-left:6px;white-space:nowrap}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.3);background:rgba(35,28,23,.85);color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:var(--acc);border-color:var(--acc)}
+
+@media(max-width:1060px){
+  .workspace{grid-template-columns:1fr;gap:28px}
+  .rail{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rarity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+  .duo,.mix-split,.mix-split.rev,.chrono-grid,.lens-box,.map-cols,.af-grid,.rail,.rarity-grid,.stats-in{grid-template-columns:1fr}
+  .fig.portrait img{aspect-ratio:4/5}
+  .hero-tools{top:12px;right:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img,.hero-btn{transition:none}
+  .fig button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・100 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html" aria-current="page"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html" aria-current="page"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2026/12/19</span></div>
+
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/154335.jpg" alt="新北市藝文中心第一展覽室入口，《歲月成器 TIME CARVES THE CRAFT》懷德居木工雙十年華展主視覺牆與滿室木作家具">
+  <div class="hero-tools">
+    <button class="hero-btn" id="themeBtn" type="button" aria-label="切換亮色或暗色模式">◐ 亮／暗色</button>
+    <button class="hero-btn" id="heroZoom" type="button">⊕ 放大檢視封面</button>
+  </div>
+  <div class="hero-in">
+    <div class="eyebrow">FIELD NOTES · 2026.12.19 SATURDAY AFTERNOON</div>
+    <h1>歲月成器：懷德居二十週年特別導覽<span>在百萬經典名椅、三百年老樹與機關木器之間</span></h1>
+    <p class="hero-sub">從林口山間落下的第一顆種子到二十週年特展，這是我第一次近距離接觸懷德居。週六午後走進新北市藝文中心兩個展間，原定一小時的特別導覽一路講近百分鐘：雖然開場偏重班級作品點評，對初來乍到的外部觀眾略顯陌生，但創辦人林東陽教授娓娓道來的跨國尋椅傳奇，以及車床名師黃文彬親手掀開機關寶盒的震撼瞬間，仍讓這個微雨的冬日午後充滿木香與驚喜。</p>
+  </div>
+</header>
+
+<div class="stats-bar">
+  <div class="stats-in">
+    <div class="stat-cell"><b>日期與地點</b><span>2026/12/19（六）新北市藝文中心第一、二展覽室</span></div>
+    <div class="stat-cell"><b>導覽實長</b><span>14:00 – 15:44（原定 1 小時，欲罷不能講滿近百分鐘）</span></div>
+    <div class="stat-cell"><b>特展規模</b><span>第 15 場展覽・10 大單元・學員創作 121 件＋大師名作 21 件</span></div>
+    <div class="stat-cell"><b>現場接力</b><span>林彥志・陳探月・林東陽・黃文彬・孫靜源</span></div>
+  </div>
+</div>
+<div class="grain-strip" aria-hidden="true"></div>
+
+<div class="wrap">
+
+  <section class="rarity" aria-label="現場限定亮點">
+    <div class="rarity-head">
+      <div>
+        <div class="sec-kicker">ONLY ON SITE · 現場才有的四個瞬間</div>
+        <h2>走進唯二公開導覽，才能遇見的限定體驗</h2>
+      </div>
+      <p>有些細節展牌上沒寫，有些蓋子平日不會掀開。</p>
+    </div>
+    <div class="rarity-grid">
+      <article class="r-card">
+        <span class="r-tag">01 · 二十年唯二場次</span>
+        <h3>一遇雙十年華的深度接力</h3>
+        <p>《歲月成器》為懷德居二十週年大展，公開特別導覽僅辦週年慶生與週末分享兩場，現場一路加碼到近一小時四十分鐘。</p>
+      </article>
+      <article class="r-card o">
+        <span class="r-tag">02 · 創辦人特許試坐</span>
+        <h3>「今天我在場，你們可以坐」</h3>
+        <p>市值逾五百萬元的國際大師名椅平時由志工嚴格看守，連創辦人坐都被制止；唯有這場導覽在教授點頭下開放親身體驗。</p>
+      </article>
+      <article class="r-card f">
+        <span class="r-tag">03 · 現場掀蓋與聞香</span>
+        <h3>拆解 25 材檜木機關寶盒</h3>
+        <p>車床名師黃文彬破例當眾掀開 16 格暗鎖音樂寶盒的巨型頂蓋，露出三層藏線結構，還開蓋讓大家湊近聞紅檜與香杉結晶。</p>
+      </article>
+      <article class="r-card">
+        <span class="r-tag">04 · 首度公開製程</span>
+        <h3>不只看成品，更看見怎麼做</h3>
+        <p>有別於懷德居過往十四檔展覽只展成品，二十週年首度把小提琴模具、上漆試片、車床分解圖與雕刻工作台搬進美術館。</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="workspace">
+    <main class="main-col">
+
+      <!-- Chapter 1 -->
+      <section class="chapter" id="ch1">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num">01</span>
+            <span class="ch-time">14:00 – 14:15</span>
+            <span class="ch-zone">第一展覽室・紙上森林＆日常律動</span>
+          </div>
+          <h2>展場序曲：從紙上森林走進「像在上課」的日常律動</h2>
+        </div>
+
+        <p>兩點剛過，創辦人<b>林東陽教授</b>先替這場二十週年大展定了調：自 2012 年以來，這是懷德居的第 <b>15 場展覽</b>，光學員創作就高達 <b>121 件</b>，橫跨兩間展覽室、劃分為 10 個展區。簡短致意後，麥克風隨即交給週末分享場的主持人、同時也是懷德居首席教師兼週六班導師的<b>林彥志老師</b>。</p>
+
+        <p>動線從入口旁的「<b>紙上森林</b>」展開。長桌上攤開懷德居二十年來累積的 <b>23 本出版品</b>：最早從紀錄師生作品的《年鑑》起步，後來轉型為走訪各地木工從業者的專書系列，現場每一本都開放翻閱。只是這段停留很短，轉個彎便立刻切入展出 36 件學員家具的「<b>日常律動</b>」。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/135953.jpg" data-cap="「紙上森林」展區一隅，桌上一字排開懷德居二十年來的年鑑與木工專書，全數開放觀眾翻閱。">
+              <img src="img/135953.jpg" alt="紙上森林展區桌上排列的懷德居出版品與年鑑">
+            </button>
+            <figcaption><b>紙上森林</b>：從早期年鑑到職人專書，桌上的 23 本出版品濃縮了二十年的書寫軌跡。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/140504.jpg" data-cap="首席教師林彥志帶領觀眾進入第一展覽室「日常律動」展區，逐件點評學員的構造與細節。">
+              <img src="img/140504.jpg" alt="林彥志老師在日常律動展區向觀眾解說木作家具">
+            </button>
+            <figcaption><b>日常律動開場</b>：林彥志老師一進展間便直指家具的結構細節，風格十足像在教室點評。</figcaption>
+          </figure>
+        </div>
+
+        <p>聽了十幾分鐘，心裡浮現一個非常真實的感受：林彥志老師因為同時照顧在場的週六班同學與網路報名的民眾，導覽幾乎沒有針對懷德居的歷史脈絡或策展架構多做鋪陳，而是直接穿梭在一件件作品間談論熟識學員的綽號與工法。他指著老屋拆料做成的洗澡凳，解釋椅腳為何要<b>微微外八</b>才不會一推就晃；談到從國中就跟著學木工的年輕學員做了四十幾把木劍；點評以三角形結構補強的梯凳、以昆蟲發想的造型件，以及班長選擇<b>細編織</b>而非寬編織的視覺平衡。</p>
+
+        <p>中途他也邀學員「老顏」現身說法。那座延伸自美國廚櫃大師 James Krenov 概念的抽屜櫃，視覺重心全在四支細長交錯的<b>十字腳</b>，老顏笑說在班上製作時連同學看圖都看不懂，唯有一試做才懂箇中玄機。一旁還有長榮資深訓練機師巴南興親手製作的 <b>1:100 空中巴士 A330 模型</b>（因家裡放不下先寄放懷德居），以及用回收檜木與古道木區分早晚的七天藥盒、講究門片寬窄遞增與把手微偏上比例的泡茶櫃。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/140853.jpg" data-cap="學員「老顏」站在自製的十字腳柚木抽屜櫃旁，分享向美國廚櫃大師 James Krenov 致敬的製作歷程。">
+              <img src="img/140853.jpg" alt="學員老顏在自製十字腳抽屜櫃旁解說">
+            </button>
+            <figcaption><b>四支十字腳的考驗</b>：學員老顏親自現身，分享如何把看似脆弱的細長木腳做出視覺張力。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/141202.jpg" data-cap="長榮資深機師巴南興親手打造的 1:100 空中巴士 A330 木作模型，林東陽教授與林彥志老師在旁互動介紹。">
+              <img src="img/141202.jpg" alt="林東陽教授指著長榮機師製作的木頭飛機模型">
+            </button>
+            <figcaption><b>機長的 1:100 飛機</b>：由長榮資深訓練機師親手打造，意外成為「日常律動」裡最吸睛的跨界作品。</figcaption>
+          </figure>
+        </div>
+
+        <div class="callout">
+          <span class="callout-title">初訪者的誠實筆記</span>
+          對早已在教室裡切磋的學員來說，這段逐件剖析把手高度與線腳粗細的講評肯定收穫滿滿；但對第一次想認識懷德居、期待聽懂策展故事的一般民眾而言，少了總覽與情境鋪陳，聽起來更像旁聽一堂木工課，進入門檻確實偏高。
+        </div>
+      </section>
+
+      <!-- Chapter 2 -->
+      <section class="chapter" id="ch2">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num f">02</span>
+            <span class="ch-time">14:15 – 14:26</span>
+            <span class="ch-zone">第一展覽室・老樹新生＆探索風景</span>
+          </div>
+          <h2>老樹新生：一棵三百年臺灣紅雞油的第二人生</h2>
+        </div>
+
+        <p>接著接棒的是參展學員代表<b>陳探月</b>，展區氣氛瞬間從技法講評轉為溫柔的生命故事。十多年前，她家族在南投魚池的農地引進了<b>臺灣紅雞油</b>（學名櫸木），其中一棵據說已逾<b>三百年樹齡</b>的老樹始終沒能熬過移植，歷經數年搶救最終仍倒下，讓愛樹的她十分自責。</p>
+
+        <p>當時她已在懷德居學木工，卻自認功力不足以處理這棵巨木，原本打算請開木材公司的同學「小杜」協助製材烘乾，哪怕賣給別人也好，至少別白白浪費一棵寶樹。沒想到板材切開後，那片紅雞油迷人的<b>紋理與色澤</b>讓她捨不得放手；班長也極力勸她留下，直言這輩子未必再遇得到這樣的好料。於是這一棵倒下的老樹，在陳探月與同學協力下，化為現場整整 <b>16 件家居作品</b>。</p>
+
+        <div class="mix-split">
+          <figure class="fig portrait">
+            <button type="button" data-lb="img/141557.jpg" data-cap="展牆上直立著這棵三百年臺灣紅雞油使用後僅存的原木殘材，一旁附有當年老樹倒伏在南投院子裡的紀錄照。">
+              <img src="img/141557.jpg" alt="三百年臺灣紅雞油僅存的巨型原木立板">
+            </button>
+            <figcaption><b>老樹的最後一片餘材</b>：單是這塊殘板，已能想見當年巨木的份量。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/142030.jpg" data-cap="陳探月私心最得意的一張自然邊長椅，保留原木線條與微微彎曲的椅背，展現老樹的溫潤生命力。">
+              <img src="img/142030.jpg" alt="陳探月以三百年紅雞油製作的自然邊長椅">
+            </button>
+            <figcaption><b>私心最愛的長椅</b>：被追問最得意之作時，陳探月指向這張有著微彎椅背與自然大板的長椅；一旁還有一座結合糾結樹瘤與平穩直紋的長櫃，加工難度極高卻極有層次。</figcaption>
+          </figure>
+        </div>
+
+        <p>離開「老樹新生」前，林彥志老師也簡短帶過一旁的「<b>探索風景</b>」，介紹幾位自懷德居畢業後出去自創家具品牌，或跨足代理丹麥二手老件的校友作品，為下一站的大師經典埋下伏筆。</p>
+      </section>
+
+      <!-- Chapter 3 -->
+      <section class="chapter" id="ch3">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num">03</span>
+            <span class="ch-time">14:27 – 15:04</span>
+            <span class="ch-zone">第一展覽室・登峰經典（21 件名作）</span>
+          </div>
+          <h2>登峰經典：林東陽教授的二十年椅痴傳奇</h2>
+        </div>
+
+        <p>整場導覽最迷人的高潮，在走進「<b>登峰經典</b>」那一刻正式展開。這裡匯聚了 <b>21 件總市值超過新台幣 500 萬元</b>的國際大師名作，由創辦人<b>林東陽教授</b>親自掌麥。短短三十多分鐘，他不只談椅子，更讓初次認識懷德居的我，瞬間領略到這位老教授的眼界、幽默與畢生追求。</p>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/142858.jpg" data-cap="「登峰經典」展區現場，林東陽教授站在總市值逾五百萬元的大師名椅之間，娓娓道來二十多年的收藏故事。">
+            <img src="img/142858.jpg" alt="登峰經典展區圍滿聆聽林東陽教授導覽的觀眾">
+          </button>
+          <figcaption><b>滿室經典名椅的現場</b>：林東陽教授笑說，家裡的椅子數量早已多過家人，要講的話三天三夜也講不完。</figcaption>
+        </figure>
+
+        <p>森林系出身、在臺北工專家具設計組任教 24 年的林教授，把起點拉回 <b>1995 年</b>：他在一本日本雜誌上看見 Hans J. Wegner 紅色特別版的 <b>Y Chair</b>，當時標價五萬多日圓；幾年後託日本友人代詢，竟已漲到九萬多日圓，而一旁的 <b>The Chair</b>（PP501/503）更要價 36 萬日圓。他笑著拋出一句課堂金句：「<b>家具年年增值，汽車天天折舊</b>。」</p>
+
+        <p>當年他親自跑到日本店家想買 The Chair 卻被婉拒，老闆反而丟下一句「你直接去找丹麥工坊談吧」。沒想到寫信去丹麥，一家回絕說「對臺灣沒有好印象，只賣給日本」，另一家頂級工坊 <b>PP Møbler</b> 卻點頭了。為了湊足數量又不想買重複款式，林教授靈機一動，號召朋友以「臺北科大想成立椅子博物館」為名展開<b>臺灣最早的家具團購</b>，最後認購了 15 張完全不重複的經典椅，並於 <b>2003 年 3 月在臺北世貿展出</b>，轟動整個臺灣室內設計界。看展的人紛紛追問價錢，得知「只展不賣、展完要搬回家」，還氣得直跳腳。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/143120.jpg" data-cap="開啟懷德居二十年收藏之路的兩張關鍵名椅：左側為紅色特別版 Y Chair（CH24），右側為 The Chair（PP501/503）。">
+              <img src="img/143120.jpg" alt="紅色特別版 Y Chair 與 The Chair 並排展出">
+            </button>
+            <figcaption><b>一切的起點</b>：這兩張椅子一為工業量產、一為極致手工，也是 2025 年東京織田憲嗣展覽的紀念亮點。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/144320.jpg" data-cap="林東陽教授指著 2014 年松菸 Wegner 百歲冥誕特展留下的兩幅巨型椅背解構看板，後來由 PP 第三代接班人贈予懷德居。">
+              <img src="img/144320.jpg" alt="林東陽教授在兩幅黑色椅背解構大看板前解說">
+            </button>
+            <figcaption><b>跨海留下的解構看板</b>：2014 年松菸特展後因運費高昂未運回丹麥，在 PP 第三代接班人促成下成了懷德居鎮館教材。</figcaption>
+          </figure>
+        </div>
+
+        <p>更傳奇的緣分發生在 <b>2009 年</b>。丹麥 PP Møbler 的銷售經理遠渡重洋造訪林口「鳥不生蛋」的懷德居，一踏進圖書館，竟對著牆上一張 <b>1990 年丹麥國家藝術基金會的展覽海報</b>發呆了兩分鐘。海報裡印著 PP 創辦人與 13 位工匠，連在工坊工作十年的經理自己都沒見過。幾個月後，PP 便直接將臺灣代理權交給了懷德居。林教授也援引丹麥家具教父 <b>Kaare Klint</b> 在 1940 年代戰後對學生的期許，用精準的台語道出丹麥現代家具民主化的精神：透過「簡單與減少」，做出人人買得起的家具，也就是「<b>俗、水、夠好用</b>」。</p>
+
+        <!-- Custom Component 1: Cross-National Chair Chronology -->
+        <div class="chrono" aria-label="林東陽教授三十年尋椅編年誌">
+          <div class="chrono-head">
+            <h3>跨國尋椅編年誌：從一頁雜誌到五百萬館藏</h3>
+            <span>1995 – 2025 關鍵節點</span>
+          </div>
+          <div class="chrono-grid">
+            <div class="ch-node">
+              <span class="yr">1995</span>
+              <h4>日本雜誌初遇紅椅</h4>
+              <p>看見紅色 Y Chair 與 36 萬日圓的 The Chair，體悟「家具年年增值」，埋下跨海求椅的念頭。</p>
+            </div>
+            <div class="ch-node">
+              <span class="yr">2003</span>
+              <h4>世貿首展轟動設計界</h4>
+              <p>號召親友「團購」15 張不重複丹麥名椅於世貿展出，只展不賣的背後，開啟懷德居的家具視野。</p>
+            </div>
+            <div class="ch-node">
+              <span class="yr">2009</span>
+              <h4>一張海報換來代理權</h4>
+              <p>PP 經理在林口圖書館看見 1990 年絕版海報大為震撼，同年正式把頂級工坊代理權託付懷德居。</p>
+            </div>
+            <div class="ch-node">
+              <span class="yr">2014</span>
+              <h4>松菸百歲展解構看板</h4>
+              <p>Wegner 百歲冥誕特展留下的兩幅椅背解構大看板，由 PP 第三代接班人贈予懷德居典藏。</p>
+            </div>
+            <div class="ch-node">
+              <span class="yr">2024</span>
+              <h4>北海道遇見《20 の樹》</h4>
+              <p>帶 35 位學員拜訪椅痴織田憲嗣，並在東川工房購得大門嚴 20 種木材斗櫃，紀念圖書館 20 週年。</p>
+            </div>
+            <div class="ch-node">
+              <span class="yr">2025</span>
+              <h4>圓夢 Sam Maloof 搖椅</h4>
+              <p>25 年前買不起只買海報，去年獲 40 年美國老友空運捐贈 1985 年原件，一週內飛抵臺灣圓夢。</p>
+            </div>
+          </div>
+        </div>
+
+        <p>林教授的收藏版圖也在 2024 年轉向日本。2012 年曾婉拒參訪、畢生收藏 1,300 多張椅子的北海道教授<b>織田憲嗣</b>，因一位日本鳥雕工藝家牽線，終於在 2024 年迎來懷德居 35 位師生分批造訪。同一趟旅程，林教授在北海道東川的工房一眼相中工藝家<b>大門嚴</b>的《<b>20 の樹</b>》：一座外觀略帶趣味微傾的十七斗櫃，竟以 <b>20 種不同木材</b>打造，隨櫃還附有一盒精巧的木材標本盒。一開始年輕老闆說不賣，臨出門前遇見老先生卻爽快答應，正好成了懷德居圖書館二十週年的紀念藏品。</p>
+
+        <div class="duo">
+          <figure class="fig portrait">
+            <button type="button" data-lb="img/144746.jpg" data-cap="林東陽教授介紹日本北海道工藝家大門嚴的《20 の樹》十七斗櫃，全櫃動用 20 種不同木材製作。">
+              <img src="img/144746.jpg" alt="林東陽教授站在大門嚴二十之樹十七斗櫃旁解說">
+            </button>
+            <figcaption><b>北海道東川的偶遇</b>：年輕老闆說不賣、老先生卻一口答應的《20 の樹》，剛好呼應二十週年。</figcaption>
+          </figure>
+          <figure class="fig portrait">
+            <button type="button" data-lb="img/150541.jpg" data-cap="隨《20 の樹》斗櫃附贈的 20 種實體木材標本盒特寫，展現日本工藝家的細膩巧思。">
+              <img src="img/150541.jpg" alt="二十之樹隨附的二十種木材實體標本盒特寫">
+            </button>
+            <figcaption><b>木材標本盒</b>：每一片木料都對應斗櫃上的抽屜與把手，宛如一座會呼吸的實體木材圖鑑。</figcaption>
+          </figure>
+        </div>
+
+        <p>而最動人的一幕，停在美國手工藝運動核心人物 <b>Sam Maloof</b> 於 1985 年親手製作的<b>胡桃木搖椅（No. 51）</b>前。二十五年前林教授得知這張椅子要價三萬五到四萬五千美元，買不起，只好買了兩張海報掛在研究室與圖書館；沒想到去年網路上竟釋出 1985 年原件，由相識四十年的美國老友出面洽購並直接空運捐贈給懷德居基金會，從決定空運到抵台不到一週。展場上就把<b>二十五年前的海報與搖椅本尊並置</b>，見證一場跨越四十年的夢。</p>
+
+        <p>教授還補了一段令人動容的木工情誼：黎巴嫩裔的 Maloof 為了感謝<b>美國前總統卡特</b>在 1980 年調解中東和平，想送他一張搖椅，卻因現任總統不得收受超過百美元禮物而作罷；等到卡特卸任，這位老工匠竟親自開著皮卡從加州狂奔 <b>4,600 公里</b>，親手把搖椅送到亞特蘭大的卡特中心。</p>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/145050.jpg" data-cap="林東陽教授介紹 1985 年 Sam Maloof 親手製作的胡桃木搖椅，後方牆上正是他二十五年前買不起椅子時先買下的海報。">
+            <img src="img/145050.jpg" alt="林東陽教授介紹 Sam Maloof 胡桃木搖椅與後方海報">
+          </button>
+          <figcaption><b>等了四十年的搖椅</b>：椅子與二十五年前的海報終於在展場同框；這張同款名作也獲白宮與紐約大都會博物館收藏。</figcaption>
+        </figure>
+
+        <p>壓軸還有兩段關於工藝極限與失而復得的插曲：一是 <b>PP130 圈椅</b>從 1965 年鋼管原型到 1986 年全木作花了整整 21 年，以及已停產的 <b>PP911 Slow Chair</b>，把一整條實木透過千萬級壓縮設備處理得像牛皮糖般柔軟，才能 3D 彎折出前腳、扶手與椅背；二是 <b>Finn Juhl 紅色皮革酋長椅</b>，教授早年忍痛讓給朋友後懊悔了七八年，兩年前竟有另一位朋友願以原價讓回，正好配上後方 1990 年日本追悼展海報，也促使他決定替這次二十週年大展出版專書留念。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/145858.jpg" data-cap="挑戰現代曲木極限的 PP911 Slow Chair（中，黑色皮面），以單條實木壓縮彎折而成，如今已經停產。">
+              <img src="img/145858.jpg" alt="黑色皮面的 PP911 Slow Chair 曲木名椅">
+            </button>
+            <figcaption><b>如牛皮糖般的實木曲木</b>：1998 年林教授在亞特蘭大材料展初次見識這項技術時大為驚嘆。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/151404.jpg" data-cap="失而復得的 Finn Juhl 紅色皮革酋長椅（Chieftain Chair），宛如雕塑般的有機形體。">
+              <img src="img/151404.jpg" alt="紅色皮革 Finn Juhl 酋長椅">
+            </button>
+            <figcaption><b>失而復得的紅色酋長椅</b>：當年讓出後悔了七八年，終於在二十週年前夕重回館藏。</figcaption>
+          </figure>
+        </div>
+
+        <div class="callout f">
+          <span class="callout-title">現場限定彩蛋：教授點頭的試坐特權</span>
+          林教授笑著分享，藝文中心的志工非常盡責，前幾天他在展場坐椅子還被志工出面制止。但這場導覽他大手一揮對大家說：「沒關係，今天我在場，你們可以坐！」平時只能遠觀的經典名椅，瞬間成了這場特別導覽最難得的身體記憶。
+        </div>
+      </section>
+
+      <!-- Chapter 4 -->
+      <section class="chapter" id="ch4">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num f">04</span>
+            <span class="ch-time">15:04 – 15:16</span>
+            <span class="ch-zone">第一展覽室・大師名作技法拆解</span>
+          </div>
+          <h2>工匠顯微鏡：同一批名椅，兩種觀看視角</h2>
+        </div>
+
+        <p>林教授講完收藏史後，麥克風再度回到<b>林彥志老師</b>手中，從木工技法的角度重新看過同一批名椅。他指著 Sam Maloof 搖椅說，東方木工講究繁複的傳統榫接，但 Maloof 反而大膽使用簡潔的<b>十字搭接與螺絲</b>，真正難如登天的是扶手轉折到靠背那一氣呵成的雕塑曲面，連他自己在 2008 年花了一整年反覆打樣研發，仍坦言「我的境界還沒達到這樣」。</p>
+
+        <div class="mix-split rev">
+          <div>
+            <p>他接著點出 Finn Juhl 酋長椅像翅膀般輕盈的「<b>漂浮感</b>」，也分享 2003 年世貿展帶給他最大的震撼：過去從高工唸到臺北工專，從來沒人教過什麼叫「<b>挑木紋</b>」，直到看見丹麥名椅才驚覺，為了讓一根橫桿呈現正中放射的對稱木紋，或是讓四支椅腳統一呈現俐落直紋而非雜亂山形紋，工匠得損耗多少好料。就連一般觀眾九成不會留意的橫桿方向性漸變、椅腳微微拉出的拋物線，全都在他的顯微鏡下一一現形。</p>
+            <p>平心而論，這十二分鐘非常硬核，再度回到偏重「木工授課」的節奏，若不是自己有動手做家具的經驗，很容易在細節裡迷路；但也正因為前後兩位講者緊鄰登場，反而讓我清楚看見懷德居一體兩面的靈魂。</p>
+          </div>
+          <figure class="fig">
+            <button type="button" data-lb="img/150915.jpg" data-cap="林彥志老師手指 Sam Maloof 搖椅的扶手與靠背銜接曲面，解析西方工匠如何以雕塑思維打造流暢觸感。">
+              <img src="img/150915.jpg" alt="林彥志老師指著 Sam Maloof 搖椅扶手曲面解說">
+            </button>
+            <figcaption><b>連首席教師也服氣的曲面</b>：從扶手一路滑向靠背的無縫轉折，是木工界最難企及的關卡之一。</figcaption>
+          </figure>
+        </div>
+
+        <!-- Custom Component 2: Dual Lens Comparison Card -->
+        <div class="lens-box" aria-label="雙重視角對照">
+          <article class="lens-card a">
+            <div class="lens-label">LENS A · 創辦人林東陽教授</div>
+            <h3>歷史、眼界與人的交情</h3>
+            <ul>
+              <li>從日本雜誌、丹麥工坊到白宮卡特中心，把椅子放回<b>世界工藝史</b>的座標。</li>
+              <li>以幽默故事說透「俗、水、夠好用」與「家具年年增值」的核心理念。</li>
+              <li>對初次接觸懷德居的民眾極度友善，聽完就能領略學校二十年的精神高度。</li>
+            </ul>
+          </article>
+          <article class="lens-card b">
+            <div class="lens-label">LENS B · 首席教師林彥志</div>
+            <h3>構造、木紋與毫米級顯微鏡</h3>
+            <ul>
+              <li>專注於<b>挑木紋</b>（徑切直紋與對稱花紋）、橫桿漸變與椅腳拋物線。</li>
+              <li>直指搭接、螺絲、曲面打磨與重心比例等實作難題。</li>
+              <li>更貼近課堂上的職人授課語境，對已有木工底子的學員如獲至寶。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Chapter 5 -->
+      <section class="chapter" id="ch5">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num o">05</span>
+            <span class="ch-time">15:18 – 15:35</span>
+            <span class="ch-zone">第二展覽室・轉動奇蹟（車床木創班）</span>
+          </div>
+          <h2>轉動奇蹟：黃文彬老師出神入化的車床機關</h2>
+        </div>
+
+        <p>穿過飄著細雨的戶外穿廊走進第二展覽室「森林小徑」，全場氣氛立刻被車床木創班的<b>黃文彬老師</b>徹底點燃。他的每一件作品都讓人忍不住屏息，只能用「<b>出神入化</b>」四個字形容。</p>
+
+        <p>黃老師首先顛覆大家對車床耗料的想像。他拿起一件件紋路繁複如織毯的木瓶與木皿，笑說這些全是拿剛剛陳探月那棵紅雞油剩下的邊角料，或是舊房子淘汰的<b>老木地板</b>，刨平裁切後拼成 <b>16 或 18 等分</b>再上車床車製；就連內圈鋸下來的圓心木塊也不丟，層層套切出大、中、小三件套組，甚至把剩餘小木塊拼成 16 層筆筒，做到近乎零浪費。</p>
+
+        <p>現場的互動感更是滿分：他拿出紅檀香車製的精密木螺紋罐，又教大家玩他車出的木陀螺，叮嚀「<b>先輕輕轉一下儲備動能，再用力一轉</b>，轉不好不是陀螺不好，是你不會玩！」接著又一一打開藏著<b>臺灣紅檜、龍柏與香杉</b>的聞香器皿，讓觀眾湊近看香杉內壁閃閃發亮的芬多精結晶，滿室頓時飄起溫潤木香。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/152048.jpg" data-cap="黃文彬老師在「轉動奇蹟」展台前，展示以舊木地板與紅雞油剩料拼木車製的器皿、筆筒與開放試玩的木陀螺。">
+              <img src="img/152048.jpg" alt="黃文彬老師展示拼木車床器皿與木陀螺">
+            </button>
+            <figcaption><b>老地板與剩料的重生</b>：從 16 等分拼木花瓶到能親手試轉的木陀螺，處處是惜物的巧思。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/152641.jpg" data-cap="黃文彬老師現場操作 2.0 機關寶盒，結合拼木、細木作、隱藏鉸鏈、磁鐵拼圖與可抽出的迷你寶劍。">
+              <img src="img/152641.jpg" alt="黃文彬老師操作藏有暗門與寶劍的 2.0 機關寶盒">
+            </button>
+            <figcaption><b>2.0 機關寶盒</b>：外表看不見任何鉸鏈，輕拍即彈開暗門，正反面還能拆下磁鐵拼圖與祈福避邪寶劍。</figcaption>
+          </figure>
+        </div>
+
+        <p>緊接著登場的是兩件令人嘆為觀止的機關神作。第一件是結合拼木、細木作與車床的 <b>2.0 機關寶盒</b>：鉸鏈全數藏在結構裡，輕拍側面暗門便會彈開，連上面的圖騰都是可拆卸的磁鐵拼圖，還能抽出一把象徵祈福與避邪的迷你木劍。壓軸則是黃老師為了這次特展趕工三個月完成的<b> 16 格暗鎖音樂寶盒</b>：拼木的每一個尖端在高速旋轉下完全對齊、毫不偏心，外圈暗藏 <b>16 個按壓式機關抽屜</b>，一按還會響起清脆音樂。</p>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/153131.jpg" data-cap="全場最高潮：黃文彬老師破例掀開 16 格暗鎖音樂寶盒的巨型頂蓋，露出內藏 25 材臺灣檜木與三層結構裡的微動開關線路，邀眾人湊近聞香。">
+            <img src="img/153131.jpg" alt="黃文彬老師掀開十六格音樂機關寶盒的巨大頂蓋">
+          </button>
+          <figcaption><b>掀開頂蓋的那一刻</b>：寶盒內層竟用掉 25 材臺灣檜木，電線與微動開關全藏在三層木構裡；黃老師不只現場拆給大家看，還把完整分解尺寸圖直接貼在展牆上不藏私。</figcaption>
+        </figure>
+      </section>
+
+      <!-- Chapter 6 -->
+      <section class="chapter" id="ch6">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num">06</span>
+            <span class="ch-time">15:36 – 15:44</span>
+            <span class="ch-zone">第二展覽室・琴聲木語＆雕刻時光</span>
+          </div>
+          <h2>森林小徑尾聲：首度公開製程、木工行者與董事長交流</h2>
+        </div>
+
+        <p>時間不知不覺已超過三點半，導覽步入尾聲，由<b>林東陽教授</b>與負責木師基地事務的懷德居文化基金會董事長<b>孫靜源</b>在輕鬆互動中帶著大家看過最後幾個單元。林教授特別點出這次二十週年特展的一大突破：過去十四檔展覽幾乎只展出最終成品，這一次首度在車床、製琴與木雕三個主題班<b>完整展示「製程」</b>，讓觀眾不只看到掛滿牆面的手工小提琴，也能看懂琴身模具、工具與上漆試片如何一步步誕生。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/153642.jpg" data-cap="「琴聲木語」展區牆面懸掛著師生手工製作的小提琴，下方長桌則首度公開製琴的半成品模具、材料與上漆試片。">
+              <img src="img/153642.jpg" alt="琴聲木語展區牆上的小提琴與製琴過程展示">
+            </button>
+            <figcaption><b>首度公開的製琴過程</b>：從木料選材、琴板模具到多道上漆試片，把幕後功夫攤在眼前。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/153940.jpg" data-cap="林東陽教授在木雕藝術家江孟禧以樟木鏈鋸創作的大型《木工行者》雕塑前開心合影。">
+              <img src="img/153940.jpg" alt="林東陽教授與大型鏈鋸木雕木工行者合影">
+            </button>
+            <figcaption><b>歲月成器代言人《木工行者》</b>：木雕班江孟禧老師以樟木鏈鋸雕塑，呼應設計師謝明達「人成器」主視覺。</figcaption>
+          </figure>
+        </div>
+
+        <p>最後眾人停在木雕藝術家江孟禧以鏈鋸創作的巨型樟木雕塑《<b>木工行者</b>》前。這尊昂首跨步的木雕不僅呼應主視覺海報「HATACHI・人成器」的意象，象徵雙手與木頭對話、踏實走自己的路，展期結束後也將移往木師基地的戶外空間。在林東陽教授與孫靜源董事長親切的閒話與交流中，這場近百分鐘的二十週年特別導覽畫下溫馨句點；散場前我也順道走過一旁的「<b>木星計畫</b>」青年作品與「<b>木嬉地</b>」西班牙椅拆解組裝體驗區，替這趟初訪懷德居補齊最後一塊拼圖。</p>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/154017.jpg" data-cap="導覽尾聲，林東陽教授（左）與懷德居文化基金會董事長孫靜源（右）在第二展覽室輕鬆互動交流。">
+            <img src="img/154017.jpg" alt="林東陽教授與孫靜源董事長在第二展覽室交流">
+          </button>
+          <figcaption><b>溫馨收尾</b>：導覽在林東陽教授與孫靜源董事長的互動談笑中落幕，不少觀眾仍意猶未盡留在展間細看。</figcaption>
+        </figure>
+
+        <!-- Custom Component 3: 10-Unit Twin Gallery Map -->
+        <div class="map-box" aria-label="雙展間十大單元速覽">
+          <h3>《歲月成器》雙展間・十大單元全景圖譜</h3>
+          <p class="map-sub">現場導覽因時間有限未能逐一細說每個展區，依導覽手冊整理兩大展覽室的完整策展架構：</p>
+          <div class="map-cols">
+            <div class="hall">
+              <h4>第一展覽室｜豐實之境 <small>學員與大師典藏</small></h4>
+              <ul class="unit-list">
+                <li><i>01</i><span><b>日常律動</b>：懷德居學員創作</span><em>36 件</em></li>
+                <li><i>02</i><span><b>老樹新生</b>：一棵老樹化身家居用品</span><em>16 件</em></li>
+                <li><i>03</i><span><b>探索風景</b>：校友品牌客製家具</span><em>9 件</em></li>
+                <li><i>04</i><span><b>登峰經典</b>：國際級大師經典名作</span><em>21 件</em></li>
+                <li><i>05</i><span><b>紙上森林</b>：懷德居歷年出版品</span><em>23 本</em></li>
+              </ul>
+            </div>
+            <div class="hall h2">
+              <h4>第二展覽室｜森林小徑 <small>主題班製程與推廣</small></h4>
+              <ul class="unit-list">
+                <li><i>06</i><span><b>雕刻時光</b>：木雕歷程與《木工行者》</span><em>5 件</em></li>
+                <li><i>07</i><span><b>琴聲木語</b>：手工製琴過程與作品</span><em>9 件</em></li>
+                <li><i>08</i><span><b>轉動奇蹟</b>：車削加工製程與機關作品</span><em>9 件</em></li>
+                <li><i>09</i><span><b>木星計畫</b>：青年學子未來之星作品</span><em>8 件</em></li>
+                <li><i>10</i><span><b>教育推廣</b>：一日木工營與西班牙椅組裝</span><em>7 件</em></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Right Sticky Field Rail -->
+    <aside class="rail" aria-label="本場導覽檔案欄">
+      <div class="rail-card">
+        <div class="rail-title">章節目錄 · CONTENTS</div>
+        <ul class="toc-list">
+          <li><a href="#ch1"><span>01</span>紙上森林與日常律動</a></li>
+          <li><a href="#ch2"><span>02</span>三百年紅雞油老樹新生</a></li>
+          <li><a href="#ch3"><span>03</span>林東陽教授的登峰經典</a></li>
+          <li><a href="#ch4"><span>04</span>工匠顯微鏡的雙重對照</a></li>
+          <li><a href="#ch5"><span>05</span>黃文彬老師的車床奇蹟</a></li>
+          <li><a href="#ch6"><span>06</span>製程公開與木工行者</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title">現場時間軸 · TIMELINE</div>
+        <ul class="tl-list">
+          <li><time>14:03</time><span>林東陽教授開場，林彥志老師接棒導覽紙上森林與日常律動</span></li>
+          <li><time>14:15</time><span>陳探月分享三百年臺灣紅雞油老樹新生的 16 件家具</span></li>
+          <li><time>14:27</time><span>登峰經典開講：從 1995 年雜誌、2003 世貿首展到白宮搖椅</span></li>
+          <li><time>15:04</time><span>林彥志老師重回名椅區，從木紋與曲面解析工匠細節</span></li>
+          <li><time>15:18</time><span>轉戰第二展間：黃文彬老師現場掀開 16 格檜木音樂機關盒</span></li>
+          <li><time>15:37</time><span>林教授與孫靜源董事長介紹製程展區與《木工行者》收尾</span></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title">現場人物誌 · VOICES</div>
+        <ul class="voice-list">
+          <li><b>林東陽 教授</b><span>懷德居創辦人・登峰經典主講</span></li>
+          <li><b>林彥志 老師</b><span>懷德居首席教師・全場串場與技法解析</span></li>
+          <li><b>陳探月 學員</b><span>參展學員代表・老樹新生單元分享</span></li>
+          <li><b>黃文彬 老師</b><span>車床木創班教師・機關木器現場拆解</span></li>
+          <li><b>孫靜源 董事長</b><span>懷德居文化基金會董事長・尾聲互動</span></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title">關鍵詞 · THEMES</div>
+        <div class="tag-cloud">
+          <span>懷德居二十週年</span>
+          <span>丹麥現代家具</span>
+          <span>Sam Maloof</span>
+          <span>臺灣紅雞油</span>
+          <span>車床機關木器</span>
+          <span>工藝製程</span>
+          <span>新北市藝文中心</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 4-Card Afterword -->
+  <section class="afterword" aria-label="散場後記">
+    <div class="afterword-head">
+      <div class="sec-kicker">AFTERWORD · 散場後記</div>
+      <h2>走出展間，留在手心與記憶裡的餘韻</h2>
+      <p>一場近百分鐘的導覽，有驚喜也有小小遺憾，卻很真實地勾勒出懷德居二十年的模樣。</p>
+    </div>
+    <div class="af-grid">
+      <article class="af-card">
+        <h3>一位老教授的眼界，勝過千言萬語</h3>
+        <p>這是我第一次接觸懷德居，原先在開場的技法細節裡有些迷失，但聽完林東陽教授談這二十年的尋椅故事，立刻就懂了他對「好設計」的期許與那份可愛的執著。</p>
+      </article>
+      <article class="af-card">
+        <h3>親手掀蓋與聞香，才懂什麼叫出神入化</h3>
+        <p>隔著展台看照片永遠體會不到黃文彬老師掀開 16 格音樂寶盒那一秒的驚呼：25 材臺灣檜木的香氣、嚴絲合縫的尖端對齊與藏在木頭裡的開關，徹底刷新了對木工的想像。</p>
+      </article>
+      <article class="af-card">
+        <h3>對策展歷程仍意猶未盡的小小遺憾</h3>
+        <p>這場是二十週年特展唯二的公開特別導覽，實際動線偏重個別作品與授課細節，少了策展總論與整體脈絡的鋪陳，讓人更期待未來有機會讀到這場大展背後的策展歷程與專書紀錄。</p>
+      </article>
+      <article class="af-card">
+        <h3>歲月成器：木頭會老，器物會長大</h3>
+        <p>從南投倒下的三百年老紅雞油、淘汰的舊木地板，到跨越四十年飛來臺灣的胡桃木搖椅，好木頭與好器物從不急著被消費，而是在雙手與時間裡慢慢養成自己的性格。</p>
+      </article>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <span>走讀筆記・2026/12/19 新北市藝文中心《歲月成器：懷德居木工雙十年華展》</span>
+  <span>共 6 個段落・22 張現場照片（點擊任一照片可放大檢視）</span>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a class="nx" href="../ccc1215/index.html"><small>較早的一場・2026/12/15 ›</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbImg" src="" alt="">
+  <div class="bar">
+    <button type="button" id="lbPrev" aria-label="上一張">‹</button>
+    <div class="cap"><span id="lbCap"></span><span class="idx" id="lbIdx"></span></div>
+    <button type="button" id="lbNext" aria-label="下一張">›</button>
+    <button type="button" id="lbClose" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  /* Theme toggle */
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const saved = localStorage.getItem('hdg1219-theme');
+  if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  themeBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const isDark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches;
+    const next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('hdg1219-theme', next);
+  });
+
+  /* Lightbox */
+  const items = [
+    {
+      src: 'img/154335.jpg',
+      cap: '新北市藝文中心第一展覽室入口，《歲月成器 TIME CARVES THE CRAFT》懷德居木工雙十年華展主視覺牆與滿室木作家具。'
+    }
+  ];
+  const btns = [...document.querySelectorAll('[data-lb]')];
+  btns.forEach(b => items.push({ src: b.dataset.lb, cap: b.dataset.cap || '' }));
+
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  const lbIdx = document.getElementById('lbIdx');
+  let cur = 0;
+
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    lbImg.src = items[cur].src;
+    lbImg.alt = items[cur].cap;
+    lbCap.textContent = items[cur].cap;
+    lbIdx.textContent = `（${cur + 1}/${items.length}）`;
+    lb.classList.add('on');
+    document.body.style.overflow = 'hidden';
+  };
+  const close = () => {
+    lb.classList.remove('on');
+    document.body.style.overflow = '';
+  };
+
+  document.getElementById('heroZoom').addEventListener('click', () => show(0));
+  btns.forEach((b, idx) => b.addEventListener('click', () => show(idx + 1)));
+  document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+  document.getElementById('lbClose').addEventListener('click', close);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(cur - 1);
+    else if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+</body>
+</html>
