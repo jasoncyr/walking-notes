@@ -61,6 +61,14 @@ p b,p strong,li b,.callout b{color:var(--acc);font-weight:700}
 /* Main container */
 .wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
 
+/* Opening Preface */
+.preface{margin:34px 0 0;padding:24px 26px;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:0 12px 12px 0;display:grid;grid-template-columns:168px minmax(0,1fr);gap:14px 28px;align-items:start}
+.preface-label{padding-top:3px}
+.preface-label .sec-kicker{margin-bottom:4px}
+.preface-label h2{font-size:20px;line-height:1.35}
+.preface-body p{margin:0;font-size:16.5px;line-height:1.86;color:var(--ink)}
+.preface-body p+p{margin-top:.75em}
+
 /* 4-card Rarity / Highlight Matrix */
 .rarity{padding:36px 0 28px;border-bottom:1px solid var(--line)}
 .sec-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700;margin-bottom:6px}
@@ -203,6 +211,7 @@ footer{max-width:1160px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
   .stats-in{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:720px){
+  .preface{grid-template-columns:1fr;padding:20px 18px}
   .duo,.mix-split,.mix-split.rev,.chrono-grid,.lens-box,.map-cols,.af-grid,.rail,.rarity-grid,.stats-in{grid-template-columns:1fr}
   .fig.portrait img{aspect-ratio:4/5}
   .hero-tools{top:12px;right:12px}
@@ -224,7 +233,7 @@ footer{max-width:1160px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
   <div class="hero-in">
     <div class="eyebrow">FIELD NOTES · 2026.12.19 SATURDAY AFTERNOON</div>
     <h1>歲月成器：懷德居二十週年特別導覽<span>在百萬經典名椅、三百年老樹與機關木器之間</span></h1>
-    <p class="hero-sub">從林口山間落下的第一顆種子到二十週年特展，這是我第一次近距離接觸懷德居。週六午後走進新北市藝文中心兩個展間，原定一小時的特別導覽一路講近百分鐘：雖然開場偏重班級作品點評，對初來乍到的外部觀眾略顯陌生，但創辦人林東陽教授娓娓道來的跨國尋椅傳奇，以及車床名師黃文彬親手掀開機關寶盒的震撼瞬間，仍讓這個微雨的冬日午後充滿木香與驚喜。</p>
+    <p class="hero-sub">走進新北市藝文中心兩大展間，歷時近百分鐘的懷德居二十週年唯二公開導覽：從三百年老樹新生、百萬丹麥名椅傳奇，到親手掀蓋聞香的檜木機關寶盒，完整記下這場木工盛宴的驚豔與真實體感。</p>
   </div>
 </header>
 
@@ -239,6 +248,16 @@ footer{max-width:1160px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
 <div class="grain-strip" aria-hidden="true"></div>
 
 <div class="wrap">
+
+  <section class="preface" aria-label="寫在前面">
+    <div class="preface-label">
+      <div class="sec-kicker">PREFACE · 前言</div>
+      <h2>初訪懷德居的<br>冬日午後</h2>
+    </div>
+    <div class="preface-body">
+      <p>從林口山間落下的第一顆種子到二十週年特展，這是我第一次近距離接觸<b>懷德居</b>。週六午後走進新北市藝文中心兩個展間，原定一小時的特別導覽一路講近百分鐘：雖然開場偏重班級作品點評，對初來乍到的外部觀眾略顯陌生，但創辦人<b>林東陽教授</b>娓娓道來的跨國尋椅傳奇，以及車床名師<b>黃文彬</b>親手掀開機關寶盒的震撼瞬間，仍讓這個微雨的冬日午後充滿木香與驚喜。</p>
+    </div>
+  </section>
 
   <section class="rarity" aria-label="現場限定亮點">
     <div class="rarity-head">
