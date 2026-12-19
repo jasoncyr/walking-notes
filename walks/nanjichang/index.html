@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 2024 年 11 月的週末午後，因為長期關注公共建設與都更議題，趁著打開台北預約走進南機場整宅公辦都更駐地工作站。從前義勇警察大隊的木作樓梯、二樓回顧展與專人簡報，一路走到巷弄裡的飛天旋轉樓梯與十字花磚中庭，還意外受訪登上住都中心的官方紀錄短片。
+   IDEA: 以「紅磚與花磚的時代剖面」為設計隱喻，採用雙欄誌書結構（左側深度敘事與建築對照模組＋右側黏性檔案與時間軸欄），讓 1964 年的前衛現代主義與 2024 年的公辦都更現場形成清晰對話。
+   PICTURE: 頂部滿版全幅封面選用南機場最具代表性的白色飛天旋轉樓梯，兩側夾著六十年歲月長出的鐵窗與立面，一眼讀懂這座社區的張力。
+   COLOUR & TYPE: 暖水泥紙白 #f4f1ea、墨炭灰 #1b2024、加強磚造陶紅 #b8442a（關鍵詞主色）、欄杆復古綠 #266156、暖陽土黃 #a87624；Noto Serif TC 標題 + Noto Sans TC 內文，支援 light-dark() 亮暗雙色模式。
+   LAYOUT: 滿版 Hero（含精煉簡介與放大檢視）＋ 資訊列 ＋ 獨立前言區塊 ＋ 四格現場亮點條 ＋ 雙欄工作區（左側 6 章節長文、3 組專屬客製元件、受訪專欄、多元圖文組版／右側黏性目錄、時間軸、社區檔案卡）＋ 四格散場後記 ＋ 全站互動燈箱。 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f1ea,#121517);
+  --paper:light-dark(#fcfaf5,#1a1f22);
+  --ink:light-dark(#1b2024,#ebe7df);
+  --mute:light-dark(#5b6268,#9ca4ac);
+  --acc:light-dark(#b8442a,#e87f64);
+  --jade:light-dark(#266156,#6ec4b2);
+  --ochre:light-dark(#a87624,#e3b566);
+  --tint-acc:light-dark(#f7eae5,#291c19);
+  --tint-jade:light-dark(#e6f0ed,#182724);
+  --line:light-dark(#dcd5c8,#2b3136);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* Theme toggle & Hero actions */
+.hero-tools{position:absolute;top:16px;right:max(3vw,16px);z-index:3;display:flex;gap:8px;flex-wrap:wrap}
+.pill-btn{appearance:none;border:1px solid rgba(255,255,255,.32);background:rgba(16,22,25,.64);backdrop-filter:blur(8px);color:#f5f2eb;padding:7px 14px;border-radius:999px;font:500 13.5px/1.2 "Noto Sans TC",sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .18s,border-color .18s}
+.pill-btn:hover{background:rgba(16,22,25,.88);border-color:rgba(255,255,255,.6)}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(440px,66vh,620px);display:flex;align-items:flex-end;background:#161d20;color:#f5f2eb;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 46%;filter:saturate(.95)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,23,.24) 0%,rgba(15,20,23,.54) 46%,rgba(13,17,20,.93) 100%)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:56px max(4vw,18px) 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#f2c7b8;font-weight:700;margin-bottom:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:#e87f64}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.15;font-weight:800;letter-spacing:.01em}
+.hero h1 span{display:block;font-size:clamp(20px,2.9vw,31px);font-weight:600;color:#e5dbd0;margin-top:8px}
+.hero-sub{margin:14px 0 0;max-width:58ch;font-size:16.5px;line-height:1.75;color:rgba(245,242,235,.92)}
+
+/* Event Meta Strip */
+.meta-bar{background:#182124;color:#d8dfe2;border-top:1px solid rgba(255,255,255,.1)}
+.meta-in{max-width:1160px;margin:0 auto;padding:16px max(4vw,18px);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px 24px;font-size:14px}
+.meta-item b{display:block;font-size:11.5px;letter-spacing:.1em;color:#f0a38d;margin-bottom:3px}
+.meta-item a{color:#f5f7f8}
+
+/* Page Wrap */
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Independent Foreword (Hero 與前言分工) */
+.foreword{margin:34px 0 26px;padding:28px 30px;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:12px;display:grid;grid-template-columns:1.35fr .95fr;gap:28px;align-items:start}
+.foreword-kicker{font-size:12px;letter-spacing:.14em;font-weight:700;color:var(--acc);text-transform:uppercase;margin-bottom:6px}
+.foreword h2{font-size:clamp(21px,2.6vw,27px);line-height:1.35;margin-bottom:12px}
+.foreword p{margin:.6em 0;font-size:16px}
+.foreword b,.prose b,.prose strong,.callout b,.cmp-card b,.step-card b,.iv-quote b{color:var(--acc);font-weight:700}
+.fw-side{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.fw-side h3{font-size:16.5px;color:var(--jade);margin-bottom:10px;padding-bottom:8px;border-bottom:1px dashed var(--line)}
+.fw-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.fw-stat{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.fw-stat .num{font-family:"Noto Serif TC",serif;font-size:22px;font-weight:800;color:var(--acc);line-height:1.2}
+.fw-stat .lbl{font-size:12.5px;color:var(--mute);margin-top:3px;line-height:1.4}
+
+/* 4-Card Rarity Strip */
+.rarity{margin:0 0 34px}
+.sec-label{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 18px;margin-bottom:14px}
+.sec-label h2{font-size:clamp(20px,2.5vw,25px)}
+.sec-label span{font-size:14px;color:var(--mute)}
+.rarity-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.r-card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--jade);border-radius:10px;padding:15px 16px;text-decoration:none;color:inherit;display:block;transition:transform .18s,box-shadow .18s}
+.r-card:nth-child(odd){border-top-color:var(--acc)}
+.r-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.07)}
+.r-tag{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:4px;background:var(--tint-jade);color:var(--jade);margin-bottom:8px}
+.r-card:nth-child(odd) .r-tag{background:var(--tint-acc);color:var(--acc)}
+.r-card h3{font-size:16px;line-height:1.4;margin-bottom:6px}
+.r-card p{margin:0;font-size:13.5px;line-height:1.6;color:var(--mute)}
+
+/* 2-Column Workspace */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:36px;align-items:start;padding-bottom:24px}
+
+/* Main Prose Column */
+.chap{padding:34px 0;border-top:1px solid var(--line)}
+.chap:first-child{border-top:none;padding-top:6px}
+.chap-head{margin-bottom:16px}
+.chap-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.chap-no{font-family:"Noto Serif TC",serif;font-weight:800;font-size:13px;background:var(--acc);color:#fff;padding:2px 10px;border-radius:4px;letter-spacing:.05em}
+.chap-no.j{background:var(--jade)}
+.chap-time{font-size:13px;color:var(--mute);font-weight:500}
+.chap h2{font-size:clamp(22px,2.8vw,29px);line-height:1.3}
+.prose p{margin:.8em 0}
+.prose ul{margin:12px 0;padding-left:1.25em}
+.prose li{margin:.45em 0}
+.prose li::marker{color:var(--acc)}
+
+/* Callout */
+.callout{margin:18px 0;padding:15px 18px;background:var(--tint-jade);border-left:4px solid var(--jade);border-radius:0 10px 10px 0;font-size:15.2px;line-height:1.75}
+.callout.warm{background:var(--tint-acc);border-left-color:var(--acc)}
+.callout .c-title{display:block;font-family:"Noto Serif TC",serif;font-weight:800;font-size:15.5px;margin-bottom:4px;color:var(--jade)}
+.callout.warm .c-title{color:var(--acc)}
+
+/* Custom Component 1: 1964 vs 2024 Dual Comparison Matrix */
+.cmp-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:22px 0}
+.cmp-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:20px;position:relative;overflow:hidden}
+.cmp-card::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--jade)}
+.cmp-card.now::before{background:var(--acc)}
+.cmp-year{font-family:"Noto Serif TC",serif;font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--jade);margin-bottom:4px}
+.cmp-card.now .cmp-year{color:var(--acc)}
+.cmp-card h3{font-size:18.5px;margin-bottom:12px}
+.cmp-list{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:14.5px;line-height:1.6}
+.cmp-list li{padding-left:16px;position:relative}
+.cmp-list li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--jade)}
+.cmp-card.now .cmp-list li::before{background:var(--acc)}
+
+/* Custom Component 2: 7599 Blueprint & Unit 3 Dashboard */
+.blueprint{margin:22px 0;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:22px}
+.bp-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;margin-bottom:16px}
+.bp-head h3{font-size:19px}
+.bp-head small{font-size:13px;color:var(--mute)}
+.steps-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.step-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:15px}
+.step-pct{font-family:"Noto Serif TC",serif;font-size:28px;font-weight:800;color:var(--acc);line-height:1.1}
+.step-card:nth-child(2) .step-pct{color:var(--ochre)}
+.step-card:nth-child(3) .step-pct{color:var(--jade)}
+.step-title{font-weight:700;font-size:15px;margin:6px 0 5px}
+.step-desc{font-size:13.5px;color:var(--mute);line-height:1.58;margin:0}
+.u3-bar{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.u3-kpi{text-align:center;background:var(--tint-acc);border-radius:8px;padding:10px 8px}
+.u3-kpi strong{display:block;font-family:"Noto Serif TC",serif;font-size:20px;color:var(--acc)}
+.u3-kpi span{display:block;font-size:12px;color:var(--mute);margin-top:2px}
+
+/* Custom Component 3: Featured Interview Showcase */
+.iv-box{margin:22px 0;background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(0,0,0,.06)}
+.iv-top{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;padding:22px;align-items:center;background:linear-gradient(135deg,var(--tint-jade),var(--paper))}
+.iv-photo{margin:0}
+.iv-photo button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;border:2px solid var(--line);box-shadow:0 6px 18px rgba(0,0,0,.1)}
+.iv-photo img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover;object-position:center top;transition:transform .3s ease}
+.iv-photo button:hover img{transform:scale(1.03)}
+.iv-photo figcaption{margin-top:7px;font-size:12.5px;color:var(--mute);text-align:center}
+.iv-intro .iv-badge{display:inline-block;font-size:12px;font-weight:700;background:var(--jade);color:#fff;padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.iv-intro h3{font-size:21px;line-height:1.35;margin-bottom:8px}
+.iv-intro p{margin:0;font-size:15px;color:var(--mute);line-height:1.7}
+.iv-quotes{padding:6px 22px 20px;display:grid;gap:12px}
+.iv-quote{background:var(--bg);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;padding:13px 16px}
+.iv-quote small{display:block;font-size:12px;font-weight:700;color:var(--jade);margin-bottom:4px;letter-spacing:.04em}
+.iv-quote p{margin:0;font-size:15px;line-height:1.72}
+.video-links{padding:16px 22px 22px;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.v-card{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);text-decoration:none;color:inherit;transition:border-color .18s,transform .18s}
+.v-card:hover{border-color:var(--acc);transform:translateY(-2px)}
+.v-play{flex:none;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:15px}
+.v-card:nth-child(2) .v-play{background:var(--jade)}
+.v-meta b{display:block;font-size:14.5px;line-height:1.35;color:var(--ink)}
+.v-meta span{display:block;font-size:12.5px;color:var(--mute);margin-top:2px}
+
+/* Figures & Photo Grids */
+.fig{margin:18px 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--line);box-shadow:0 6px 20px rgba(0,0,0,.08)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4}
+.fig.wide img{aspect-ratio:16/10}
+.fig button:hover img{transform:scale(1.025)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.6;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0;align-items:start}
+.duo .fig{margin:0}
+.mix-split{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;margin:18px 0;align-items:start}
+.mix-split.rev{grid-template-columns:.9fr 1.1fr}
+.mix-split .fig{margin:0}
+
+/* Sticky Right Rail */
+.rail{position:sticky;top:22px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.rail-card h3{font-size:14.5px;letter-spacing:.08em;color:var(--acc);margin-bottom:10px;padding-bottom:7px;border-bottom:1px solid var(--line)}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.toc a{display:flex;gap:8px;align-items:baseline;text-decoration:none;color:var(--ink);font-size:13.8px;line-height:1.5;padding:4px 6px;border-radius:6px;transition:background .15s}
+.toc a:hover{background:var(--tint-acc);color:var(--acc)}
+.toc span{font-family:"Noto Serif TC",serif;font-weight:800;font-size:12px;color:var(--acc);flex:none}
+
+.timeline{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line);display:grid;gap:10px}
+.timeline li{position:relative;font-size:13px;line-height:1.5}
+.timeline li::before{content:"";position:absolute;left:-19px;top:.45em;width:8px;height:8px;border-radius:50%;background:var(--jade);border:2px solid var(--paper)}
+.timeline time{display:block;font-weight:700;color:var(--jade);font-size:12px}
+
+.dossier-dl{margin:0;display:grid;gap:8px;font-size:13.5px}
+.dossier-dl div{display:grid;gap:2px}
+.dossier-dl dt{font-size:11.5px;color:var(--mute);font-weight:700;letter-spacing:.06em}
+.dossier-dl dd{margin:0;line-height:1.55}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+
+/* 4-Card Afterword */
+.afterword{margin:26px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.afterword h2{font-size:clamp(21px,2.6vw,27px);margin-bottom:6px}
+.afterword-sub{margin:0 0 18px;font-size:15px;color:var(--mute)}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.af-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.af-card h3{font-size:17px;color:var(--acc);margin-bottom:7px}
+.af-card:nth-child(2) h3,.af-card:nth-child(3) h3{color:var(--jade)}
+.af-card p{margin:0;font-size:14.8px;line-height:1.72}
+
+footer{max-width:1160px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:13.8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:rgba(10,13,16,.95);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eee;margin-top:14px;font-size:14.5px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid #555;background:#222;color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:#353a3e}
+
+@media(max-width:980px){
+  .layout{grid-template-columns:1fr}
+  .rail{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rarity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .foreword,.cmp-grid,.steps-3,.u3-bar,.iv-top,.video-links,.duo,.mix-split,.mix-split.rev,.af-grid,.rail{grid-template-columns:1fr}
+  .foreword{padding:20px}
+  .rarity-grid{grid-template-columns:1fr}
+  .fig.portrait img{aspect-ratio:4/3}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img,.r-card,.v-card,.iv-photo img{transition:none}
+  .r-card:hover,.v-card:hover,.fig button:hover img,.iv-photo button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・101 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../nanjichang/index.html" aria-current="page"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../nanjichang/index.html" aria-current="page"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2024/11/16</span></div>
+
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/151103.jpg" alt="南機場整宅最具代表性的白色飛天旋轉樓梯，兩側立面夾著數十年間長出的鐵窗與增建">
+  <div class="hero-tools">
+    <button class="pill-btn" type="button" id="hero-zoom" aria-label="放大檢視封面照片">放大封面</button>
+    <button class="pill-btn" type="button" id="theme-btn" aria-label="切換亮色或暗色模式">切換亮／暗色</button>
+  </div>
+  <div class="hero-in">
+    <div class="eyebrow">OPEN HOUSE TAIPEI 2024 · NAN JI CHANG</div>
+    <h1>從飛天旋轉樓梯到公辦都更首例<span>走進南機場整宅駐地工作站</span></h1>
+    <p class="hero-sub">在 1964 年曾是全臺最前衛的現代主義模範社區，走進前義勇警察大隊改設的駐地工作站，對照六十年來從地標公寓到公辦都更示範基地的時代轉折。</p>
+  </div>
+</header>
+
+<div class="meta-bar">
+  <div class="meta-in">
+    <div class="meta-item"><b>活動日期</b>2024 年 11 月 16 日（六）14:30–15:40</div>
+    <div class="meta-item"><b>活動場次</b>打開台北 2024・南機場整宅公辦都更駐地工作站（預約導覽）</div>
+    <div class="meta-item"><b>主責單位</b><a href="https://thurc.taipei/" target="_blank" rel="noopener">臺北市住宅及都市更新中心</a></div>
+    <div class="meta-item"><b>空間地點</b><a href="https://www.google.com/maps/search/%E8%87%BA%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5281%E8%99%9F" target="_blank" rel="noopener">臺北市中正區中華路二段 281 號 1 樓</a></div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <!-- 獨立前言區塊 -->
+  <section class="foreword" aria-label="前言">
+    <div>
+      <div class="foreword-kicker">FOREWORD · 參與契機與現場序曲</div>
+      <h2>為什麼想在這個週末走進南機場駐地工作站？</h2>
+      <p>平常經過南機場，多半只會被夜市的排隊人潮吸引。不過我向來對<b>公共建設</b>與<b>都市更新議題</b>很感興趣，加上前陣子看到新聞，得知南機場整宅終於有第一個更新單元順利完成招商簽約，而且同年四月的 0403 地震又讓老舊整宅的耐震安全成為焦點，心裡便一直很好奇：在商業與住戶都高度密集的社區裡，公辦都更究竟是怎麼一步步推進的？</p>
+      <p>趁著這場週末限定的預約導覽，我第一次走進平時只對社區住戶服務的<b>南機場整宅公辦都更駐地工作站</b>。半個小時的二樓回顧展與專人簡報，把臺北市住都中心進駐近十年的法規眉角與溝通甘苦一次攤開；緊接著走出騎樓，穿過巷弄、旋轉樓梯與中庭花磚，把剛剛在展板上看見的建築史對回真實的生活現場。更意想不到的是，散場前還受邀站在鏡頭前受訪，留下了這趟走讀最特別的紀錄。</p>
+    </div>
+    <aside class="fw-side" aria-label="南機場整宅關鍵數字">
+      <h3>一組數字讀懂南機場整宅</h3>
+      <div class="fw-stats">
+        <div class="fw-stat">
+          <div class="num">1964</div>
+          <div class="lbl">民國 53 年一期完工，滿一甲子的初代集合住宅</div>
+        </div>
+        <div class="fw-stat">
+          <div class="num">2,107 戶</div>
+          <div class="lbl">一至三期總戶數，劃分為 7 個公辦都更單元</div>
+        </div>
+        <div class="fw-stat">
+          <div class="num">92.36%</div>
+          <div class="lbl">單元三 30 天法定期間內創下的高模擬選配率</div>
+        </div>
+        <div class="fw-stat">
+          <div class="num">2015 起</div>
+          <div class="lbl">駐地工作站深耕社區近十年，第一線整合溝通</div>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <!-- 四格現場亮點條 -->
+  <section class="rarity" aria-label="本場限定亮點">
+    <div class="sec-label">
+      <h2>這一場才看得到、聽得到的</h2>
+      <span>平時面向住戶諮詢的駐地空間，在這一天打開了二樓展廳與街區對照視角</span>
+    </div>
+    <div class="rarity-grid">
+      <a class="r-card" href="#s1">
+        <span class="r-tag">限定開箱</span>
+        <h3>原義勇警察大隊廳舍原貌</h3>
+        <p>工作站保留昔日木作扶手、旋轉樓梯與「臺北市義勇警察大隊」木牌，二樓同步展出公辦都更推動回顧展。</p>
+      </a>
+      <a class="r-card" href="#s3">
+        <span class="r-tag">關鍵時間點</span>
+        <h3>單元三簽約後的第一手簡報</h3>
+        <p>2024 年 9 月底單元三剛與將捷完成簽約、震後單元四五剛破 75% 門檻，現場聽見最新推動進度與內幕。</p>
+      </a>
+      <a class="r-card" href="#s4">
+        <span class="r-tag">今昔對照</span>
+        <h3>拿著舊照走進旋轉樓梯與花磚中庭</h3>
+        <p>走出工作站穿梭一、二、三期整宅，拿民國 53 年國慶掛旗的風光舊照，現場比對今日的鐵窗與違建。</p>
+      </a>
+      <a class="r-card" href="#s6">
+        <span class="r-tag">個人彩蛋</span>
+        <h3>意外受訪登上官方紀錄短片</h3>
+        <p>活動中接受住都中心團隊採訪，三段關於公共建設、今昔觀察與防災安全的談話都被剪進官方短片裡。</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- 雙欄工作區 -->
+  <div class="layout">
+    <div class="main-col">
+
+      <!-- Chapter 1 -->
+      <section class="chap" id="s1">
+        <div class="chap-head">
+          <div class="chap-meta"><span class="chap-no">01</span><span class="chap-time">14:25 · 報到與二樓回顧展</span></div>
+          <h2>前義勇警察大隊裡的駐地工作站：走進二樓回顧展</h2>
+        </div>
+        <div class="prose">
+          <p>位在中華路二段 281 號的<b>南機場整宅公辦都更駐地工作站</b>，外觀低調得像一間鄰里辦公室，踏進去才發現處處藏著時代痕跡。這棟建築原本是<b>臺北市義勇警察大隊</b>廳舍，改設為工作站後，並未把內部拆得面目全非，而是保留了原有外觀、轉折木扶手樓梯與二樓牆上那塊斑駁卻仍醒目的木製銜牌。</p>
+          <p>為了這場週末開放，二樓空間特別策劃了《<b>南機場整宅地區公辦都更推動回顧展</b>》。從樓梯口一路延伸到展廳四周，展板完整梳理了臺灣戰後住宅簡史、整建住宅的誕生背景、住都中心自 2015 年進駐以來的十年歷程，以及七個更新單元各自面臨的課題。門口長桌上擺滿了「文化新生地」與「時光停駐所」的活動摺頁，開講前就有不少建築系學生、關心都更的市民與外籍研究訪客在展板前反覆端詳。</p>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="工作站入口的 2024 打開台北專屬識別牌與報到桌，把平時服務住戶的諮詢據點打開給一般市民。"><img src="img/151300.jpg" alt="南機場整宅公辦都更駐地工作站打開台北 2024 活動識別牌"></button>
+            <figcaption><b>期間限定打開：</b>入口玻璃門貼上打開台北粉紅識別牌，標示「文化新生地」場域定位。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph data-cap="上樓轉角完整保留原本的木作扶手與「臺北市義勇警察大隊」木牌，見證空間前世今生。"><img src="img/142646.jpg" alt="保留原義勇警察大隊木牌與木扶手的駐地工作站樓梯間"></button>
+            <figcaption><b>義勇警察大隊舊貌：</b>轉角牆面仍高掛舊時銜牌，與一旁的新建案示意圖形成奇妙對話。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="報到桌上整齊排開的打開台北摺頁與「文化新生地」立牌，午後預約場次陸續湧入觀眾。"><img src="img/142509.jpg" alt="活動報到桌上的打開台北摺頁與文化新生地立牌"></button>
+            <figcaption><b>活動現場：</b>二樓簽到處的打開台北手冊，替這場公辦都更主題拉開序幕。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph data-cap="二樓展區入口主視覺《南機場整宅地區公辦都更推動回顧展》，記錄進駐近十年的推動軌跡。"><img src="img/142524.jpg" alt="南機場整宅地區公辦都更推動回顧展主視覺背板"></button>
+            <figcaption><b>十年回顧展：</b>圓拱形主視覺串起南機場老宅紅磚與未來新社區的想像。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Chapter 2 -->
+      <section class="chap" id="s2">
+        <div class="chap-head">
+          <div class="chap-meta"><span class="chap-no j">02</span><span class="chap-time">14:30 · 專人簡報（上）</span></div>
+          <h2>從 1964 年的前衛地標到急迫改建：整宅為何走到今天？</h2>
+        </div>
+        <div class="prose">
+          <p>下午兩點半，二樓簡報準時開場。講者先從<b>臺北市住都中心</b>的誕生講起：2012 年市府首創「財團法人臺北市都市更新推動中心」，初衷就是因為過去都更由民間建商主導，建商在商言商、追求資產創價，常與住戶需求背道而馳，對南機場整宅或海砂屋這類開發誘因低、整合難度高的社區更缺乏意願。2022 年 5 月 12 日正式轉型為行政法人「<b>臺北市住宅及都市更新中心</b>」後，更把<b>社會住宅</b>與<b>公辦都更</b>綁在一起，透過周邊的青年、莒光、福星等社宅作為中繼安置資源，讓高齡與弱勢住戶不再因為害怕搬遷而卻步。</p>
+          <p>把時間撥回六十年前，<b>南機場一期整宅</b>於民國 53 年（1964 年）完工時，其實是轟動一時的國家級地標。戰後大量人口移入臺北，空地違建林立，每逢颱風水災便災情慘重。在美援與聯合國專家協助下，政府先擬定都市計畫，再引進現代主義建築技術興建整建住宅，安置公共工程拆遷與違建戶。</p>
+          <p>當時官員面臨一個很實際的難題：違建雖然不安全，但空間大；整宅為了壓低造價，每戶坪數僅 <b>6、8 到 10 坪</b>，怎麼讓住戶心甘情願搬進來？答案是把它蓋得比周邊所有房子都更摩登、更有優越感。於是這座五層樓集合住宅配備了當年極為罕見的<b>抽水馬桶</b>、<b>電纜地下化</b>、每層可集中丟棄的<b>垃圾投放口</b>（宛如今日新加坡組屋），還有兼顧美學、採光與通風的<b>飛天旋轉樓梯</b>。國慶期間甚至掛滿國旗，成為招待外賓、友邦使團與華僑參訪的首都門面。</p>
+        </div>
+
+        <!-- 客製元件 1：1964 vs 2024 雙軸對照卡 -->
+        <div class="cmp-grid" aria-label="南機場整宅六十年對照">
+          <div class="cmp-card">
+            <div class="cmp-year">1964 · 民國 53 年完工</div>
+            <h3>全臺最前衛的現代主義模範宅</h3>
+            <ul class="cmp-list">
+              <li><b>基礎設施超前時代：</b>配備汙水處理、抽水馬桶、地下化電纜與集中垃圾投放口。</li>
+              <li><b>地標級建築語彙：</b>五層樓公寓搭配採光通風俱佳的飛天旋轉樓梯與中庭花磚。</li>
+              <li><b>住商便利設計：</b>一樓規劃店面、二期設地下室公有商場，讓數百戶入住即享生活機能。</li>
+              <li><b>售屋不售地機制：</b>早期只售建物、分期償還，大幅降低受安置家庭的購屋門檻。</li>
+            </ul>
+          </div>
+          <div class="cmp-card now">
+            <div class="cmp-year">2024 · 一甲子後的現實課題</div>
+            <h3>從地標走向急迫改建的四大瓶頸</h3>
+            <ul class="cmp-list">
+              <li><b>結構老化與違建增重：</b>一期屬<b>加強磚造</b>，全面私有化後缺乏管委會管理，外推鐵窗與加蓋加重結構負擔，更阻塞火災逃生動線。</li>
+              <li><b>繼承分散聯繫困難：</b>早年住戶子女成家搬離，一戶多人繼承導致產權細碎、改建意願分散。</li>
+              <li><b>容積管制落差：</b>六十年前尚無容積管制，如今依現行法規試算分配，需要大量溝通建立共識。</li>
+              <li><b>成熟商圈續存焦慮：</b>低樓層與夜市周邊商效高，住戶擔心四年施工期流失客源與營業損失。</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="展板〈臺灣住宅簡史〉與〈回顧整建住宅都市再生的歷程〉，將南機場放進戰後臺灣居住政策的大脈絡裡。"><img src="img/142517.jpg" alt="臺灣住宅簡史與整建住宅都市再生歷程展板"></button>
+            <figcaption><b>臺灣住宅簡史：</b>從戰後安置違建戶開始，整建住宅其實就是臺灣第一代公共住宅的雛型。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph data-cap="二樓專人簡報現場，住都中心同仁細數從斯文里三期到南機場整宅的實戰經驗與跨局處協調。"><img src="img/144301.jpg" alt="二樓展廳內住都中心專人進行公辦都更簡報"></button>
+            <figcaption><b>第一線實戰分享：</b>簡報者曾親手走過斯文里三期長達七年多的重建路，談起全臺北 23 處整宅感慨萬千。</figcaption>
+          </figure>
+        </div>
+
+        <div class="callout">
+          <span class="c-title">現場金句筆記：為什麼公辦都更需要跨局處副市長級領軍？</span>
+          都市更新從來不只是蓋新房子。一場整宅重建除了都發局、都更處與建管處，還牽涉公有地與工業地的財政局、地籍整理的地政局、弱勢照顧的社會局、長輩「在家醫療」銜接的衛生局，甚至拆除前治安維護的警察局。由副市長兼任董事長統籌跨局處資源，正是公辦都更得以補上民間開發缺口的關鍵。
+        </div>
+      </section>
+
+      <!-- Chapter 3 -->
+      <section class="chap" id="s3">
+        <div class="chap-head">
+          <div class="chap-meta"><span class="chap-no">03</span><span class="chap-time">14:48 · 專人簡報（下）與模型解說</span></div>
+          <h2>單元三破冰與 7599 藍圖：如何在高密度商圈談出九成選配？</h2>
+        </div>
+        <div class="prose">
+          <p>南機場一、二、三期合計 <b>2,107 戶</b>，原本單棟基地太淺，連地下室停車與一樓大廳都無從規劃。市府因此透過都市計畫細部計畫變更，把部分計畫道路調整為住宅區（改建後仍保留人行步道紋理），將整個南機場整併為 <b>7 個更新單元</b>，並配合<b>捷運萬大線</b>動工與環南市場改建，串起中正萬華舊城區的再生軸線。</p>
+          <p>七個單元裡，為什麼由<b>單元三</b>拔得頭籌？講者笑說早上場次也有人問過這個問題，答案很單純：<b>看住戶意願</b>。2015 年進駐工作站後，團隊先協助住戶成立法定更新會，2021 年第一階段意願調查便衝出 <b>76.3%</b>。為了回應南機場成熟商圈的商業需求，設計團隊甚至替權值足夠的一樓住戶巧思規劃「<b>一樓連通二樓內梯</b>」的延伸營業空間，讓住戶看見超出預期的回饋；2022 年進行模擬選配時，短短 30 天法定期間內選配率就飆上 <b>92.36%</b>。</p>
+          <p>這份高共識最終打動了投資人。2023 年底公告招商後，2024 年 6 月選出最優申請人<b>將捷股份有限公司</b>，並在導覽前不到兩個月的 <b>2024 年 9 月 30 日</b>正式簽約。未來單元三預計興建地上 14 層、地下 4 層大樓，建築立面特別保留了原加強磚造的<b>紅磚意象</b>，更將回饋 <b>27 戶社會住宅</b>，實現「以社宅引導都更、由都更再生社宅」的良性循環。而在 0403 地震後受損的<b>單元四、單元五</b>，也在 4 月 9 日與 5 月 9 日迅速召開說明會，雙雙突破 75% 第一階段門檻，正式接棒起跑。</p>
+        </div>
+
+        <!-- 客製元件 2：7599 藍圖與單元三實績儀表板 -->
+        <div class="blueprint" aria-label="公辦都更 7599 流程與單元三實績">
+          <div class="bp-head">
+            <h3>臺北市「公辦都更 7599」三階段推動機制</h3>
+            <small>從公有地 1.0、整宅 2.0 升級至全面向市民開放的公辦都更流程</small>
+          </div>
+          <div class="steps-3">
+            <div class="step-card">
+              <div class="step-pct">75%</div>
+              <div class="step-title">第一階段：連署進場試算</div>
+              <p class="step-desc">社區意願連署達 75%，即由市府委託專業團隊進場，依當年法規與營建行情完成建築規劃、財務與初步分配試算。</p>
+            </div>
+            <div class="step-card">
+              <div class="step-pct">90%</div>
+              <div class="step-title">第二階段：具體房型模擬選配</div>
+              <p class="step-desc">意願達 90% 啟動模擬選屋，不再只談坪數，而是直接選兩房、三房、車位或店面，連選大選小的<b>找補差額</b>都算清楚。</p>
+            </div>
+            <div class="step-card">
+              <div class="step-pct">90%</div>
+              <div class="step-title">第三階段：公開評選投資人</div>
+              <p class="step-desc">模擬選配率達 90% 代表社區高度成熟，隨即由住都中心對外公開招商，把民間開發商帶進高共識的穩健基地。</p>
+            </div>
+          </div>
+          <div class="u3-bar" aria-label="南機場單元三關鍵實績">
+            <div class="u3-kpi"><strong>76.3%</strong><span>2021 首階段意願</span></div>
+            <div class="u3-kpi"><strong>92.36%</strong><span>30 天模擬選配率</span></div>
+            <div class="u3-kpi"><strong>67.79 億</strong><span>預計總投資效益</span></div>
+            <div class="u3-kpi"><strong>27 戶</strong><span>更新後回饋社宅</span></div>
+          </div>
+        </div>
+
+        <div class="mix-split rev">
+          <figure class="fig portrait">
+            <button type="button" data-ph data-cap="〈南機場整宅單元三推動歷程〉展板，細數從 2015 年進駐、成立更新會到 2024 年 9 月簽約的十年長跑。"><img src="img/142613.jpg" alt="南機場整宅單元三推動歷程直式展板"></button>
+            <figcaption><b>十年一劍：</b>單元三歷經一甲子歲月與近十年整合，寫下公辦都更招商首例。</figcaption>
+          </figure>
+          <div style="display:grid;gap:16px">
+            <figure class="fig">
+              <button type="button" data-ph data-cap="2024 年 9 月 30 日單元三簽約儀式的巨幅合影牆，寫著「舊城新顏再現南機場風華」。"><img src="img/142619.jpg" alt="舊城新顏再現南機場風華單元三簽約合影牆"></button>
+              <figcaption><b>剛落幕的里程碑：</b>簽約還不到兩個月，合影牆成了展廳裡最有溫度的見證。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-ph data-cap="1/200 比例建築模型，直觀對照新建大樓的十四層量體與周邊五層老整宅街廓。"><img src="img/150629.jpg" alt="南機場都更 1/200 建築模型"></button>
+              <figcaption><b>看見未來的尺度：</b>1/200 模型讓抽象的容積與棟距變得一目了然。</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="〈推動都更的心路歷程〉展板，記錄駐地人員如何在誤解、質疑與疫情考驗下累積信任。"><img src="img/142633.jpg" alt="推動都更的心路歷程展板"></button>
+            <figcaption><b>看不見的軟工程：</b>展板詳述無數次客廳會與說明會，都更最難的永遠是人心。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph data-cap="〈南機場六個單元推動課題〉展板前，駐地人員正細心回應參觀民眾的提問。"><img src="img/142718.jpg" alt="駐地人員在南機場單元推動課題展板前解說"></button>
+            <figcaption><b>各單元分進合擊：</b>一旁另有七個單元總覽表，逐一盤點產權與推動進度。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="七個更新單元總覽展板，清楚列出各期戶數、基地面積與目前所處階段。"><img src="img/142658.jpg" alt="南機場單元一至單元七總覽展板"></button>
+            <figcaption><b>七大單元全圖鑑：</b>單元三率先起跑，單元四與單元五也在震後加速推進。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph data-cap="一樓巨幅空拍壁畫，標示出南機場整宅周邊的中正紀念堂、植物園、青年公園與未來捷運萬大線站點。"><img src="img/151304.jpg" alt="南機場整宅與捷運萬大線空拍視角壁畫"></button>
+            <figcaption><b>西區再生軸線：</b>跟著捷運萬大線的延伸，南機場將從交通末梢翻轉為新節點。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Chapter 4 -->
+      <section class="chap" id="s4">
+        <div class="chap-head">
+          <div class="chap-meta"><span class="chap-no j">04</span><span class="chap-time">15:06 · 走出工作站實地走訪</span></div>
+          <h2>步入整宅街廓：飛天旋轉樓梯與一、二、三期的結構差異</h2>
+        </div>
+        <div class="prose">
+          <p>下午三點出頭，大家跟著導覽員步出駐地工作站的騎樓，正式走進南機場街廓。光是在室內看簡報還覺得抽象，一踏進巷弄裡，整宅的建築尺度與生活密度立刻撲面而來。</p>
+          <p>導覽員一邊帶著我們穿過三期、遠望二期再往一期移動，一邊點出關鍵的結構差異：較晚完工的<b>二期與三期</b>採用<b>鋼筋混凝土造（RC）</b>，耐震強度相對較佳，但最大挑戰是社區過度密集，衍生出嚴重的<b>消防與逃生疑慮</b>；而最早完工的<b>一期</b>則是<b>加強磚造</b>，歷經六十年風霜後結構強度已明顯不足，0403 地震後單元四出現鋼筋外露與災損，便是現實警訊。由於加強磚造本身的結構本質難以靠局部補強徹底改善，唯有透過都更重建，才能真正保障居住安全。</p>
+          <p>走到一期深處抬頭仰望，那座在建築史上赫赫有名的<b>白色飛天旋轉樓梯</b>就矗立在眼前。當年為了節省空間同時兼顧各戶採光與通風，設計師大膽採用幾何旋轉梯體，純白階梯在灰暗的巷弄裡依然自帶雕塑感。然而左右兩側緊貼著外推的鐵皮、雜物與層層鐵窗，導覽員舉起當年完工與國慶掛旗的歷史老照片一比對，現場所有人都忍不住輕嘆：如果剝除那些為了生活不得不長出來的違建與招牌，六十年前的南機場，其實真的是一座非常漂亮的現代社區。</p>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="午後三點，大家在「南機場整宅公辦都更駐地工作站」招牌下整隊出發，準備展開實地街區走讀。"><img src="img/150641.jpg" alt="民眾在南機場整宅公辦都更駐地工作站騎樓集合出發"></button>
+            <figcaption><b>走進真實現場：</b>從冷氣展廳踏入人聲鼎沸的中華路二段騎樓，把圖紙對回街道。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph data-cap="穿梭巷弄仰望南機場最具代表性的白色飛天旋轉樓梯，雕塑般的幾何線條與周邊增建形成強烈反差。"><img src="img/151103.jpg" alt="南機場整宅白色飛天旋轉樓梯"></button>
+            <figcaption><b>飛天旋轉樓梯：</b>六十年前兼顧採光、通風與美學的前衛設計，至今仍是南機場最迷人的建築地標。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Chapter 5 -->
+      <section class="chap" id="s5">
+        <div class="chap-head">
+          <div class="chap-meta"><span class="chap-no">05</span><span class="chap-time">15:35 · 一期中庭與花磚巡禮</span></div>
+          <h2>十字花磚與圓形噴水池：藏在日常裡的 1964 現代主義遺韻</h2>
+        </div>
+        <div class="prose">
+          <p>導覽尾聲來到單元三周邊合影收束，我沒有急著離開，反而多留了一會兒走進中庭與二樓斜坡廊道細看。當視線越過一樓忙碌的商販與停滿機車的巷口，中庭裡的建築語彙竟然完整保留著半世紀前的優雅秩序。</p>
+          <p>正中央是一座如今已停水的<b>圓形馬賽克噴水池</b>，四周環繞著刷成紅綠配色的<b>緩坡步道</b>，不靠電梯也能讓推車與長輩順暢往返各棟之間。沿著廊道內側望去，整面牆由無數塊<b>十字形水泥空心花磚</b>砌成，既保有隱私，又讓微風與自然光穿透走廊。仰起頭，斑駁的水泥塔樓、成排晾曬的衣物與外推的綠色鐵窗層層疊疊，構成臺北極為罕見的立體生活圖景：它既是亟待更新的高齡老宅，也是見證臺灣戰後現代建築理想的活標本。</p>
+        </div>
+
+        <figure class="fig wide">
+          <button type="button" data-ph data-cap="從斜坡廊道俯瞰南機場一期中庭全景：紅綠欄杆、圓形噴水池與兩側密集的生活陽台同框。"><img src="img/153612.jpg" alt="南機場整宅紅綠欄杆斜坡道與圓形中庭噴水池"></button>
+          <figcaption><b>中庭的立體動線：</b>紅綠配色的緩坡廊道環繞圓形噴水池，是 1960 年代極具巧思的公共空間設計。</figcaption>
+        </figure>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="近距離細看十字形水泥空心花磚牆，兼顧通風、採光與遮陽，是戰後現代主義建築的經典細節。"><img src="img/153605.jpg" alt="南機場整宅十字形水泥空心花磚牆近景"></button>
+            <figcaption><b>會呼吸的牆面：</b>十字空心花磚讓光影與涼風自由穿過長廊，至今依然耐看。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph data-cap="中庭正中央的圓形藍色馬賽克噴水池遺構，保留著當年模範社區的公共廣場想像。"><img src="img/153600.jpg" alt="南機場整宅中庭圓形噴水池遺構"></button>
+            <figcaption><b>時代的圓心：</b>昔日水花飛濺的噴水池如今靜靜停駐，周邊仍保有開闊的鄰里中庭。</figcaption>
+          </figure>
+        </div>
+
+        <div class="mix-split">
+          <figure class="fig">
+            <button type="button" data-ph data-cap="由中庭另一側回望，現代主義水泥塔樓與兩旁長滿鐵窗、冷氣機與遮雨棚的立面交錯共存。"><img src="img/153630.jpg" alt="南機場整宅中庭全景與現代主義塔樓"></button>
+            <figcaption><b>秩序與生長之間：</b>幾何理性的原始骨架，承載了數百戶家庭六十年間不斷往外生長的生活痕跡。</figcaption>
+          </figure>
+          <figure class="fig portrait">
+            <button type="button" data-ph data-cap="仰望多層樓高的整面花磚立面，走廊上掛滿居民日常衣物，是南機場最真實的日常切片。"><img src="img/153651.jpg" alt="仰望南機場整宅多層花磚立面與陽台日常"></button>
+            <figcaption><b>垂直的社區生活：</b>在未來改建啟動前，這些光影與日常都是稍縱即逝的城市記憶。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Chapter 6: 鏡頭前的現場見證（受訪專欄 + 兩支官方影片） -->
+      <section class="chap" id="s6">
+        <div class="chap-head">
+          <div class="chap-meta"><span class="chap-no j">06</span><span class="chap-time">現場番外 · 官方鏡頭紀錄</span></div>
+          <h2>鏡頭前的現場見證：意外受訪與官方紀錄短片</h2>
+        </div>
+        <div class="prose">
+          <p>原本只是抱著好奇心來聽簡報、看建築，沒想到活動現場正好有臺北市住都中心的攝影團隊在紀錄打開台北花絮，還邀請我站在二樓回顧展主視覺前接受訪談。後來看到官方頻道釋出的兩支短片，才發現自己當時脫口而出的三段想法竟然都被完整剪進去了，替這場週末走讀留下最難忘的紀念。</p>
+        </div>
+
+        <!-- 客製元件 3：個人受訪紀錄專欄 + 影片卡片 -->
+        <div class="iv-box" aria-label="個人受訪紀錄與官方短片">
+          <div class="iv-top">
+            <figure class="iv-photo">
+              <button type="button" data-ph data-cap="在南機場駐地工作站二樓回顧展背板前接受臺北市住都中心採訪的畫面截圖。"><img src="img/interview.jpg" alt="作者於南機場工作站接受打開台北 2024 官方訪談畫面"></button>
+              <figcaption>官方訪談短片畫面截圖（點圖放大）</figcaption>
+            </figure>
+            <div class="iv-intro">
+              <span class="iv-badge">IN THE OFFICIAL FILM · 本人受訪實錄</span>
+              <h3>我在鏡頭前留下的三段現場觀察</h3>
+              <p>面對「為什麼前來」、「最印象深刻的環節」與「對都更的想法」三個提問，我把當天從展廳走到巷弄最直覺的震撼說了出來。</p>
+            </div>
+          </div>
+
+          <div class="iv-quotes">
+            <div class="iv-quote">
+              <small>Q1 · 吸引前來的原因（00:40 – 00:56）</small>
+              <p>「本身對這種<b>公共建設</b>或者是<b>都更議題</b>是蠻有興趣的，那最近就知道南機場它這邊有一個單元，它是有跟廠商簽約，那我就是蠻好奇，就是想要來這個空間，然後進一步瞭解。」</p>
+            </div>
+            <div class="iv-quote">
+              <small>Q2 · 最印象深刻的環節（01:46 – 01:59）</small>
+              <p>「經過一些建物，就可以看到蠻多違建的。然後在導覽的過程中，也有把以前的<b>舊照片</b>呈現給我們看，就可以看到以前沒有招牌、沒有那些違建的時候，是<b>蠻漂亮的一個環境</b>。」</p>
+            </div>
+            <div class="iv-quote">
+              <small>Q3 · 對都更的想法與期許（02:26 – 02:40）</small>
+              <p>「我們沒有碰到災害之前，我們是不會瞭解到<b>這個建物對我們的安全是多麼重要的</b>。一個商業密集的地方，然後那麼多住戶住在這裡，然後還可以推動（都更），我是覺得是非常厲害。」</p>
+            </div>
+          </div>
+
+          <div class="video-links">
+            <a class="v-card" href="https://www.youtube.com/shorts/vb86oXP9UH0" target="_blank" rel="noopener">
+              <span class="v-play" aria-hidden="true">▶</span>
+              <span class="v-meta">
+                <b>打開台北 2024：南機場工作站參觀民眾訪談</b>
+                <span>住心+ 臺北市住都中心・2 分 53 秒（含本人三段受訪）</span>
+              </span>
+            </a>
+            <a class="v-card" href="https://www.youtube.com/shorts/vgLwIyagWmE" target="_blank" rel="noopener">
+              <span class="v-play" aria-hidden="true">▶</span>
+              <span class="v-meta">
+                <b>打開台北 2024：南機場工作站活動花絮</b>
+                <span>住心+ 臺北市住都中心・1 分 32 秒（展覽、簡報與街區導覽實況）</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Sticky Right Rail -->
+    <aside class="rail" aria-label="本場導覽檔案欄">
+      <div class="rail-card">
+        <h3>章節目錄 TOC</h3>
+        <ul class="toc">
+          <li><a href="#s1"><span>01</span>前義勇警察大隊裡的駐地工作站</a></li>
+          <li><a href="#s2"><span>02</span>從 1964 前衛地標到急迫改建</a></li>
+          <li><a href="#s3"><span>03</span>單元三破冰與 7599 推動藍圖</a></li>
+          <li><a href="#s4"><span>04</span>飛天旋轉樓梯與結構差異</a></li>
+          <li><a href="#s5"><span>05</span>十字花磚與圓形噴水池中庭</a></li>
+          <li><a href="#s6"><span>06</span>鏡頭前的現場見證與官方短片</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>現場時間軸 TIMELINE</h3>
+        <ul class="timeline">
+          <li><time>14:25</time>抵達中華路二段 281 號，參觀二樓十年回顧展與舊義警大隊木牌</li>
+          <li><time>14:32</time>住都中心專人簡報開場：從整宅建築史談到跨局處公辦都更</li>
+          <li><time>14:50</time>解析單元三 92.36% 選配率、將捷簽約與 7599 專案流程</li>
+          <li><time>15:06</time>細看 1/200 建築模型，步出騎樓展開街區實地走訪</li>
+          <li><time>15:11</time>穿梭三期、二期至一期，仰望白色飛天旋轉樓梯並比對老照片</li>
+          <li><time>15:36</time>走進一期中庭與斜坡廊道，記錄圓形噴水池與十字空心花磚</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>空間與單位檔案 DOSSIER</h3>
+        <dl class="dossier-dl">
+          <div><dt>空間名稱</dt><dd>南機場整宅公辦都更駐地工作站（Nan Ji Chang Neighbor Hub）</dd></div>
+          <div><dt>建築前身</dt><dd>臺北市義勇警察大隊廳舍</dd></div>
+          <div><dt>完工年份</dt><dd>南機場一期整宅 1964 年（民國 53 年）完工</dd></div>
+          <div><dt>指標進度</dt><dd>單元三於 2024/09/30 與將捷股份簽約；單元四、五震後皆破 75% 門檻</dd></div>
+          <div><dt>參考連結</dt><dd><a href="https://www.opentaipei.org/house/2024NanJiChang" target="_blank" rel="noopener">打開台北 2024 活動頁</a></dd></div>
+        </dl>
+      </div>
+
+      <div class="rail-card">
+        <h3>關鍵詞 THEMES</h3>
+        <div class="tags">
+          <span>南機場整宅</span>
+          <span>公辦都更 7599</span>
+          <span>飛天旋轉樓梯</span>
+          <span>十字空心花磚</span>
+          <span>加強磚造</span>
+          <span>單元三簽約</span>
+          <span>捷運萬大線</span>
+          <span>社會住宅中繼</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 散場後記（4 張反思卡） -->
+  <section class="afterword" aria-label="散場後記">
+    <h2>散場後記：在拆與留之間，重新看懂一座老社區</h2>
+    <p class="afterword-sub">離開中庭時，夜市攤位正準備亮燈。同一片街區裡，同時住著六十年前的理想與六十年後的現實。</p>
+    <div class="af-grid">
+      <div class="af-card">
+        <h3>建築的起點，往往比我們以為的更前衛</h3>
+        <p>沒看過老照片與中庭花磚，很難想像南機場曾是全臺最摩登的示範宅。今日眼中的雜亂並非設計失敗，而是小坪數空間面對人口成長與缺乏管理的漫長結果。</p>
+      </div>
+      <div class="af-card">
+        <h3>都更最難的不是蓋樓，是把人安頓好</h3>
+        <p>從一樓連通二樓的商業巧思，到串聯周邊社宅做高齡中繼安置與在家醫療，公辦都更之所以需要駐地十年，正是為了把每戶家庭的生活顧慮一一接住。</p>
+      </div>
+      <div class="af-card">
+        <h3>安全總在災害來臨前最容易被忽略</h3>
+        <p>站在加強磚造與密布鐵窗的巷弄裡，0403 地震後的補強痕跡與消防逃生課題變得無比具體。對高密度老舊社區而言，推動重建不只是市容翻新，更是跟時間賽跑。</p>
+      </div>
+      <div class="af-card">
+        <h3>記錄正在轉變的南機場</h3>
+        <p>單元三即將進入法定重建程序，未來的南機場終將換上保留紅磚意象的新面貌。很慶幸在這個關鍵節點走進現場，用雙腳、相機與一段意外的訪談，留住它轉身前的模樣。</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div>2024/11/16 打開台北・南機場整宅公辦都更駐地工作站走讀筆記</div>
+  <div>照片皆為現場實拍（含官方訪談畫面截圖），點擊任一圖片可放大瀏覽</div>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a href="../backto1920/index.html"><small>‹ 較新的一場・2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a><a class="nx" href="../bethany/index.html"><small>較早的一場・2024/11/09 ›</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<!-- Lightbox -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button type="button" id="lbp" aria-label="上一張">‹</button>
+    <span id="lbcap"></span>
+    <button type="button" id="lbn" aria-label="下一張">›</button>
+    <button type="button" id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  /* Theme toggle */
+  const root = document.documentElement;
+  const tbtn = document.getElementById('theme-btn');
+  const saved = localStorage.getItem('yr-theme');
+  if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  const syncLabel = () => {
+    const cur = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+    tbtn.textContent = cur === 'dark' ? '切換亮色' : '切換暗色';
+  };
+  syncLabel();
+  tbtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('yr-theme', next);
+    syncLabel();
+  });
+
+  /* Lightbox */
+  const lb = document.getElementById('lb');
+  const im = document.getElementById('lbi');
+  const cp = document.getElementById('lbcap');
+  const heroImg = document.querySelector('.hero-bg');
+  const items = [{ src: heroImg.getAttribute('src'), cap: '封面：南機場一期整宅經典白色飛天旋轉樓梯，兩側立面見證六十年的時代變遷。' }];
+  document.querySelectorAll('button[data-ph]').forEach(b => {
+    const idx = items.length;
+    const img = b.querySelector('img');
+    items.push({ src: img.getAttribute('src'), cap: b.dataset.cap || img.alt || '' });
+    b.dataset.idx = idx;
+  });
+  let cur = 0;
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    const x = items[cur];
+    im.src = x.src;
+    im.alt = x.cap;
+    cp.textContent = `${x.cap}　（${cur + 1}/${items.length}）`;
+  };
+  const openAt = i => { show(i); lb.classList.add('on'); document.getElementById('lbx').focus(); };
+  document.getElementById('hero-zoom').addEventListener('click', () => openAt(0));
+  document.querySelector('main').addEventListener('click', e => {
+    const b = e.target.closest('button[data-ph]');
+    if (b) openAt(+b.dataset.idx);
+  });
+  document.getElementById('lbp').onclick = () => show(cur - 1);
+  document.getElementById('lbn').onclick = () => show(cur + 1);
+  const close = () => lb.classList.remove('on');
+  document.getElementById('lbx').onclick = close;
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  document.addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+}
+</script>
+</body>
+</html>
