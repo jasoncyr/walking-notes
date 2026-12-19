@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 細雨綿綿的十一月平日上午，穿過芳蘭路 51 號如葫蘆口般的門禁入口，走進平時不對外開放的百年臺大農場園藝分場，從早茶品飲、精油護唇膏實作到戴斗笠走讀高畦菜園的五感現場筆記
+   IDEA: 以「植物標本誌與溫室田野手札」為設計隱喻，結合溫室細紋底紙、標本索引卡、雙茶實驗室對照卡、芳香配方單與奇珍標本櫃，呈現都市裡難得一見的田園科學與生活智慧
+   PICTURE: 頂部滿版大圖（從二樓走廊俯瞰雨中園藝分場的木質休憩平台、高畦菜園與遠方霧氣繚繞的芳蘭山）
+   COLOUR & TYPE: 溫室紙白 #f4f6f0、標本卡白 #fbfcf8、墨松深灰 #18231d、森林園藝綠 #245c3e（主色關鍵詞加粗標記）、土壤陶磚橘 #b0562c、蜂蠟琥珀金 #a4771f；Noto Serif TC 標題 + Noto Sans TC 內文
+   LAYOUT: 滿版 Hero（精煉簡介＋4 格數據）＋ 活動資訊列 ＋ 獨立前言區塊 ＋ 五感採集條 ＋ 4 格場次限定亮點 ＋ 雙欄工作區（左側 6 章節長文、3 組專屬客製視覺元件與精選圖組；右側黏性目錄、時間軸與檔案卡）＋ 4 格散場後記 ＋ 全站互動燈箱 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f4f6f0,#101613);
+  --paper:light-dark(#fbfcf8,#17201b);
+  --ink:light-dark(#18231d,#e8efe9);
+  --mute:light-dark(#56665d,#98aba0);
+  --acc:light-dark(#245c3e,#79c99b);
+  --terra:light-dark(#b0562c,#e6956c);
+  --wax:light-dark(#9a6f1a,#e2ba5c);
+  --tint:light-dark(#e7f0ea,#1b2b22);
+  --warm:light-dark(#f3ede2,#251f18);
+  --sand:light-dark(#eef1e6,#1d2621);
+  --line:light-dark(#d5ddd2,#29382f);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.85 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(470px,70vh,660px);display:flex;align-items:flex-end;background:#111d16;color:#f4f7f2;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(.96)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,22,16,.22) 0%,rgba(12,22,16,.56) 50%,rgba(10,18,14,.94) 100%)}
+.hero-tools{position:absolute;top:18px;right:max(3vw,16px);z-index:3;display:flex;gap:8px;flex-wrap:wrap}
+.hero-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.32);background:rgba(15,28,20,.64);backdrop-filter:blur(8px);color:#f3f7f4;font:500 13px/1 "Noto Sans TC",sans-serif;cursor:pointer;min-height:36px;transition:background .18s,border-color .18s}
+.hero-btn:hover{background:rgba(36,92,62,.86);border-color:rgba(255,255,255,.65)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1140px;margin:0 auto;padding:64px max(4vw,18px) 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:#b2e2c4;font-weight:700;margin-bottom:12px}
+.eyebrow::before{content:"";width:24px;height:2px;background:#e2ba5c}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.16;font-weight:800;letter-spacing:.01em}
+.hero h1 span{display:block;font-size:clamp(19px,2.7vw,30px);font-weight:600;color:#dce9df;margin-top:8px}
+.hero-sub{margin:16px 0 0;max-width:58ch;font-size:16.5px;line-height:1.75;color:rgba(244,247,242,.93)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:26px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
+.hstat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:10px 13px}
+.hstat small{display:block;font-size:11.5px;letter-spacing:.09em;color:#b2e2c4;margin-bottom:2px}
+.hstat strong{display:block;font-size:14.5px;font-weight:700;color:#fff}
+
+/* Meta bar */
+.meta-bar{background:#14221a;color:#d6e3da;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid var(--line)}
+.meta-in{max-width:1140px;margin:0 auto;padding:15px max(4vw,18px);display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px 24px;font-size:13.8px;line-height:1.55}
+.meta-item b{display:block;font-size:11.5px;letter-spacing:.09em;color:#e2ba5c;margin-bottom:2px}
+.meta-item a{color:#eef7f1;text-decoration:underline;text-underline-offset:3px}
+
+/* Container */
+.wrap{max-width:1140px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Independent Preface */
+.preface{margin:34px 0 26px;padding:28px 30px;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:12px;position:relative;overflow:hidden}
+.preface::before{content:"HERBARIUM NOTE · 1924–2024";position:absolute;top:14px;right:18px;font:700 11px/1 ui-monospace,monospace;letter-spacing:.14em;color:var(--mute);opacity:.75}
+.pref-kicker{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--terra);margin-bottom:8px}
+.preface h2{font-size:clamp(21px,2.8vw,28px);line-height:1.35;margin-bottom:12px}
+.preface p{margin:.65em 0;font-size:16.2px;max-width:76ch}
+.preface p:last-child{margin-bottom:0}
+.preface b,.prose b,.prose strong,.callout b,.lab-card b,.formula-box b,.spec-item b{color:var(--acc);font-weight:700}
+
+/* Custom Component 1: Five Senses Ribbon */
+.senses{margin:0 0 28px;padding:18px 20px;background:var(--tint);border:1px solid var(--line);border-radius:12px}
+.senses-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;margin-bottom:12px}
+.senses-head h2{font-size:18px;color:var(--acc)}
+.senses-head span{font-size:13px;color:var(--mute)}
+.senses-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.sense-pill{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:12px 13px}
+.sense-pill small{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--acc);padding:2px 7px;border-radius:999px;margin-bottom:6px}
+.sense-pill:nth-child(2) small{background:var(--terra)}
+.sense-pill:nth-child(3) small{background:var(--wax)}
+.sense-pill:nth-child(4) small{background:#3c6e71}
+.sense-pill:nth-child(5) small{background:#6b4c7a}
+.sense-pill strong{display:block;font-family:"Noto Serif TC",serif;font-size:15px;margin-bottom:3px}
+.sense-pill p{margin:0;font-size:13px;line-height:1.52;color:var(--mute)}
+
+/* 4-Card Rarity / Highlight Strip */
+.rarity{margin:0 0 34px}
+.rarity-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 16px;margin-bottom:14px}
+.rarity-head h2{font-size:clamp(19px,2.4vw,24px)}
+.rarity-head span{font-size:13.5px;color:var(--mute)}
+.rarity-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rcard{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:15px 16px}
+.rcard:nth-child(2){border-top-color:var(--terra)}
+.rcard:nth-child(3){border-top-color:var(--wax)}
+.rcard:nth-child(4){border-top-color:var(--acc)}
+.rcard .rtag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--acc);padding:2px 7px;border-radius:4px;margin-bottom:8px}
+.rcard:nth-child(2) .rtag{background:var(--terra)}
+.rcard:nth-child(3) .rtag{background:var(--wax)}
+.rcard h3{font-size:16.5px;line-height:1.38;margin-bottom:6px}
+.rcard p{margin:0;font-size:13.8px;line-height:1.62;color:var(--mute)}
+
+/* 2-Column Workspace */
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 268px;gap:34px;align-items:start;padding-bottom:36px}
+.main-col{min-width:0}
+
+/* Chapters */
+.chapter{padding:34px 0;border-top:1px solid var(--line)}
+.chapter:first-of-type{padding-top:6px;border-top:none}
+.ch-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.ch-no{display:inline-flex;align-items:center;justify-content:center;padding:2px 9px;border-radius:4px;background:var(--acc);color:#fff;font:700 12.5px/1.3 ui-monospace,monospace;letter-spacing:.08em}
+.ch-time{font-size:13px;color:var(--mute);font-weight:500}
+.ch-tag{font-size:11.5px;font-weight:700;color:var(--terra);background:var(--warm);border:1px solid var(--line);padding:1px 8px;border-radius:4px}
+.prose h2{font-size:clamp(22px,2.8vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.82em 0;font-size:16.4px}
+.prose ul{margin:12px 0;padding-left:1.25em}
+.prose li{margin:.45em 0;font-size:15.8px}
+.prose li::marker{color:var(--terra)}
+
+/* Callout */
+.callout{margin:18px 0;padding:15px 18px;background:var(--warm);border-left:4px solid var(--terra);border-radius:0 10px 10px 0;font-size:15px;line-height:1.72}
+.callout.green{background:var(--tint);border-left-color:var(--acc)}
+.callout .cl-title{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--terra);margin-bottom:4px}
+.callout.green .cl-title{color:var(--acc)}
+
+/* Custom Component 2: Tea & Botanical Lab Comparison */
+.lab-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.lab-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px;position:relative}
+.lab-card .lab-badge{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:#fff;background:var(--acc);padding:2px 8px;border-radius:4px;margin-bottom:8px}
+.lab-card.grass .lab-badge{background:var(--terra)}
+.lab-card h3{font-size:18px;margin-bottom:8px}
+.lab-card ul{margin:0;padding-left:1.15em}
+.lab-card li{font-size:14.4px;line-height:1.65;margin:.38em 0}
+.lab-card .lab-num{margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:13.2px;color:var(--mute)}
+
+/* Custom Component 3: Apothecary Formula Sheet */
+.formula-box{margin:20px 0;padding:20px 22px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--wax);border-radius:10px}
+.formula-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;margin-bottom:14px;padding-bottom:10px;border-bottom:1px dashed var(--line)}
+.formula-head h3{font-size:18px;color:var(--ink)}
+.formula-head span{font-size:12px;letter-spacing:.08em;color:var(--wax);font-weight:700}
+.formula-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fcol{background:var(--sand);border:1px solid var(--line);border-radius:8px;padding:14px 15px}
+.fcol h4{font-size:16px;color:var(--acc);margin-bottom:8px}
+.fcol table{width:100%;border-collapse:collapse;font-size:13.8px}
+.fcol th,.fcol td{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+.fcol th{color:var(--mute);font-weight:600;font-size:12.5px}
+.fcol tr:last-child td{border-bottom:none}
+.fcol .fnote{margin:10px 0 0;font-size:13px;color:var(--mute);line-height:1.58}
+
+/* Custom Component 4: Botanical Specimen Cabinet */
+.spec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.spec-item{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:8px;padding:14px 15px}
+.spec-item:nth-child(2){border-left-color:var(--wax)}
+.spec-item:nth-child(3){border-left-color:var(--terra)}
+.spec-item:nth-child(4){border-left-color:#2b7a9b}
+.spec-item small{display:block;font-size:11.5px;font-weight:700;letter-spacing:.08em;color:var(--mute);margin-bottom:3px}
+.spec-item h4{font-size:16.5px;margin-bottom:5px}
+.spec-item p{margin:0;font-size:14px;line-height:1.62;color:var(--mute)}
+
+/* Figures & Photo Layouts */
+.fig{margin:18px 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--line);position:relative;box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4;object-fit:cover}
+.fig.wide img{aspect-ratio:16/10;object-fit:cover}
+.fig button:hover img{transform:scale(1.025)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.6;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0;align-items:start}
+.duo .fig{margin:0}
+.mix-split{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;margin:18px 0;align-items:start}
+.mix-split .fig{margin:0}
+.mix-split.rev{grid-template-columns:.85fr 1.15fr}
+
+/* Sticky Right Rail */
+.rail{position:sticky;top:20px;display:grid;gap:14px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px}
+.rail-card h3{font-size:13px;font-family:"Noto Sans TC",sans-serif;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:10px;padding-bottom:7px;border-bottom:1px dashed var(--line)}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toc a{display:grid;grid-template-columns:24px 1fr;gap:6px;text-decoration:none;color:var(--ink);font-size:13.6px;line-height:1.45;padding:4px 6px;border-radius:6px;transition:background .15s}
+.toc a:hover{background:var(--tint);color:var(--acc)}
+.toc span{font:700 12px/1.5 ui-monospace,monospace;color:var(--terra)}
+
+.tl{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid var(--line);display:grid;gap:9px}
+.tl li{position:relative;font-size:13px;line-height:1.48;color:var(--mute)}
+.tl li::before{content:"";position:absolute;left:-17px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--acc);border:2px solid var(--paper)}
+.tl b{display:block;font-size:12px;color:var(--ink);font-family:ui-monospace,monospace}
+
+.dossier-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:13.2px;line-height:1.55;color:var(--mute)}
+.dossier-list b{display:block;color:var(--ink);font-size:13.6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--acc);border:1px solid var(--line);font-weight:500}
+
+/* Afterword */
+.afterword{margin:12px 0 24px;padding:28px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.afterword-head{margin-bottom:18px}
+.afterword-head h2{font-size:clamp(22px,2.8vw,28px);margin-bottom:6px}
+.afterword-head p{margin:0;color:var(--mute);font-size:15px}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.af-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:18px}
+.af-card h3{font-size:17px;color:var(--acc);margin-bottom:8px}
+.af-card p{margin:0;font-size:14.8px;line-height:1.72}
+
+footer{max-width:1140px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:13.8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:rgba(10,14,12,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:18px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 120px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#edf2ee;margin-top:12px;font-size:14.5px;max-width:920px;text-align:center}
+#lb .cap{flex:1;line-height:1.55}
+#lb .cnt{font:600 12.5px/1 ui-monospace,monospace;color:#b2e2c4;white-space:nowrap}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.08);color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:rgba(36,92,62,.85)}
+
+@media(max-width:980px){
+  .workspace{grid-template-columns:1fr;gap:24px}
+  .rail{position:static;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .senses-row{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+  .rarity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:720px){
+  .hero-stats,.rarity-grid,.lab-grid,.formula-cols,.spec-grid,.duo,.mix-split,.mix-split.rev,.af-grid{grid-template-columns:1fr}
+  .preface{padding:22px 20px}
+  .preface::before{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img{transition:none}
+  .fig button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・107 場</p></div><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html" aria-current="page"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026–27 冬</li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 秋</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 夏</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 春</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2025–26 冬</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 秋</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 春</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2024–25 冬</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 秋</li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html" aria-current="page"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 夏</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 春</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2023 秋</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2024/11/21</span></div>
+
+<header class="hero" id="top">
+  <img class="hero-bg" src="img/113735.jpg" alt="從二樓走廊俯瞰雨中的臺大農場園藝分場，木質休憩平台、高畦菜園與遠方霧氣繚繞的芳蘭山盡收眼底">
+  <div class="hero-tools">
+    <button type="button" class="hero-btn" id="hero-zoom" aria-label="放大檢視封面大圖">放大封面</button>
+    <button type="button" class="hero-btn" id="theme-toggle" aria-label="切換亮色或暗色模式">切換亮／暗色</button>
+  </div>
+  <div class="hero-in">
+    <div class="eyebrow">OPEN HOUSE NTUs · 2024.11.21 THURSDAY MORNING</div>
+    <h1>在兩百億黃金地段戴斗笠種菜<span>走進百年臺大農場園藝分場工作坊</span></h1>
+    <p class="hero-sub">穿過芳蘭路如葫蘆口般的門禁大門，在大安區 3.41 公頃的百年都市秘境裡，用一整個細雨上午串起香草茶品飲、精油護唇膏實作與田園五感尋寶。</p>
+    <div class="hero-stats">
+      <div class="hstat"><small>活動日期</small><strong>2024/11/21（四）10:00–12:40</strong></div>
+      <div class="hstat"><small>場域尺度</small><strong>大安區 3.41 公頃・百年農場</strong></div>
+      <div class="hstat"><small>開放門檻</small><strong>門禁管制區・20 人預約限定</strong></div>
+      <div class="hstat"><small>五感收穫</small><strong>雙茶品飲・護唇舒緩膏雙手作</strong></div>
+    </div>
+  </div>
+</header>
+
+<div class="meta-bar">
+  <div class="meta-in">
+    <div class="meta-item"><b>主辦單位</b>打開台大 Open House NTUs × 臺大農場園藝分場</div>
+    <div class="meta-item"><b>領路團隊</b>鍾秀媚技正・志工導覽老師群</div>
+    <div class="meta-item"><b>活動地點</b><a href="https://www.google.com/maps/search/%E5%8F%B0%E5%8C%97%E5%B8%82%E5%A4%A7%E5%AE%89%E5%8D%80%E8%8A%B3%E8%98%AD%E8%B7%AF51%E8%99%9F" target="_blank" rel="noopener">臺大農場園藝分場（大安區芳蘭路 51 號）</a></div>
+    <div class="meta-item"><b>材料費與形式</b>現場材料費 NT$100・室內品飲與 DIY＋雨中田園導覽</div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="preface" aria-label="前言">
+    <div class="pref-kicker">PREFACE · 走進連校友都陌生的校園邊疆</div>
+    <h2>臺北連陰二十四天後，在蟾蜍山下推開一扇平日鎖著的門</h2>
+    <p>距離公館商圈只有十分鐘腳程，轉進芳蘭路卻像是換了另一座城市。<b>臺大農場園藝分場</b>平日屬於<b>門禁管制區</b>，不對外開放，連選修《田園體驗》課程的臺大學生，學期一結束門禁卡便會失效；入口窄得像<b>葫蘆口</b>，讓許多畢業二三十年的校友至今仍不知道，校園東南角竟然藏著一片與臺灣科技大學校地相當的 <b>3.41 公頃田園秘境</b>。</p>
+    <p>這天恰逢臺大附設農業試驗場創立<b>一百週年（1924–2024）</b>，也是臺北連續陰雨二十四天、剛歷經颱風洗禮的平日上午。場內沒有刻意粉飾的觀光佈景，只有被風雨修剪後的真實作物、自給自足的公務員日常，以及從味蕾、指尖一路延伸到泥土氣息的兩小時四十分鐘深度體驗。</p>
+  </section>
+
+  <section class="senses" aria-label="五感體驗總覽">
+    <div class="senses-head">
+      <h2>一場為人類五感設計的田園工作坊</h2>
+      <span>從教室茶香到雨中菜畦，每一種感官都有專屬任務</span>
+    </div>
+    <div class="senses-row">
+      <div class="sense-pill"><small>味覺</small><strong>先喝早上茶</strong><p>品飲無糖卻回甘的紓壓香草茶，與陰乾三年的即溶燒仙草。</p></div>
+      <div class="sense-pill"><small>嗅覺</small><strong>真精油與大地味</strong><p>分辨純植物精油與化學香精，輕搓九層塔葉片再聞掌心。</p></div>
+      <div class="sense-pill"><small>觸覺</small><strong>手作與農事</strong><p>隔水融化蜂蠟灌模、壓古早汲水器、親手折月桃葉包粽。</p></div>
+      <div class="sense-pill"><small>視覺</small><strong>高畦與奇花異果</strong><p>仰望大安區紅磚大樓旁的菜園，見識關刀豆與土耳其藍種子。</p></div>
+      <div class="sense-pill"><small>聽覺</small><strong>雨聲、鳥鳴與竹笛</strong><p>聽大冠鷲盤旋與雨打斗笠，還有自製竹笛吹出的爆笑低鳴。</p></div>
+    </div>
+  </section>
+
+  <section class="rarity" aria-label="此行四個不可取代的現場亮點">
+    <div class="rarity-head">
+      <h2>只有走進現場才知道的四個獨家片段</h2>
+      <span>平日不開放・百年當口・百元換來的科學與田間絕活</span>
+    </div>
+    <div class="rarity-grid">
+      <article class="rcard">
+        <span class="rtag">門禁限定</span>
+        <h3>200 億地段的都市棲地</h3>
+        <p>背倚芳蘭山與空軍作戰指揮部，低密度開發留住大冠鷲、白鼻心與兩公尺大蛇，連割草都要先打草驚蛇。</p>
+      </article>
+      <article class="rcard">
+        <span class="rtag">研發秘辛</span>
+        <h3>20 萬配方與 7 萬純粉</h3>
+        <p>茶包經兩百次交叉試喝並測唾液壓力荷爾蒙；燒仙草純粉每單位高達七萬元，煮仙草雞只需五克。</p>
+      </article>
+      <article class="rcard">
+        <span class="rtag">現場實作</span>
+        <h3>冷門卻超值的雙成品 DIY</h3>
+        <p>百元材料費一次帶回玫瑰天竺葵護唇膏與薄荷舒緩膏，20 人合力盯數 60 滴精油，還就薄荷腦展開現場表決。</p>
+      </article>
+      <article class="rcard">
+        <span class="rtag">散場彩蛋</span>
+        <h3>颱風吹倒圍牆的乳牛場</h3>
+        <p>散場依老師指路左轉第一個紅綠燈，就能聞見 40 頭乳牛的氣息，這座牧場正是園藝分場堆肥的來源。</p>
+      </article>
+    </div>
+  </section>
+
+  <div class="workspace">
+    <div class="main-col">
+
+      <!-- Chapter 1 -->
+      <section class="chapter" id="ch1">
+        <div class="ch-kicker">
+          <span class="ch-no">01</span>
+          <span class="ch-time">09:56–10:20</span>
+          <span class="ch-tag">百年農場・都市棲地</span>
+        </div>
+        <div class="prose">
+          <h2>藏在兩百億地段裡的「葫蘆口」秘境</h2>
+          <p>上午十點，二樓園藝教室坐滿了二十位準時抵達的參與者。在農場服務約二十年的<b>鍾秀媚技正</b>笑著開場：這處位於<b>大安區芳蘭路 51 號</b>（約十九年前由基隆路改編門牌）的基地，全名長得驚人，叫做「<b>國立臺灣大學生物資源暨農學院附設農業試驗場園藝分場</b>」。頭銜這麼長，正因為在龐大的大學組織裡位階細分，也因此低調藏身在公館繁華街區之外。</p>
+          <p>臺大農業試驗場創立於 <b>1924 年</b>，前身是日治時期臺北高等農林學校實習農場與臺北帝國大學附屬農場，2024 年正好迎來<b>一百週年</b>。這塊 <b>3.41 公頃</b>的土地市值估計上看兩百億元，背倚芳蘭山（蟾蜍山麓），左右緊鄰<b>永齡生醫工程館</b>、市定古蹟<b>芳蘭古厝</b>與<b>空軍作戰指揮部</b>。因為軍事營區與山坡形成天然屏障、長期維持低密度開發，這裡意外成了珍貴的<b>都市棲地</b>。</p>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/100457.jpg" data-cap="鍾秀媚技正在二樓園藝教室開場，笑稱這裡是「大安區兩百億黃金地段種菜」的秘密基地。">
+                <img src="img/100457.jpg" alt="鍾秀媚技正在園藝教室簡報，後方投影幕介紹臺大農場園藝分場">
+              </button>
+              <figcaption><b>01 / 教室開場：</b>服務二十年的鍾技正拆解園藝分場的百年身世與日常運作。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/101032.jpg" data-cap="投影幕上的園藝分場空拍全景圖，清楚標示高畦示範區、五行花園、溫室與茂密的生態保留區。">
+                <img src="img/101032.jpg" alt="投影幕上呈現臺大園藝分場空拍地圖">
+              </button>
+              <figcaption><b>02 / 3.41 公頃空拍：</b>從窄小入口延伸至山腳，規模相當於一整座臺科大校區。</figcaption>
+            </figure>
+          </div>
+
+          <p>教室裡最令人意外的真相，是這群公務員其實必須「<b>自給自足</b>」。農業試驗場沒有公務預算可以買一根燈管或一支筆，所有營運開銷都靠販售自家農產品支撐，從大家熟知的臺大鮮奶、胡蘿蔔吐司，到園藝組獨門研發的百香果汁、燒仙草與香草茶。更驚人的是，偌大園區平常竟然只有<b>兩位專任人員「顧守邊疆」</b>，搭配 <b>30 位必須通過兩天「跑台考試」才能上線的志工導覽老師</b>，一年卻能接待從一歲到九十一歲、多達五千人次的參訪者。</p>
+
+          <div class="callout green">
+            <span class="cl-title">FIELD REALITY · 都市裡的野生鄰居</span>
+            校方曾在此調查出兩三百種生物：天氣好時<b>大冠鷲</b>會在頭頂盤旋覓食，校園近年熱門的<b>白鼻心</b>早在好幾年前就是園區常客，活動前三天割草時更剛巧遇一尾<b>兩公尺長的大蛇</b>。老師半開玩笑提醒，穿涼鞋來的人今天可得緊跟志工老師身後「打草驚蛇」。
+          </div>
+
+          <p>園區也在民國 109 年（2020）取得<b>國家級環境教育設施場所</b>認證，並開設每學期只收 20 人、卻常吸引 200 人搶抽籤的熱門課程《<b>田園體驗</b>》，讓大學生與碩博士生真正從翻土、種菜一路走到實驗桌上的料理餐桌。</p>
+        </div>
+      </section>
+
+      <!-- Chapter 2 -->
+      <section class="chapter" id="ch2">
+        <div class="ch-kicker">
+          <span class="ch-no">02</span>
+          <span class="ch-time">10:20–10:50</span>
+          <span class="ch-tag">味覺先行・農產加工</span>
+        </div>
+        <div class="prose">
+          <h2>早上茶時光：二十萬配方的香草茶與七萬元純粉燒仙草</h2>
+          <p>「人類五感裡，沒有喝到、吃到，感覺就是不一樣。」趁著大家雙手還乾淨，鍾技正先請大家品飲「早上茶」。白色瓷杯配上小包餅乾（老師特別關照沒吃早餐的人先墊胃，免得草本茶空腹喝來微澀刮胃），第一杯端上的是園藝組招牌<b>紓壓香草茶</b>。</p>
+          <p>湊近杯口聞到的不是濃烈刺鼻的香精味，而是輕柔的<b>薰衣草花苞</b>氣息與<b>洋甘菊</b>帶點蘋果調的溫潤草香，入口竟帶著清爽甘甜。這股甜味完全沒加糖，全靠臺灣種植表現極佳的<b>甜菊葉</b>：甜度高達蔗糖三百倍、幾乎零熱量，而且極耐回沖，放在保溫杯裡甚至能持續釋放甜味長達八小時。</p>
+
+          <div class="mix-split">
+            <figure class="fig">
+              <button type="button" data-lb="img/102355.jpg" data-cap="白色瓷杯盛裝的紓壓香草茶與餅乾。刻意選用白瓷杯，正是為了觀察天然草本茶湯的清透色澤。">
+                <img src="img/102355.jpg" alt="白色瓷杯裝著淡琥珀色紓壓香草茶，盤邊放著一包綠色餅乾">
+              </button>
+              <figcaption><b>03 / 紓壓香草茶：</b>白瓷杯凸顯天然茶色，外頭咖啡廳常買一包十元的茶包，換個杯子就能賣到兩百五十元。</figcaption>
+            </figure>
+            <div>
+              <p>老師透露，這款茶包在農產品展示中心一袋二十包賣 220 元，換算一包才十元出頭，卻被不少校外咖啡館買去一壺賣 250 元，甚至有代購賣到澳洲華人超市一袋 600 元。</p>
+              <p>第二輪換上熱呼呼的<b>即溶燒仙草</b>，在陰雨微涼的上午格外暖胃。先喝香草茶、再喝燒仙草是有講究的：香草茶靠甜菊輕甜，燒仙草則必須搭配細砂糖才能壓住純仙草的草本苦韻，順序顛倒就會蓋掉前者的細緻香氣。</p>
+            </div>
+          </div>
+
+          <div class="lab-grid" aria-label="兩款園藝分場招牌飲品的科學解密">
+            <article class="lab-card">
+              <span class="lab-badge">LAB 01 · 紓壓香草茶</span>
+              <h3>喝過兩百次的科學配方</h3>
+              <ul>
+                <li><b>核心成分：</b>薰衣草花苞、洋甘菊、甜菊葉，完全不加人工香精，只有自己低頭就杯才聞得到香氣。</li>
+                <li><b>科學驗證：</b>團隊曾邀請 45 歲以上受試者飲用半小時後檢測<b>唾液腎上腺皮質素</b>，證實壓力指標具下降趨勢；另一款「活力茶」則以寫 100 題九九乘法表實測，速度與正確率皆有提升。</li>
+              </ul>
+              <div class="lab-num">技術移轉估價約 <b>20 萬元</b>（澳、日業者皆曾洽詢）</div>
+            </article>
+            <article class="lab-card grass">
+              <span class="lab-badge">LAB 02 · 即溶燒仙草</span>
+              <h3>陰乾三年的奶粉級乾燥技術</h3>
+              <ul>
+                <li><b>製程關鍵：</b>唇形花科的仙草開完紫花落葉休眠後，取莖根在特製小屋<b>陰乾三年</b>，讓膠質與濃郁成分回流（新鮮煮來只像青草茶）。</li>
+                <li><b>口感巧思：</b>蒸汽爐加食用鹼熬煮後，以製作奶粉的<b>冷凍噴霧乾燥技術</b>成粉；飲品版加入少量馬鈴薯粉增添滑潤感，不加果膠或洋菜，冷藏也不會變硬成凍。</li>
+              </ul>
+              <div class="lab-num">無添加純燒仙草粉原料價高達 <b>7 萬元</b>（煮仙草雞只需 5 克）</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 3 -->
+      <section class="chapter" id="ch3">
+        <div class="ch-kicker">
+          <span class="ch-no">03</span>
+          <span class="ch-time">10:50–11:36</span>
+          <span class="ch-tag">芳香手作・實驗室實戰</span>
+        </div>
+        <div class="prose">
+          <h2>沒有一滴水的芳香實驗室：護唇膏與舒緩膏雙實作</h2>
+          <p>收拾乾淨茶杯後，教室瞬間切換成芳香調配實驗室。志工老師笑說，大家今天真的很會選：<b>護唇膏與舒緩膏 DIY</b> 原本是農場最冷門的項目，因為聽起來像要做口紅一樣困難，其實一旦懂了原理，以後冬天根本不用再花錢買市售護唇膏。</p>
+          <p>開始動手前，老師先替大家建立關鍵觀念：<b>純植物精油</b>和廚房裡的沙拉油、芝麻油完全不同，它不含脂肪酸與甘油，不溶於水、只溶於油，因此今天整場實作<b>沒有一滴水</b>。此外，植物萃取極為珍貴，大約 <b>30 朵玫瑰</b>才能提煉出 <b>1 滴精油</b>，情人節收到的 999 朵玫瑰連一小瓶 5ml 精油的三分之一都做不出來；水蒸氣蒸餾後浮在上層薄薄一層才是精油，下層帶香氣的水則是保存期限較短的「純露」。因此農場改用香氣極似、價格親民許多的<b>玫瑰天竺葵精油</b>作為主角。</p>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/105156.jpg" data-cap="志工老師講解芳香護唇膏與舒緩膏的基底油、天然蜂蠟與精油配比原則。">
+                <img src="img/105156.jpg" alt="老師站在投影幕前說明精油與蜂蠟製作步驟">
+              </button>
+              <figcaption><b>04 / 配方解密：</b>以基底油定質地、天然蜂蠟定型，精油濃度精準控制在 3% 以下。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/110827.jpg" data-cap="二十人份的玫瑰天竺葵精油總計 60 滴，全班圍在實驗桌旁屏息齊聲數滴，生怕滴過頭。">
+                <img src="img/110827.jpg" alt="學員圍在實驗桌旁看老師示範滴精油並一起數滴數">
+              </button>
+              <figcaption><b>05 / 合力數 60 滴：</b>每一滴都是濃縮植物精華，一人滴、全場幫忙數數的實驗課氣氛。</figcaption>
+            </figure>
+          </div>
+
+          <div class="formula-box" aria-label="現場實作配方與 20 人份量表">
+            <div class="formula-head">
+              <h3>園藝分場芳香手作配方單（單份 × 20 人實作量）</h3>
+              <span>ALL-OIL FORMULA · 0% WATER</span>
+            </div>
+            <div class="formula-cols">
+              <div class="fcol">
+                <h4>玫瑰天竺葵精油護唇膏（6ml／支）</h4>
+                <table>
+                  <thead><tr><th>材料</th><th>單人份</th><th>20 人份</th></tr></thead>
+                  <tbody>
+                    <tr><td>甜杏仁油（基底油一）</td><td>3 g</td><td>60 g</td></tr>
+                    <tr><td>荷荷芭油（基底油二）</td><td>1 g</td><td>20 g</td></tr>
+                    <tr><td>天然蜂蠟（固化定型）</td><td>1.5 g</td><td>30 g</td></tr>
+                    <tr><td>玫瑰天竺葵精油</td><td>3 滴（0.15 ml）</td><td><b>60 滴</b></td></tr>
+                  </tbody>
+                </table>
+                <p class="fnote">精油濃度為 2.73%（安全上限 3% 以下）；灌管時需倒滿至微微隆起，冷卻收縮後表面才不會凹陷。</p>
+              </div>
+              <div class="fcol">
+                <h4>薄荷精油舒緩膏（4ml／小圓盒）</h4>
+                <table>
+                  <thead><tr><th>材料</th><th>單人份</th><th>20 人份</th></tr></thead>
+                  <tbody>
+                    <tr><td>甜杏仁油（基底油）</td><td>4 g</td><td>80 g</td></tr>
+                    <tr><td>天然蜂蠟（固化定型）</td><td>0.6 g</td><td>12 g</td></tr>
+                    <tr><td>歐薄荷精油</td><td>2 滴</td><td>40 滴</td></tr>
+                    <tr><td>甜橙精油</td><td>1 滴</td><td>20 滴</td></tr>
+                    <tr><td>薄荷腦（增清涼感）</td><td>0.4 g（選配）</td><td>8 g</td></tr>
+                  </tbody>
+                </table>
+                <p class="fnote">薄荷腦極易揮發，必須等蜂蠟離火融化後最後投入，才能保留提神沁涼感。</p>
+              </div>
+            </div>
+          </div>
+
+          <p>實作過程像一場分工默契賽：一組人守在電爐旁慢火輕攪，將顆粒狀<b>天然蜂蠟</b>隔溫融化，嚴格盯著絕不能沸騰以免變黑；另一組人則預先在燒杯裡精準數好精油滴數，等蜂蠟一融清澈立刻倒入拌勻、趁未凝固前手穩灌滿二十支唇膏管與二十只圓盒。製作舒緩膏前還出現一段有趣插曲：有學員舉手提議，既然其餘原料都是純天然植物，是否能表決要不要加入化學合成的<b>薄荷腦</b>？老師爽快開放現場舉手討論，把這堂課變成一場尊重每個人體感選擇的真實手作現場。</p>
+
+          <div class="duo">
+            <figure class="fig portrait">
+              <button type="button" data-lb="img/113516.jpg" data-cap="護唇膏主角：100% 純植物玫瑰天竺葵精油（Geranium），香氣媲美玫瑰卻平易近人。">
+                <img src="img/113516.jpg" alt="手持玫瑰天竺葵精油瓶特寫">
+              </button>
+              <figcaption><b>06 / 玫瑰天竺葵精油：</b>替代昂貴玫瑰精油的關鍵香氣。</figcaption>
+            </figure>
+            <figure class="fig portrait">
+              <button type="button" data-lb="img/113524.jpg" data-cap="舒緩膏主角：歐薄荷精油（Peppermint Oil），搭配甜橙精油帶來清新提神的草本氣息。">
+                <img src="img/113524.jpg" alt="手持薄荷精油瓶特寫">
+              </button>
+              <figcaption><b>07 / 歐薄荷精油：</b>與甜橙調和出溫和提神的舒緩配方。</figcaption>
+            </figure>
+          </div>
+
+          <figure class="fig portrait" style="max-width:360px">
+            <button type="button" data-lb="img/113250.jpg" data-cap="教室牆邊張貼的「趣玩農場 NTU FARM 100 慶百歲」海報，見證 1924 至 2024 年臺大農場一世紀的農教歷程。">
+              <img src="img/113250.jpg" alt="趣玩農場 NTU FARM 100 慶百歲海報">
+            </button>
+            <figcaption><b>08 / 百年當口：</b>2024 年正好遇上臺大農場百歲慶典，牆上海報留住這難得的歷史年份。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Chapter 4 -->
+      <section class="chapter" id="ch4">
+        <div class="ch-kicker">
+          <span class="ch-no">04</span>
+          <span class="ch-time">11:37–11:55</span>
+          <span class="ch-tag">雨中走讀・田園農藝</span>
+        </div>
+        <div class="prose">
+          <h2>戴上斗笠入田間：攀藤隧道、汲水器與學生認養菜畦</h2>
+          <p>趁著護唇膏與舒緩膏在教室靜置冷卻凝固，一行人戴上農場貼心準備的<b>斗笠</b>、撐起雨傘走下樓。雨絲落在寬大的斗笠沿上沙沙作響，背後是霧濛濛的芳蘭山坡，真的就像老師說的，一秒飛到宜蘭礁溪的田間小路。</p>
+          <p>步入攀藤拱門，志工老師先指著一旁的紅磚大樓說，那是<b>永齡生醫工程館</b>，腳下這塊地早年其實也曾屬於園藝分場。接著目光轉向樹梢垂掛的青色小果<b>太平洋榅桲</b>，老師分享了一段文化觀察：東南亞移工朋友每次來看到這棵樹都會流口水，直接摘下來當零食啃；臺灣人則怕它生吃微澀，習慣拿來醃漬成甘甜果乾。</p>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/114122.jpg" data-cap="戴著斗笠撐傘步入攀藤隧道，棚架依季節攀爬百香果與蛇瓜等藤蔓作物。">
+                <img src="img/114122.jpg" alt="撐傘戴斗笠走進藤蔓攀爬的木構拱門隧道">
+              </button>
+              <figcaption><b>09 / 攀藤拱門：</b>季節對時棚頂會垂滿百香果與長條蛇瓜。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/114823.jpg" data-cap="細雨裡全員戴著斗笠聚在遮雨棚下聽志工老師解說，畫面充滿濃厚的田園野趣。">
+                <img src="img/114823.jpg" alt="參與者戴著斗笠在雨棚下專心聽導覽">
+              </button>
+              <figcaption><b>10 / 斗笠風景：</b>在大安區正中央戴斗笠聽農事課，反差感十足。</figcaption>
+            </figure>
+          </div>
+
+          <p>走過百香果棚，老師拋出一個實用的水果冷知識：為什麼大家總說<b>埔里百香果</b>特別甜？關鍵竟然是「<b>不能有腦震盪</b>」。百香果熟了會自然落地，直接摔在地上會震傷內部果囊、影響甜汁釋放；埔里農民改在樹下架起<b>吊網接果</b>，守住完整風味。以後在市場挑百香果，輕輕一搖若覺得裡頭水聲晃蕩，就代表它已經摔出腦震盪，可以直接放回籃子裡。</p>
+          <p>往前來到最具人氣的<b>古早汲水器（壓水幫浦）</b>，大家立刻玩心大起，輪流使力快壓把手，比比看誰能靠水壓把水柱一路噴射到對面的絲瓜棚。一旁的葉菜區則架起整齊的<b>防蟲網隧道</b>，裡頭是親子《神農氏》課程與臺大《田園體驗》學生認養的菜畦，每塊菜地還插著學生自己取的爆笑組牌，像是「<b>天菜的父母</b>」、「<b>大安心農夫</b>」。轉角一棵結著拳頭大小果實的<b>傳統土芭樂</b>，更讓老師感嘆，許多都市小朋友被問起水果長在哪裡，第一個答案竟然都是「從冰箱裡長出來的」。</p>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/114816.jpg" data-cap="雨中實測古早汲水器，壓得越快水柱噴得越遠，成為整趟走讀最歡樂的互動段落。">
+                <img src="img/114816.jpg" alt="學員在雨中操作古早手動汲水器壓水">
+              </button>
+              <figcaption><b>11 / 古早汲水器：</b>靠雙手節奏加壓，挑戰把水噴向遠方瓜棚。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/115008.jpg" data-cap="志工老師在防蟲網隧道旁介紹葉菜類栽培，底部以磚塊壓緊防止蟲害鑽入。">
+                <img src="img/115008.jpg" alt="志工老師在白色防蟲網菜畦旁解說">
+              </button>
+              <figcaption><b>12 / 防蟲網菜畦：</b>細網罩住幼嫩葉菜，讓無農藥栽培也能長得翠綠完整。</figcaption>
+            </figure>
+          </div>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/115153.jpg" data-cap="枝頭掛著小小青果的傳統土芭樂，果實僅約拳頭大小，與市面常見的泰國芭樂截然不同。">
+                <img src="img/115153.jpg" alt="志工老師指著傳統土芭樂樹枝頭解說">
+              </button>
+              <figcaption><b>13 / 傳統土芭樂：</b>小巧圓潤的古早品種，喚起許多人的童年記憶。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/120445.jpg" data-cap="臺大《田園體驗》學生認養的菜畦，每組親手插上創意組牌，從翻土到收成一手包辦。">
+                <img src="img/120445.jpg" alt="整齊劃分的學生認養菜畦與白色組別名牌">
+              </button>
+              <figcaption><b>14 / 學生認養田：</b>每學期 200 人搶 20 個名額，在「天菜的父母」牌子下學會與土地相處。</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 5 -->
+      <section class="chapter" id="ch5">
+        <div class="ch-kicker">
+          <span class="ch-no">05</span>
+          <span class="ch-time">11:55–12:20</span>
+          <span class="ch-tag">民俗植物・奇花異果</span>
+        </div>
+        <div class="prose">
+          <h2>竹林、月桃葉與奇花異果的五感尋寶</h2>
+          <p>走到園區深處的竹林，志工老師彷彿打開了百寶袋。除了盤點竹子從竹葉包粽、竹竿晾衣、竹筒飯到古早竹筒存錢筒的一生功用，老師還掏出私藏的迷你竹編提籃、竹戒指與竹手鐲，接著舉起一支斜切插上簧片的自製<b>竹笛</b>。原本大家猜它會吹出清脆的「嗶」聲，沒想到一吹竟然發出低沉滑稽、像「放屁」一樣的震動音效，瞬間逗笑全場。</p>
+          <p>緊鄰竹林的<b>月桃</b>是薑科植物，葉片比竹葉更寬大且帶著獨特辛香。老師當場拿出剪刀剪下月桃葉，考大家「現在還有人會包粽子嗎？」在老師手把手引導下，大家取葉片較柔軟的尾端反折出三角形漏斗槽，親手體驗傳統包粽手勢；老師也補充，月桃下方剝下來的<b>葉鞘</b>曬乾後極具韌性，編成的草蓆冬暖夏涼，還自帶天然防蟑效果。</p>
+
+          <div class="spec-grid" aria-label="田間四大奇珍植物標本櫃">
+            <article class="spec-item">
+              <small>SPECIMEN 01 · 漆樹科</small>
+              <h4>太平洋榅桲</h4>
+              <p>俗稱太平洋橄欖，東南亞朋友見了直接當零食生吃，臺灣人多醃漬去澀後品嚐。</p>
+            </article>
+            <article class="spec-item">
+              <small>SPECIMEN 02 · 西番蓮科</small>
+              <h4>不落地的百香果</h4>
+              <p>熟果摔地會「腦震盪」變酸，埔里農民用吊網接果；挑選時搖晃無水聲才甜美。</p>
+            </article>
+            <article class="spec-item">
+              <small>SPECIMEN 03 · 豆科</small>
+              <h4>會求婚的關刀豆</h4>
+              <p>巨型豆莢形似關刀，鮮紅種子硬如石頭。商人論顆販售，在豆殼刻上「嫁給我嗎」，發芽後字樣直接破土而出。</p>
+            </article>
+            <article class="spec-item">
+              <small>SPECIMEN 04 · 旅人蕉科</small>
+              <h4>土耳其藍旅人蕉</h4>
+              <p>扇形葉鞘能儲水救荒野旅人，更罕見的是它的果實種子竟呈天然耀眼的<b>土耳其藍</b>，如羽毛般不可思議。</p>
+            </article>
+          </div>
+
+          <div class="duo">
+            <figure class="fig portrait">
+              <button type="button" data-lb="img/121017.jpg" data-cap="志工老師在豆棚下舉著巨大的關刀豆解說，裡頭堅硬的鮮紅種子能雷射刻字做成求婚盆栽禮盒。">
+                <img src="img/121017.jpg" alt="志工老師拿著巨型關刀豆莢解說">
+              </button>
+              <figcaption><b>15 / 關刀豆：</b>市場買不到一斤多少錢，因為商人都在豆殼刻字、論顆賣到上百元。</figcaption>
+            </figure>
+            <figure class="fig portrait">
+              <button type="button" data-lb="img/121428.jpg" data-cap="如巨扇般展開的旅人蕉，開著形似天堂鳥的白花，葉鞘可取水，種子更是植物界罕見的天然土耳其藍。">
+                <img src="img/121428.jpg" alt="高大呈扇形展開的旅人蕉">
+              </button>
+              <figcaption><b>16 / 旅人蕉：</b>老師掏出手機分享藍到像顏料的種子照片，讓全場嘖嘖稱奇。</figcaption>
+            </figure>
+          </div>
+
+          <p>回到園區核心的<b>高畦區</b>，整排架高的菜床背後就是高聳的永齡生醫工程館，形成臺北獨一無二的「豪宅地段菜園」構圖。把菜畦築高有三大用意：防豪雨淹水、方便教學就近觀察玉米雌雄蕊與番茄，更重要的是體貼<b>長輩與輪椅族</b>，就算蹲不下去也能輕鬆觸摸植物。</p>
+          <p>在九層塔與茴香前，老師傳授了一招「<b>內行人聞香草</b>」秘訣：千萬別把鼻子直接湊上去吸，香草沒有風吹或觸碰根本聞不出味道，一定要用手指<b>輕搓葉片再聞掌心</b>，香氣才會瞬間綻放。最後幾步還收穫三個小驚喜：親眼看見剛長出拇指大小的<b>小紅蘿蔔</b>、學到把<b>地瓜葉柄</b>左右交替折斷卻保留纖維絲，一路折成掛墜項鍊的巧手玩法，以及葉緣呈波浪狀的<b>咖啡樹</b>（原來咖啡果肉是甜的，苦味全藏在種子裡）。</p>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/121556.jpg" data-cap="整齊排列的高畦菜園與後方永齡生醫工程館同框，最直觀展現大安區都市農園的魔幻對比。">
+                <img src="img/121556.jpg" alt="架高的高畦菜園與後方紅磚現代研究大樓同框">
+              </button>
+              <figcaption><b>17 / 高畦與大樓：</b>防淹水也友善輪椅族的設計，在都市水泥叢林中守住一片泥土。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/121752.jpg" data-cap="老師在高畦區帶領大家辨識九層塔、茴香、杭菊與紅蘿蔔葉，並示範如何用葉柄折出地瓜葉項鍊。">
+                <img src="img/121752.jpg" alt="學員與老師站在高畦香草蔬菜區旁觀察作物">
+              </button>
+              <figcaption><b>18 / 高畦尋寶：</b>學會輕搓聞手辨香草，也見識了平凡地瓜葉變身項鍊的創意。</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 6 -->
+      <section class="chapter" id="ch6">
+        <div class="ch-kicker">
+          <span class="ch-no">06</span>
+          <span class="ch-time">12:20–12:42</span>
+          <span class="ch-tag">溫室收尾・散場彩蛋</span>
+        </div>
+        <div class="prose">
+          <h2>展示溫室、成品驗收與散場後的乳牛場彩蛋</h2>
+          <p>田間步行的最後一站經過遮蔭<b>展示溫室</b>，門口擺滿一箱箱整齊培育中的綠意菜苗，裡頭張貼著園藝分場四季栽培與環境教育的介紹展板。回到二樓教室時，稍早灌模的二十支玫瑰天竺葵護唇膏與二十盒薄荷舒緩膏已完美凝固，表面飽滿光滑。</p>
+          <p>大家依序領回成品、蓋上蓋子並貼上標籤（老師不忘叮嚀，護唇膏貼紙千萬別貼到下方旋轉處，免得轉不動），現場旋開一抹，溫潤的天然油脂與玫瑰天竺葵清香立刻在指尖與唇邊散開。臨走前看到教室角落排排站著一排呆萌的「<b>草頭寶寶</b>」，那是農場另一項深受小朋友喜愛的手作，泡水後就會長出青綠頭髮，還能幫它修剪造型。</p>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/122201.jpg" data-cap="戴著斗笠走進遮蔭展示溫室，雨天時這裡也是認識盆栽與菜苗培育的重要教室。">
+                <img src="img/122201.jpg" alt="參與者戴斗笠參觀園藝分場展示溫室">
+              </button>
+              <figcaption><b>19 / 展示溫室：</b>遮風擋雨的綠意中繼站，孕育著下一季要移入田間的幼苗。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/122324.jpg" data-cap="回到教室驗收凝固完成的護唇膏與舒緩膏，紅色托盤上擺滿晶瑩溫潤的成品，大家親手貼標並試擦。">
+                <img src="img/122324.jpg" alt="實驗桌上擺滿凝固完成的舒緩膏圓盒與護唇膏架">
+              </button>
+              <figcaption><b>20 / 驗收成品：</b>經過一小時田野散步，二十份天然護唇膏與舒緩膏全數完美成型。</figcaption>
+            </figure>
+          </div>
+
+          <p>十二點半過後走出芳蘭路 51 號大門，才終於有空端詳這面低調的清水石牆：上頭刻著「<b>臺大農場園藝分場</b>」，右側掛著民國 109 年核發的<b>國家級環境教育設施場所</b>認證牌。想起鍾技正開場時給的有趣線索，順道往左走到第一個紅綠燈，果然來到<b>基隆路三段 155 巷 50 號</b>的臺大農場<b>畜牧組（乳牛場）</b>鐵門外。因為先前颱風吹倒樹木壓垮圍牆，加上 40 頭乳牛每日早晚擠奶並產出大量「黃金」製成園藝分場的堆肥，空氣裡那股微酸真實的牧場氣味，成了這場臺大農田巡禮最難忘的嗅覺句點。</p>
+
+          <div class="duo">
+            <figure class="fig">
+              <button type="button" data-lb="img/123703.jpg" data-cap="芳蘭路 51 號門口石牆題字「臺大農場園藝分場」，右側即為民國 109 年取得的國家級環境教育設施場所認證牌。">
+                <img src="img/123703.jpg" alt="臺大農場園藝分場石牆、環境教育認證牌與芳蘭路 51 號門牌">
+              </button>
+              <figcaption><b>21 / 國家級認證石牆：</b>低調立於芳蘭路旁，牆內藏著一世紀的農學故事。</figcaption>
+            </figure>
+            <figure class="fig">
+              <button type="button" data-lb="img/124149.jpg" data-cap="散場後依老師指路左轉第一個紅綠燈，來到基隆路三段 155 巷 50 號的臺大農場畜牧組與動科系大門。">
+                <img src="img/124149.jpg" alt="臺大附設農業試驗場畜牧組鐵門外景">
+              </button>
+              <figcaption><b>22 / 散場彩蛋・畜牧組：</b>與園藝分場共享堆肥循環的 40 頭乳牛鄰居就在轉角處。</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Sticky Right Rail -->
+    <aside class="rail" aria-label="本場次索引與檔案欄">
+      <div class="rail-card">
+        <h3>章節目錄</h3>
+        <ul class="toc">
+          <li><a href="#ch1"><span>01</span>藏在兩百億地段的秘境</a></li>
+          <li><a href="#ch2"><span>02</span>二十萬茶方與七萬仙草粉</a></li>
+          <li><a href="#ch3"><span>03</span>沒有一滴水的芳香實驗室</a></li>
+          <li><a href="#ch4"><span>04</span>戴斗笠入田間與汲水器</a></li>
+          <li><a href="#ch5"><span>05</span>竹笛、月桃粽與奇花異果</a></li>
+          <li><a href="#ch6"><span>06</span>溫室驗收與乳牛場彩蛋</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>現場時間軸</h3>
+        <ul class="tl">
+          <li><b>09:56</b>報到進入二樓園藝教室</li>
+          <li><b>10:04</b>百年農場史與都市棲地簡報</li>
+          <li><b>10:23</b>早上茶品飲：香草茶與燒仙草</li>
+          <li><b>10:51</b>精油科普與雙膏配方計算</li>
+          <li><b>11:08</b>合力數 60 滴精油、融蠟灌模</li>
+          <li><b>11:37</b>戴斗笠下樓展開雨中田園導覽</li>
+          <li><b>11:55</b>竹笛、折月桃粽、關刀豆與旅人蕉</li>
+          <li><b>12:23</b>領取凝固成品、貼標試擦</li>
+          <li><b>12:41</b>散場順訪畜牧組乳牛場大門</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>場域檔案</h3>
+        <ul class="dossier-list">
+          <li><b>創立年份</b>1924 年（2024 年適逢百週年）</li>
+          <li><b>園區面積</b>3.41 公頃（含 30 條高畦區與 9 間連棟溫室）</li>
+          <li><b>營運模式</b>自給自足・2 位專任人員＋30 位考照志工</li>
+          <li><b>場域認證</b>國家級環境教育設施場所（2020）</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>關鍵詞標籤</h3>
+        <div class="tags">
+          <span>臺大農場百年</span>
+          <span>都市棲地</span>
+          <span>五感體驗</span>
+          <span>紓壓香草茶</span>
+          <span>即溶燒仙草</span>
+          <span>護唇膏 DIY</span>
+          <span>高畦農園</span>
+          <span>民俗植物</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Afterword -->
+  <section class="afterword" aria-label="散場後記">
+    <div class="afterword-head">
+      <h2>散場後記：留在指尖與泥土之間</h2>
+      <p>離開芳蘭路時，口袋裡多了一支護唇膏、一盒舒緩膏，腦海裡則多了四個重新看待臺北的角度。</p>
+    </div>
+    <div class="af-grid">
+      <article class="af-card">
+        <h3>一、繁華轉角外的留白價值</h3>
+        <p>距離公館捷運站不過十分鐘，這片 3.41 公頃的土地沒有變成高樓，反而讓大冠鷲、白鼻心與百年農學研究同時存活，讓城市保有珍貴的呼吸空間。</p>
+      </article>
+      <article class="af-card">
+        <h3>二、農產加工背後的真功夫</h3>
+        <p>無論是測過唾液荷爾蒙的香草茶，還是陰乾三年、以噴霧乾燥鎖住風味的燒仙草粉，原來一杯看似家常的熱飲，背後藏著這麼多科學與時間成本。</p>
+      </article>
+      <article class="af-card">
+        <h3>三、從「知道」到「動手」的距離</h3>
+        <p>親手數完 60 滴精油、壓動汲水器、折起一片月桃葉，甚至把地瓜葉柄折成項鍊，身體記住的農事與民俗智慧，遠比任何展板文字更立體。</p>
+      </article>
+      <article class="af-card">
+        <h3>四、同日串聯的校園另一面</h3>
+        <p>這場上午的田園五感體驗剛落幕，下午便順道走回校總區推開開幕首週的臺大工學博物館大門，在同一天裡看見臺大從泥土到機械的雙重厚度。</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>走讀紀錄・2024 年 11 月 21 日 臺大農場園藝分場（大安區芳蘭路 51 號）</span>
+  <span>精選現場照片 23 張・點擊任一照片可開啟全螢幕燈箱檢視</span>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a href="../gongxue1121/index.html"><small>‹ 較新的一場・2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a><a class="nx" href="../regent1117/index.html"><small>較早的一場・2024/11/17 ›</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<!-- Lightbox -->
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片檢視燈箱">
+  <img id="lb-img" src="" alt="">
+  <div class="bar">
+    <button type="button" id="lb-prev" aria-label="上一張">‹</button>
+    <div class="cap" id="lb-cap"></div>
+    <span class="cnt" id="lb-cnt"></span>
+    <button type="button" id="lb-next" aria-label="下一張">›</button>
+    <button type="button" id="lb-close" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  // Theme toggle
+  const root = document.documentElement;
+  const tbtn = document.getElementById('theme-toggle');
+  const saved = localStorage.getItem('yr-theme');
+  if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  const syncThemeLabel = () => {
+    const cur = root.getAttribute('data-theme');
+    const isDark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    tbtn.textContent = isDark ? '切換亮色模式' : '切換暗色模式';
+  };
+  syncThemeLabel();
+  tbtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const isDark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    const next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('yr-theme', next);
+    syncThemeLabel();
+  });
+
+  // Lightbox
+  const items = [{
+    src: 'img/113735.jpg',
+    cap: '封面主視覺：從二樓走廊俯瞰細雨中的臺大農場園藝分場、木質休憩平台、高畦菜園與遠方霧氣繚繞的芳蘭山。'
+  }];
+  const triggers = [...document.querySelectorAll('[data-lb]')];
+  triggers.forEach((btn, idx) => {
+    items.push({ src: btn.dataset.lb, cap: btn.dataset.cap || '' });
+    btn.addEventListener('click', () => openLb(idx + 1));
+  });
+
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lb-img');
+  const lbCap = document.getElementById('lb-cap');
+  const lbCnt = document.getElementById('lb-cnt');
+  let cur = 0;
+
+  function render() {
+    const it = items[cur];
+    lbImg.src = it.src;
+    lbImg.alt = it.cap;
+    lbCap.textContent = it.cap;
+    lbCnt.textContent = `${cur + 1} / ${items.length}`;
+  }
+  function openLb(i) {
+    cur = (i + items.length) % items.length;
+    render();
+    lb.classList.add('on');
+  }
+  function closeLb() { lb.classList.remove('on'); }
+
+  document.getElementById('hero-zoom').addEventListener('click', () => openLb(0));
+  document.getElementById('lb-prev').addEventListener('click', () => openLb(cur - 1));
+  document.getElementById('lb-next').addEventListener('click', () => openLb(cur + 1));
+  document.getElementById('lb-close').addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowLeft') openLb(cur - 1);
+    if (e.key === 'ArrowRight') openLb(cur + 1);
+  });
+})();
+</script>
+</body>
+</html>
