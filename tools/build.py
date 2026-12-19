@@ -11,7 +11,7 @@
 - tools/home.tpl.html：首頁樣板
 
 每一頁會先拿掉舊的導覽，再重新加上：
-- 寬螢幕左側「全部走讀」清單：標題區固定在最上方、季節標籤固定在標題下方
+- 寬螢幕左側「全部走讀」清單：標題區固定在最上方、年月標籤固定在標題下方
 - 窄螢幕頂部列＋「全部走讀 ▾」下拉
 - 文末「較新的一場／較早的一場／回到全部走讀筆記」
 新增一場：把頁面與照片放進 walks/<k>/、縮圖放 thumbs/<k>.jpg、在 walks.json 加一筆，再跑這支程式。
@@ -23,12 +23,11 @@ ACC = "#2c6e63"
 HOME = "../../index.html"
 
 
-def season(d):
-    y, m = int(d[:4]), int(d[5:7])
-    if m <= 2:
-        y -= 1
-    n = "春" if 3 <= m <= 5 else "夏" if 6 <= m <= 8 else "秋" if 9 <= m <= 11 else "冬"
-    return f"{y}–{(y + 1) % 100:02d} {n}" if n == "冬" else f"{y} {n}"
+from collections import Counter
+
+
+def year_month(d):
+    return f"{int(d[:4])} 年 {int(d[5:7])} 月"
 
 
 def strip_nav(s):
@@ -84,13 +83,13 @@ def href(x):
     return f"../{x['k']}/index.html"
 
 
-def nav_for(i, W):
+def nav_for(i, W, ym_counts):
     w = W[i]
     items, last = "", None
     for x in W:
-        sk = season(x["d"])
+        sk = year_month(x["d"])
         if sk != last:
-            items += f'<li class="yr-se">{sk}</li>'
+            items += f'<li class="yr-se">{sk}（{ym_counts[sk]}）</li>'
             last = sk
         cur = ' aria-current="page"' if x["k"] == w["k"] else ""
         items += (f'<li><a href="{href(x)}"{cur}><small>{x["d"].replace("-", "/")}</small>'
@@ -114,10 +113,10 @@ def nav_for(i, W):
     return side, top, pn
 
 
-def build_page(i, W):
+def build_page(i, W, ym_counts):
     path = os.path.join(ROOT, "walks", W[i]["k"], "index.html")
     s = strip_nav(open(path, encoding="utf-8").read())
-    side, top, pn = nav_for(i, W)
+    side, top, pn = nav_for(i, W, ym_counts)
     s = s.replace("</head>", CSS + "</head>", 1)
     s = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + side + top, s, count=1)
     idx = s.rfind("</footer>")
@@ -146,8 +145,9 @@ def main():
     missing = [x["k"] for x in W if not os.path.exists(os.path.join(ROOT, "walks", x["k"], "index.html"))]
     if missing:
         sys.exit("walks.json 裡這些場次還沒有頁面：" + ", ".join(missing))
+    ym_counts = Counter(year_month(x["d"]) for x in W)
     for i in range(len(W)):
-        build_page(i, W)
+        build_page(i, W, ym_counts)
     build_home(W)
     print(f"ok：{len(W)} 場")
 
