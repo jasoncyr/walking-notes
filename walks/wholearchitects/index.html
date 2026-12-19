@@ -153,6 +153,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .diag-sym em{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--ochre);margin-bottom:2px}
 .diag-fix em{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--pine);margin-bottom:2px}
 
+/* Special Field Conversation Box */
+.chat-box{margin:24px 0;background:linear-gradient(135deg,var(--paper) 0%,var(--pine-soft) 100%);border:1.5px solid var(--pine);border-radius:14px;padding:22px 24px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.chat-box::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--acc),var(--pine),var(--ochre))}
+.chat-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 14px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px dashed var(--line)}
+.chat-badge{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:#fff;background:var(--pine);padding:3px 10px;border-radius:999px;margin-bottom:6px}
+.chat-head h3{font-size:clamp(18px,2.3vw,22px);color:var(--ink)}
+.chat-head span{font-size:13px;color:var(--mute)}
+.chat-intro{margin:0 0 14px;font-size:15.2px;line-height:1.75;color:var(--ink)}
+.chat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.chat-item{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:9px;padding:13px 15px}
+.chat-item h4{font-size:15.5px;color:var(--acc);margin-bottom:5px}
+.chat-item p{margin:0;font-size:14.2px;line-height:1.68;color:var(--ink)}
+.chat-item b{color:var(--acc)}
+.chat-links{margin-top:16px;padding-top:13px;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13.8px;color:var(--mute)}
+.chat-links a{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;background:var(--paper);border:1px solid var(--pine);color:var(--pine);text-decoration:none;font-weight:600;transition:background .16s,color .16s}
+.chat-links a:hover{background:var(--pine);color:#fff}
+
 /* Sticky Right Rail */
 .rail{position:sticky;top:20px;display:grid;gap:16px}
 .rail-card{background:var(--paper);border:1px solid var(--line);border-radius:11px;padding:16px 17px}
@@ -201,7 +218,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
   .meta-in{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:720px){
-  .duo,.mix-split,.spec-grid,.af-grid,.rail,.rarity-grid,.meta-in,.diag-card{grid-template-columns:1fr}
+  .duo,.mix-split,.spec-grid,.af-grid,.rail,.rarity-grid,.meta-in,.diag-card,.chat-grid{grid-template-columns:1fr}
   .diag-sym{border-right:none;border-bottom:1px dashed var(--line);padding-right:0;padding-bottom:8px}
   .sec-layer{grid-template-columns:1fr;gap:6px}
   .preface{padding:20px 18px}
@@ -627,6 +644,41 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
         <h2>彈性工時、無限責任與「今天都是一場假象」</h2>
         <p>最後二十多分鐘的自由參觀，意外變成一場超坦誠的建築業職涯座談。原來這棟不大的老屋裡滿編約有 <b>20 位夥伴</b>，大家來自淡江、中原等不同學校的建築與室設背景，卻只有一間廁所；事務所採<b>彈性工時、完全不打卡</b>，全靠自發把案子完成與準時開會，連辦公室電話都沒有分機，「誰手快誰接，坐電話旁邊的比較倒楣」。遇到較充裕的專案，吳聲明也不走獨斷畫完草圖叫員工照抄的路線，反而喜歡先讓大家來一場內部「小比稿」，放手嘗試後再一起坐下來討論方向。</p>
         <p>從建築系唸五年的「爆肝」訓練、建築師高考要同時考畫圖、法規、計算與連續八小時快速設計，聊到會計師與建築師兩種專技執照的差異，現場氣氛既輕鬆又真誠。吳聲明在前面曾半開玩笑地說，建築師其實是個<b>「房子倒了就會被關」的無限責任職業</b>，即使老了也無法真正擺脫責任；但也正因這份沉重，才讓團隊對每件作品的結構與細節格外較真。</p>
+
+        <aside class="chat-box" aria-label="散場深聊：與淡江建築女建築人的 25 分鐘對談">
+          <div class="chat-head">
+            <div>
+              <span class="chat-badge">FIELD CHAT · 散場限定深聊</span>
+              <h3>與對建築充滿熱忱的女建築人聊開的那些事</h3>
+            </div>
+            <span>淡江建築畢業・十禾設計夥伴</span>
+          </div>
+          <p class="chat-intro">自由參觀時，我拉著一位淡江建築畢業、對建築充滿熱忱的女性設計師一路深聊了二十多分鐘。身為門外漢，這段對話替我揭開了許多平常絕不會寫在作品集裡的建築業真實面貌：</p>
+          <div class="chat-grid">
+            <div class="chat-item">
+              <h4>1. 參數化設計為何難普及？</h4>
+              <p>淡江大四有專門軟體課深耕<b>參數化設計</b>，樓上淡江女宿模型正是系友聯手完成。但她坦言這套工具學習門檻高，「寫程式不是每個人的邏輯都互通，自己寫出來的架構，同事還不一定看得懂」，因此平面圖、CAD 與一般建模仍是基本功。</p>
+            </div>
+            <div class="chat-item">
+              <h4>2. 內部「小比稿」與放手文化</h4>
+              <p>她對比自己過去實習過「老闆畫完草圖、員工照著執行」的事務所，認為那樣會少掉許多可能性；在十禾，時間充裕時會先讓大家來場內部<b>小比稿</b>，先放手嘗試，再坐在一起討論方向，執照則像是決定未來走向的「通關證」。</p>
+            </div>
+            <div class="chat-item">
+              <h4>3. 為何業主越來越愛大品牌？</h4>
+              <p>談到建築師是否都會想獨立開業，她觀察在數位行銷時代，業主更傾向找<b>有品牌知名度的成熟事務所</b>，對外宣傳也更有說服力；獨立開業若非長期耕耘或專攻特定類型（例如鄉下小宅），往往得辛苦掙扎。</p>
+            </div>
+            <div class="chat-item">
+              <h4>4. 一條龍硬功夫與打開台北彩蛋</h4>
+              <p>不只設計，連都更與危老厚重的<b>計畫書、算數字與畫圖</b>，都是事務所自己全包、彼此驗算。我們還笑聊本屆打開台北搶票「比搶演唱會還難」、隔壁風格浪漫的西班牙事務所 <b>IMO</b>，她也期待未來自家設計的<b>自在美術館</b>能開放給大家參觀。</p>
+            </div>
+          </div>
+          <div class="chat-links">
+            <span>延伸追蹤這位熱血女建築人：</span>
+            <a href="https://www.instagram.com/joca_design0111" target="_blank" rel="noopener">建築分享 @joca_design0111 ↗</a>
+            <a href="https://www.instagram.com/joycewei0102" target="_blank" rel="noopener">個人日常 @joycewei0102 ↗</a>
+          </div>
+        </aside>
+
         <p>臨走前，面對大家讚嘆事務所老屋整潔有型，吳聲明笑著補了一記回馬槍：「每個人的家裡都要像我一樣有點亂，住起來才開心。現在只要把同事的抽屜打開，<b>今天都是一場假象</b>！」滿場大笑裡，臨出門前我還在一樓會議桌上發現一個意外彩蛋：一組以 2024 打開台北「<b>入場：共融 ACCESS &amp; INCLUSION</b>」主視覺設計的立體拼組卡片月曆，印著各主題任務與 QR Code，平常從未看過有人擁有或對外販售，忍不住好奇拍下留念。推開木門步回傍晚微涼的迪化街，回頭再看一眼玻璃門上的「WHOLE 禾」，彷彿真的懂了這群建築醫生為何選擇留在老街裡，溫柔地替城市看診。</p>
 
         <figure class="fig wide">
