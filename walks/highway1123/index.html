@@ -369,14 +369,10 @@ footer{max-width:1120px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
             <figcaption><b>09:24 臺北車站東三門</b>報到集結，準備登上打開台北首班公路沙龍巴士。</figcaption>
           </figure>
           <figure class="fig">
-            <button type="button" data-idx="1"><img src="img/093328.jpg" alt="巴士車內螢幕顯示 Open House Taipei 標誌與車窗街景"></button>
-            <figcaption><b>09:33 移動大客廳啟程</b>螢幕亮起打開台北標誌，車窗外即是忠孝西路與北門周邊街廓。</figcaption>
+            <button type="button" data-idx="1"><img src="img/094240.jpg" alt="巴士車內螢幕亮起 OPEN HOUSE TAIPEI 標誌，徐千捷在車頭導覽，左窗外可見忠孝西路地下道入口"></button>
+            <figcaption><b>09:42 移動大客廳開講</b>車內螢幕亮起 OPEN HOUSE TAIPEI 標誌，徐千捷在車頭拿麥克風導覽，左窗外正是忠孝西路地下道入口。</figcaption>
           </figure>
         </div>
-        <figure class="fig">
-          <button type="button" data-idx="2"><img src="img/094240.jpg" alt="巴士行經忠孝東路與公路原點周邊"></button>
-          <figcaption><b>09:42 行經公路原點</b>從地底捷運重返地面車窗，重新辨識臺北主幹道的方向與建築尺幅。</figcaption>
-        </figure>
       </article>
 
       <!-- Chapter 2 -->
@@ -731,8 +727,7 @@ footer{max-width:1120px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
   // Lightbox
   const photos = [
     { src: 'img/092433.jpg', cap: '09:24 臺北車站東三門報到集結，準備登上打開台北首班公路沙龍巴士。' },
-    { src: 'img/093328.jpg', cap: '09:33 登上公路巴士，螢幕亮起 OPEN HOUSE TAIPEI 標誌，車窗外即是忠孝西路街景。' },
-    { src: 'img/094240.jpg', cap: '09:42 行經台灣公路原點周邊，從地底捷運重返地面車窗重新辨識臺北主幹道。' },
+    { src: 'img/094240.jpg', cap: '09:42 移動大客廳開講：車內螢幕亮起 OPEN HOUSE TAIPEI 標誌，徐千捷在車頭拿麥克風導覽，左窗外正是忠孝西路地下道入口。' },
     { src: 'img/095821.jpg', cap: '統創龍騰大樓一樓挑高木構大柱，以溫潤木質呼應綠建築與環境關懷。' },
     { src: 'img/095822.jpg', cap: '統創龍騰大樓「多寶格」層次立面與格柵變化，勾勒東方龍形律動。' },
     { src: 'img/095826.jpg', cap: '統創退縮捐贈給市府的鄰里公園綠帶，呼應早年上埤與瑠公圳支線紋理。' },
@@ -775,9 +770,16 @@ footer{max-width:1120px;margin:20px auto 12px;padding:16px max(4vw,18px) 10px;bo
   }
 
   document.querySelectorAll('[data-idx]').forEach(btn => {
-    btn.addEventListener('click', () => show(Number(btn.dataset.idx)));
+    btn.addEventListener('click', () => {
+      const src = btn.querySelector('img')?.getAttribute('src');
+      const idx = photos.findIndex(p => p.src === src);
+      show(idx >= 0 ? idx : 0);
+    });
   });
-  document.getElementById('heroZoom').addEventListener('click', () => show(11));
+  document.getElementById('heroZoom').addEventListener('click', () => {
+    const idx = photos.findIndex(p => p.src === 'img/111932.jpg');
+    show(idx >= 0 ? idx : 0);
+  });
   document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
   document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
   document.getElementById('lbClose').addEventListener('click', close);
