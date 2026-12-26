@@ -82,6 +82,17 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .r-card h3{font-size:16.5px;line-height:1.38}
 .r-card p{margin:0;font-size:13.8px;line-height:1.62;color:var(--mute)}
 
+/* 走讀停留點快速索引（模式 A：圓角膠囊） */
+.spot-nav{margin:0 0 30px;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.spot-nav-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;margin-bottom:12px}
+.spot-nav-head b{font-family:"Noto Serif TC",serif;font-size:16.5px;color:var(--ink)}
+.spot-nav-head small{font-size:13px;color:var(--mute)}
+.spot-pills{display:flex;flex-wrap:wrap;gap:8px}
+.spot-pills a{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.35;min-height:36px;transition:border-color .16s,background .16s,color .16s}
+.spot-pills a:hover{border-color:var(--acc);background:var(--tint-acc);color:var(--acc)}
+.spot-pills a span{font-family:"Noto Serif TC",serif;font-weight:800;font-size:12.5px;color:var(--acc)}
+[id^="spot-"]{scroll-margin-top:24px}
+
 /* 2-Column Editorial Workspace */
 .workspace{display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:34px;align-items:start;padding-bottom:36px}
 
@@ -270,6 +281,30 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
     </div>
   </section>
 
+  <nav class="spot-nav" aria-label="走讀停留點快速索引">
+    <div class="spot-nav-head">
+      <b>走讀停留點快速索引</b>
+      <small>依實際動線拆列 15 處地點、建物與焦點，點擊直達對應段落</small>
+    </div>
+    <div class="spot-pills">
+      <a href="#spot-balcony"><span>1</span>三樓陽台市集</a>
+      <a href="#spot-countdown"><span>2</span>鐵窗 228 天倒數日曆</a>
+      <a href="#spot-school"><span>3</span>新興國中（行天宮原址）</a>
+      <a href="#spot-temple"><span>4</span>新興宮（水閘門土地公）</a>
+      <a href="#spot-jinxin"><span>5</span>錦新大樓（時代大飯店）</a>
+      <a href="#spot-lantern"><span>6</span>涵洞口彩繪燈籠巷</a>
+      <a href="#spot-hotel"><span>7</span>趣旅館 2F 123 房長廊</a>
+      <a href="#spot-snail"><span>8</span>交誼廳《蝸牛空殼》展間</a>
+      <a href="#spot-poya"><span>9</span>寶雅大門・昔日商場入口</a>
+      <a href="#spot-chute"><span>10</span>直落式垃圾管道口</a>
+      <a href="#spot-joint"><span>11</span>三連棟抗震伸縮縫</a>
+      <a href="#spot-elevator"><span>12</span>2011 年後裝電梯</a>
+      <a href="#spot-doors"><span>13</span>三單位門面密碼</a>
+      <a href="#spot-lightwell"><span>14</span>圓孔空心磚天井</a>
+      <a href="#spot-roofview"><span>15</span>三樓俯瞰新興宮廟頂</a>
+    </div>
+  </nav>
+
   <div class="workspace">
     <div class="main-col">
 
@@ -280,9 +315,9 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-floor">3F 陽台與室內長廊</span>
           <span class="ch-time">13:07–13:12</span>
         </div>
-        <h2>雨中三樓陽台：錯過再等五十年的法式共用長廊</h2>
+        <h2 id="spot-balcony">雨中三樓陽台：錯過再等五十年的法式共用長廊</h2>
         <p>正式集合前先溜上三樓探路，迎面而來的是一條筆直望不見盡頭的露天木棧平台。老住戶後來形容，這條連通整排住戶的<b>三樓共用陽台</b>，推開拉門就能散步種花，簡直就像<b>法國老城公寓的開放長廊</b>，在五十年前的臺北極為罕見，如今幾乎找不到第二處相同設計。</p>
-        <p>陽台市集海報豪氣寫著「<b>20+ 創意品牌就在樓上三樓陽台！錯過再等 50 年</b>」。這天因為雨勢斷續，戶外陽傘下仍有幾組無畏風雨的攤位與可愛柴犬留守，其餘攤商則靈活移進一牆之隔的<b>三樓室內長廊</b>，在鐵捲門與磨石子地板之間開起微型街市。轉角處一面鐵窗格外引人駐足：社宅熱心住戶「通哥」拿舊日曆背面畫出斗大的紅字「<b>228 天</b>」，旁邊貼滿一疊標註天數的便利貼，提醒著大家租約終有盡頭。</p>
+        <p id="spot-countdown">陽台市集海報豪氣寫著「<b>20+ 創意品牌就在樓上三樓陽台！錯過再等 50 年</b>」。這天因為雨勢斷續，戶外陽傘下仍有幾組無畏風雨的攤位與可愛柴犬留守，其餘攤商則靈活移進一牆之隔的<b>三樓室內長廊</b>，在鐵捲門與磨石子地板之間開起微型街市。轉角處一面鐵窗格外引人駐足：社宅熱心住戶「通哥」拿舊日曆背面畫出斗大的紅字「<b>228 天</b>」，旁邊貼滿一疊標註天數的便利貼，提醒著大家租約終有盡頭。</p>
 
         <div class="duo">
           <figure class="fig">
@@ -358,7 +393,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-floor">一樓後巷與周邊街廓</span>
           <span class="ch-time">13:13–13:32</span>
         </div>
-        <h2>穿越林森北路與新生大排：行天宮原址、水閘門土地公與街廓身世</h2>
+        <h2 id="spot-school">穿越林森北路與新生大排：行天宮原址、水閘門土地公與街廓身世</h2>
         <p>下午一點過後，隊伍在一樓 219 室外的植栽廊道集合出發，先沿著建築後方緊貼校園的巷道繞行。一牆之隔便是 <b>1968 年創校的新興國中</b>，牆上斑駁的鐵皮還留著復古網球選手壁畫。許多社宅住戶都笑說，每天清晨六點準時被校園傳來的打網球聲叫醒，家長還會拿來催促賴床的孩子：「人家都在打網球了，你怎麼還不起床！」</p>
         <p>導覽員在巷口拋出一道在地考題：這附近有座全臺知名的宮廟，最初其實就蓋在眼前新興國中的校地上，答案正是<b>行天宮</b>。當年因推動九年國民義務教育急需興建校地，行天宮因此遷往今日民權東路現址；然而另一座歷史更久、日治時期便已存在的小廟卻留了下來，那就是緊貼著市場側邊的<b>新興宮</b>。</p>
 
@@ -374,7 +409,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
         </div>
 
         <section class="hood-grid" aria-label="新興市場周邊三大街廓密碼">
-          <article class="hood-card">
+          <article class="hood-card" id="spot-temple">
             <small>信仰與水文</small>
             <h4>新興宮：為了不吵架而建的水閘門土地公</h4>
             <p>昔日新生高架橋下是灌溉農田的<b>新生大排</b>（連接瑠公圳下游）。高低農田常因開關水閘門起紛爭，農民遂籌組管理委員會並立土地公廟「神明在看」以息爭端，1968 年為配合國中校地完整才遷至現址。</p>
@@ -384,7 +419,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
             <h4>淹水總淹對面、這裡卻乾爽</h4>
             <p>老住戶回憶，早年新生大排遇雨常淹水，對側國中一帶甚至會淹到停課，但新興市場這一側卻神奇地幾乎不淹水，鄰里間總半開玩笑歸功於土地公與地勢保佑。</p>
           </article>
-          <article class="hood-card">
+          <article class="hood-card" id="spot-jinxin">
             <small>都市傳說與影視</small>
             <h4>錦新大樓前身與《艋舺》涵洞</h4>
             <p>轉角高樓即俗稱猛鬼大樓的<b>錦新大樓</b>，原規劃為高級商場與酒店式套房，因一房多賣糾紛改作「<b>時代大飯店</b>」，後因早期玻璃帷幕難逃生釀成 19 死大火。一旁高架橋下罕見的<b>涵洞</b>，則曾是電影《艋舺》與八點檔取景地。</p>
@@ -396,7 +431,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
             <button type="button" data-lb="7"><img src="img/132230.jpg" alt="導覽員在深色建築巷弄內舉起老照片圖卡為團員解說"></button>
             <figcaption><b>巷弄裡的時空對照：</b>導覽員高舉時代大飯店與老街景照片，對照眼前高架橋與街廓變遷。</figcaption>
           </figure>
-          <figure class="fig">
+          <figure class="fig" id="spot-lantern">
             <button type="button" data-lb="8"><img src="img/133210.jpg" alt="從新生高架橋下路口望向趣旅館與掛滿彩繪燈籠的側巷"></button>
             <figcaption><b>涵洞口的彩繪燈籠：</b>走過新生北路路口望向趣旅館，巷頂燈籠由周邊鄰里共同彩繪，許多店家曾是市場老主顧。</figcaption>
           </figure>
@@ -410,7 +445,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-floor">趣旅館 2F 客房層與 1F 交誼廳</span>
           <span class="ch-time">13:33–13:45</span>
         </div>
-        <h2>首度開箱趣旅館：在 123 間客房長廊裡遇見《蝸牛空殼》</h2>
+        <h2 id="spot-hotel">首度開箱趣旅館：在 123 間客房長廊裡遇見《蝸牛空殼》</h2>
         <p>穿過一樓的彩繪燈籠巷，我們走進這趟最難得的解鎖站點。早年市場處為了活化日益冷清的空間，公開招商引進青年旅館，由原本在周邊經營汽車旅館與商旅的<b>探索集團</b>承接，打造出旗下第一個青年旅館品牌「<b>趣旅館（Hotel Fun）</b>」。團隊原本看中鄰近捷運站與市中心難得一見的大坪數樓面，希望讓外國背包客從這裡認識臺北。</p>
         <p>一踏上二樓，所有人都被眼前的尺度震懾：因為建築本體是三連棟接續而成，整個二樓足足容納了 <b>123 間客房</b>，工業風指標指引著彷彿沒有盡頭的走廊。這一年是打開台北團隊<b>首度與趣旅館合作</b>，不僅破例開放導覽團穿行二樓客房通道，更將一樓交誼廳借出作為<b>限時兩天的特別展間</b>。</p>
 
@@ -425,7 +460,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           </figure>
         </div>
 
-        <div class="callout warm">
+        <div class="callout warm" id="spot-snail">
           <span class="c-title">展間裡的平行宇宙：2015 年純白改造案與紀錄片《蝸牛空殼》</span>
           在一樓交誼廳的限時展櫃中，旅館大方借出了 <b>2015 年開幕前的原始改建企劃書</b>，原本連樓上立面都打算翻新成極簡純白色調，後來因種種考量才保留成今日深灰與老宅並存的面貌。現場同步放映駐點於此的<b>楊如意導演</b>所拍攝的紀錄片《<b>蝸牛空殼</b>》：早年居民看著日漸空出的房間與市府消極的修繕回應，曾感嘆這裡像只空殼；如今透過市集、展覽與走讀，大家正努力在最後的時光裡替這只殼重新注入生氣。
         </div>
@@ -438,7 +473,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-floor">林森北路立面與 1F 商場</span>
           <span class="ch-time">13:46–13:55</span>
         </div>
-        <h2>重返 1973 中華商場記憶：從寶雅大門、蜜豆冰到深夜滷味中盤</h2>
+        <h2 id="spot-poya">重返 1973 中華商場記憶：從寶雅大門、蜜豆冰到深夜滷味中盤</h2>
         <p>走出旅館繞回林森北路正面，抬頭一望，整棟建築的「三明治結構」一目了然：最底層是燈火通明的連鎖美妝店，中段二樓包覆著旅館的深色格柵與展板，最上方三至五樓則是保留五十年前線條的公宅陽台。當導覽員站在<b>寶雅正門</b>前舉起一張泛黃老照片時，時空彷彿瞬間疊影：眼前這扇被封閉重整的店面，正是當年「<b>新興綜合市場</b>」最熱鬧的中央主入口。</p>
         <p>老住戶 Claire 生動地形容，1973 年落成的新興市場，運作概念其實很像縮小版的<b>中華商場</b>。當時一樓共有三條貫通林森北路與新生北路的通道，許多鄰居甚至直接穿過市場當捷徑；入口一進來就有連租三格店面的老雜貨店，每逢過年與尾牙還在門口現做潤餅皮。往裡走有遠近馳名的<b>蜜豆冰、肉圓、炒麵</b>與<b>理髮廳</b>，市場市集主辦人的父親當年便是在較安靜的後側經營理髮廳，靠著市場累積的家業在對面買下公寓定居至今。</p>
 
@@ -468,7 +503,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-floor">一樓側門與磨石子大樓梯</span>
           <span class="ch-time">13:56–14:16</span>
         </div>
-        <h2>樓梯間的時光機關：貫穿五層的垃圾管道、921 伸縮縫與 2011 年電梯</h2>
+        <h2 id="spot-chute">樓梯間的時光機關：貫穿五層的垃圾管道、921 伸縮縫與 2011 年電梯</h2>
         <p>繞回建築側門準備上樓前，Claire 在一處不起眼的鐵柵前停下腳步，指著頭頂比劃出一段早已消失在現代臺北的居住科技：<b>直落式垃圾管道</b>。這棟 1973 年的建築當年引進日式公宅設計，全棟設有三四座貫穿五樓到一樓的垂直天井通道，居民不必下樓追垃圾車，在每一層樓梯間拉開鐵門把垃圾一丟，就會一路墜落到一樓集中室，再由清潔隊員拿長耙子清出。後來實施垃圾分類與專用袋後管道才全數封死，如今走上磨石子樓梯轉角，仍能在公佈欄下方看見那塊被水泥封起的方形鐵蓋，一旁牆角還留著手寫「<b>四、五樓職員宿舍請勿進入</b>」的老牌子。</p>
 
         <div class="duo">
@@ -484,8 +519,8 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
 
         <div class="mix-split">
           <div>
-            <p>穿行樓層時，導覽員特別點出三連棟之間一道不起眼的接縫。五十年前的建築師在長達數十公尺的量體中預留了<b>抗震伸縮縫</b>，讓棟與棟之間在地震搖晃時保留緩衝空間，不致互相擠壓碰撞。Claire 語氣滿是驕傲地說，這裡住起來實在很安心，連 <b>921 大地震</b>那晚牆面都幾乎毫髮無傷。</p>
-            <p>而樓梯間旁那兩座略顯現代的電梯，則是直到 <b>2011 年才由居民陳情加裝</b>的設施。原來 1973 年入住的教職員多半獲承諾可住到終老，轉眼四十年過去，長輩們陸續邁入八、九十歲高齡，每天爬四、五層樓成了沉重負擔，這才催生出後裝電梯，默默守護著老教師的晚年。</p>
+            <p id="spot-joint">穿行樓層時，導覽員特別點出三連棟之間一道不起眼的接縫。五十年前的建築師在長達數十公尺的量體中預留了<b>抗震伸縮縫</b>，讓棟與棟之間在地震搖晃時保留緩衝空間，不致互相擠壓碰撞。Claire 語氣滿是驕傲地說，這裡住起來實在很安心，連 <b>921 大地震</b>那晚牆面都幾乎毫髮無傷。</p>
+            <p id="spot-elevator">而樓梯間旁那兩座略顯現代的電梯，則是直到 <b>2011 年才由居民陳情加裝</b>的設施。原來 1973 年入住的教職員多半獲承諾可住到終老，轉眼四十年過去，長輩們陸續邁入八、九十歲高齡，每天爬四、五層樓成了沉重負擔，這才催生出後裝電梯，默默守護著老教師的晚年。</p>
           </div>
           <figure class="fig">
             <button type="button" data-lb="16"><img src="img/141525.jpg" alt="2011年為體恤高齡退休教師加裝的電梯門面"></button>
@@ -501,7 +536,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-floor">3F–5F 公宅長廊與公用陽台</span>
           <span class="ch-time">14:17–14:28</span>
         </div>
-        <h2>一扇門看懂三個單位：天井、手機攝影展與倒數中的家</h2>
+        <h2 id="spot-doors">一扇門看懂三個單位：天井、手機攝影展與倒數中的家</h2>
         <p>正式踏進三樓住宅長廊，走廊兩側的牆面正展出<b>楊如意導演</b>帶領住戶舉辦的<b>手機攝影工作坊成果展</b>，一張張平凡卻真摯的居家角落，替冷冽的長廊添上溫度。更令人著迷的，是導覽員教大家用「<b>看門</b>」來辨識三到五樓的權屬：因為當年是等老教師陸續搬離或過世後，才零星將空屋轉交不同單位，導致同一條走廊上並存著<b>三個管理單位</b>，修繕預算天差地別，連門面都成了最直白的線索。</p>
 
         <section class="door-grid" aria-label="三至五樓三個管理單位對照表">
@@ -546,7 +581,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           </figure>
         </div>
 
-        <p>導覽尾聲，有位第一代社宅住戶大方打開家門分享實況：沒有管理員與兒童遊戲室雖然克難，甚至偶爾還得提防老屋縫隙鑽進小老鼠，但超便宜的租金確實成了許多小家庭在臺北市中心落腳的避風港。走在狹長走廊上，我卻絲毫不覺得悶熱昏暗，秘密就在於牆面一座座覆著百葉與<b>圓孔空心磚的通風天井</b>。由於建築縱深極深，兩房戶型也不過十七坪上下，五十年前的建築師在戶與戶之間鑿出天井引入天光與對流，讓每個房間都開得出窗戶；即便部分住戶因空間有限拿天井當儲藏角落，整條長廊至今依然清爽透風。</p>
+        <p id="spot-lightwell">導覽尾聲，有位第一代社宅住戶大方打開家門分享實況：沒有管理員與兒童遊戲室雖然克難，甚至偶爾還得提防老屋縫隙鑽進小老鼠，但超便宜的租金確實成了許多小家庭在臺北市中心落腳的避風港。走在狹長走廊上，我卻絲毫不覺得悶熱昏暗，秘密就在於牆面一座座覆著百葉與<b>圓孔空心磚的通風天井</b>。由於建築縱深極深，兩房戶型也不過十七坪上下，五十年前的建築師在戶與戶之間鑿出天井引入天光與對流，讓每個房間都開得出窗戶；即便部分住戶因空間有限拿天井當儲藏角落，整條長廊至今依然清爽透風。</p>
 
         <div class="duo">
           <figure class="fig">
@@ -559,7 +594,7 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
           </figure>
         </div>
 
-        <p>走到長廊盡頭，從三樓陽台邊緣探頭往下望，剛才在地面仰望的<b>新興宮</b>，此刻正以滿布剪黏與燕尾的屋脊鋪展在腳下；再往下退回一樓，穿過迷宮般交錯的市場老通道，門面外擺滿綠意盆栽的老店正亮著暖黃燈光。這場原訂日文、卻在細雨裡變成中文對話的走讀，就在老建築五十年來最溫柔的午後告一段落。</p>
+        <p id="spot-roofview">走到長廊盡頭，從三樓陽台邊緣探頭往下望，剛才在地面仰望的<b>新興宮</b>，此刻正以滿布剪黏與燕尾的屋脊鋪展在腳下；再往下退回一樓，穿過迷宮般交錯的市場老通道，門面外擺滿綠意盆栽的老店正亮著暖黃燈光。這場原訂日文、卻在細雨裡變成中文對話的走讀，就在老建築五十年來最溫柔的午後告一段落。</p>
 
         <div class="duo">
           <figure class="fig">
