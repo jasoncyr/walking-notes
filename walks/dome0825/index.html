@@ -185,6 +185,22 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .af-card h3{font-size:17px;color:var(--acc);margin-bottom:7px}
 .af-card p{margin:0;font-size:14.8px;line-height:1.72}
 
+/* Alt-view comparison section */
+.alt-view{margin:24px 0 26px;padding:26px;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--clay);border-radius:14px}
+.alt-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px 18px;margin-bottom:14px}
+.alt-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--clay);background:var(--tint-clay);padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.alt-head h2{font-size:clamp(20px,2.6vw,25px);line-height:1.3}
+.yt-btn{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;background:var(--clay);color:#fff;text-decoration:none;font-size:13.8px;font-weight:700;white-space:nowrap}
+.yt-btn:hover{opacity:.9}
+.alt-intro{margin:0 0 18px;font-size:15.5px;line-height:1.75}
+.alt-intro b,.cmp-table b{color:var(--acc);font-weight:700}
+.cmp-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+.cmp-table{width:100%;border-collapse:collapse;font-size:14.2px;line-height:1.68;min-width:600px}
+.cmp-table th{text-align:left;padding:11px 14px;background:var(--tint);color:var(--ink);font-family:"Noto Serif TC",serif;font-weight:700;border-bottom:1px solid var(--line)}
+.cmp-table td{padding:11px 14px;vertical-align:top;border-bottom:1px solid var(--line);background:var(--bg)}
+.cmp-table tr:last-child td{border-bottom:none}
+.cmp-table td:first-child{font-weight:700;color:var(--ink);white-space:nowrap;background:var(--paper);width:128px}
+
 footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:13.8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
 
 /* Lightbox */
@@ -396,7 +412,7 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
         </div>
         <h2>三壘側選手席與 74 公尺無柱穹頂</h2>
         <p id="stop-dugout">穿過最後一道短廊，眼前驟然豁亮，我們已經站在<b>三壘側選手席（Dugout）</b>裡。木質長凳後方設有球具格與直通牛棚、中控台的專線電話，頭頂正上方就是<b>啦啦隊應援台</b>。導覽員笑著分享一個只有站進來才懂的小趣聞：因為選手席略低於場地平面，不少總教練習慣在欄杆旁多墊一只箱子，才能把整座球場看個通透。</p>
-        <p id="stop-roof">踏出草皮之前，導覽員要大家先抬頭仰望這片一望無際的屋頂。整座四萬人室內球場竟然<b>沒有任何一根落柱、主樑或副樑</b>，靠的是臺灣少見的「<b>地面組裝、整體頂升</b>」工法：超過 <b>7,000 支菱格紋鋼管</b>先在地面拼組，再逐段拉升到 <b>74 公尺</b>最高點與周圍環形結構鎖合，讓重達 <b>4,600 多噸</b>的屋頂重量均勻分散到外環。</p>
+        <p id="stop-roof">踏出草皮之前，導覽員要大家先抬頭仰望這片一望無際的屋頂。整座四萬人室內球場竟然<b>沒有任何一根落柱、主梁或副梁</b>，靠的是臺灣少見的「<b>地面組裝、整體頂升</b>」工法：超過 <b>7,000 支菱格紋鋼管</b>先在地面拼組，再逐段拉升到 <b>74 公尺</b>最高點與周圍環形結構鎖合，讓重達 <b>4,600 多噸</b>的屋頂重量均勻分散到外環。</p>
         <p>順著雷射筆光點往穹頂細看，白色鋼管之間藏著許多機關：中央方形的<b>母桁架</b>可一路降到離地 1 公尺，方便未來演唱會快速吊掛燈光音響；全館還預留了 <b>134 具鏈條吊車</b>供主辦方靈活調度；而穿梭在 74 公尺高空的黑色通道，則是號稱<b>全臺最安全的貓道</b>，館方當時已悄悄評估未來開放貓道高空導覽的可能性，讓現場團員聽得既期待又腿軟。</p>
 
         <div class="spec-grid" aria-label="大巨蛋屋頂工程數據矩陣">
@@ -408,7 +424,7 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <div class="spec-box g">
             <span class="spec-num">7,000+ 支</span>
             <h4>菱格紋鋼管地面組裝頂升</h4>
-            <p>無主樑與副樑阻擋視線，先於地面拼構再整體頂升至最高點與環形外構接合。</p>
+            <p>無主梁與副梁阻擋視線，先於地面拼構再整體頂升至最高點與環形外構接合。</p>
           </div>
           <div class="spec-box c">
             <span class="spec-num">4,600 噸</span>
@@ -685,6 +701,55 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
         <h3>4. 記錄一座地標「尚未完全就定位」的瞬間</h3>
         <p>傍晚走過還沒開張的 B2 地下商店街與空無一人的捷運連通道，特別有感：所有宏偉建築都有一個轉瞬即逝的過渡期，而我們剛好在它全面商業化之前，替那個夏天按下了快門。</p>
       </article>
+    </div>
+  </section>
+
+  <section class="alt-view" aria-label="同日另一視角對照">
+    <div class="alt-head">
+      <div>
+        <span class="alt-tag">延伸閱讀 · 同日鏡像場次對照</span>
+        <h2>熱心民眾上傳的另一視角：遠雄巨蛋總經理李柏熹一壘側場</h2>
+      </div>
+      <a class="yt-btn" href="https://www.youtube.com/watch?v=gFjYERDdkTE" target="_blank" rel="noopener">▶ 觀看 YouTube 現場紀錄</a>
+    </div>
+    <p class="alt-intro">同一天上午 11 點其實兵分兩組出發，也有熱心民眾將另一組由<b>遠雄巨蛋總經理李柏熹</b>親自帶隊走<b>一壘側</b>的完整實況上傳至 YouTube。對照之下，本篇三壘側導覽偏重場館工程數據與實務操作，總經理場則端出大量決策秘辛與歷史脈絡，兩組視角剛好互為拼圖：</p>
+    <div class="cmp-wrap">
+      <table class="cmp-table">
+        <thead>
+          <tr>
+            <th>比較面向</th>
+            <th>本場紀錄（三壘側・導覽員強明）</th>
+            <th>另一視角（一壘側・李柏熹總經理）</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>動線與限定空間</td>
+            <td>Gate 4 報到下 B2，走 Gate 5 進三壘側更衣室、牛棚、打擊區與<b>選手餐廳</b>；午後另有市集、公共藝術與環境舞。</td>
+            <td>由 B1 戶外電梯下地下廣場，走<b>一壘側後場車道</b>、預告<b>大巨蛋歷史牆</b>、相鄰藝人休息室連通門、<b>直通洲際酒店高爾夫球車通道</b>、總教練室、揮棒鏡子區與<b>啦啦隊搖滾區離場通道</b>。</td>
+          </tr>
+          <tr>
+            <td>歷史與建築視角</td>
+            <td>重提 1991 職棒二年大雨喊出巨蛋夢；詳述 <b>7,000 支鋼管</b>整體頂升、<b>74 公尺貓道</b>、<b>134 具吊車</b>、L1 分流層與 TOA 廣播音響。</td>
+            <td>細數 BOT <b>低自償性</b>「以商養蛋」，還原黃大洲、陳水扁、宋楚瑜到馬英九跨市長選址與松菸第 99 處古蹟 8+10 公頃拆帳；點出 <b>Populous</b> 設計與獨創雙大門（黃仁勳開球由此進出），自豪屋頂 <b>220m × 170m</b> 美感勝過北海道 ES CON FIELD。</td>
+          </tr>
+          <tr>
+            <td>後場與營運秘辛</td>
+            <td>聚焦<b>美津濃捲曲草皮</b>分區鋪設、負重保護墊與專用<b>梳草機</b>，以及外野卸貨口、五樓空調調校。</td>
+            <td>揭露防護員室漏做<b>水療池給排水</b>日後改建；獨立<b>女裁判室</b>避嫌；38 座置物櫃因滑壘無處放鑰匙收起鎖頭；MLB 顧問認牛棚護網非必要；Dugout 過深後加踏階長椅；草皮壽命約 10 年與 LED 接頭鬆脫（大谷翔平趣聞）；並公開<b>球員 vs. 啦啦隊鐵粉選位攻略</b>。</td>
+          </tr>
+          <tr>
+            <td>同一議題的出入</td>
+            <td>屋頂重 <b>4,600 多噸</b>；更衣室為 MLB 座椅與捲曲草皮；漏水正逐點抓漏；外野座椅將於 <b>9–10 月裝椅套</b>。</td>
+            <td>屋頂重近 <b>5,000 公噸</b>；座椅為台灣廠商製 <b>NBA 同級</b>；更衣室實為<b>綠色地毯</b>，被釘鞋勾破將全面改橡膠地墊；坦言漏水與電梯故障源自<b>停工十年日曬雨淋</b>；強硬回應規範本無限制座椅顏色。</td>
+          </tr>
+          <tr>
+            <td>互動與紀念品</td>
+            <td>結束填問卷領取大巨蛋專屬杯墊。</td>
+            <td>現場 <b>6 題有獎徵答</b>送出 5 瓶雷射標籤投手丘紅土，離場前點出杯墊正是日本藝術家<b>長尾智子《巨蛋寓言》</b>聯名吸水杯墊。</td>
+          </tr>
+        </tbody>
+      </table>
     </div>
   </section>
 </main>
