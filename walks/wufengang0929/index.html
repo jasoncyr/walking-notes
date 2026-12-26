@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五分港溪與關渡稻浪：走進臺北最後的自然河道（2024/09/29）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 雨後放晴的九月週日午後，從北投焚化廠主題館沿五分港溪木棧道走到舊雙溪河攔水壩，再轉進洲美水圳與稻田田埂，以自然博物田野誌的平實眼光記下臺北最後一片自然河道與稻浪。
+   IDEA: 結合田野手札與雙欄生態誌版型：滿版稻田煙囪封面＋四格現場亮點＋吸頂七站停留索引＋主文與黏性檔案欄，並穿插原生／外來種對照卡與野鴿減量實測矩陣。
+   PICTURE: 頂部滿版照片為關渡平原翠綠稻浪與北投焚化廠彩繪煙囪同框（img/154431.jpg），呈現都市邊緣最戲劇性的農田與基礎設施對話。
+   COLOUR & TYPE: 米白田野紙 #f6f5ef、深墨葉綠 #16221d、溪畔苔蘚綠 #246b54（關鍵詞主色）、稻穗秋陽琥珀 #a86819、舊河道青藍 #2d5f78；Noto Serif TC 標題 + Noto Sans TC 內文，支援亮暗雙模式。
+   LAYOUT: 滿版 Hero（僅精煉兩句簡介）＋活動資訊列＋四格獨特亮點＋吸頂七站路線索引＋雙欄主文／右側黏性檔案欄＋四格散場後記＋頁尾與燈箱。 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f6f5ef,#101513);
+  --paper:light-dark(#fdfcf8,#18201d);
+  --ink:light-dark(#18221e,#e7ece9);
+  --mute:light-dark(#56635d,#98a6a0);
+  --acc:light-dark(#246b54,#6fd3ae);
+  --acc-soft:light-dark(#e4f1ec,#193028);
+  --amber:light-dark(#a86819,#e6b365);
+  --amber-soft:light-dark(#f6eedf,#2b2317);
+  --river:light-dark(#2d5f78,#82bed9);
+  --river-soft:light-dark(#e6f0f5,#172730);
+  --line:light-dark(#dcd9ce,#2a3530);
+  --shadow:light-dark(0 8px 24px rgba(18,32,26,.07),0 10px 28px rgba(0,0,0,.35));
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+b,strong{color:var(--acc);font-weight:700}
+
+/* Hero */
+.hero{position:relative;min-height:clamp(430px,66vh,620px);display:flex;align-items:flex-end;background:#111d18;color:#f7f7f2;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,24,19,.24) 0%,rgba(12,24,19,.46) 46%,rgba(10,18,15,.92) 100%)}
+.hero-tools{position:absolute;top:16px;right:max(3vw,16px);z-index:3;display:flex;gap:8px;flex-wrap:wrap}
+.hero-btn{border:1px solid rgba(255,255,255,.32);background:rgba(13,24,20,.64);backdrop-filter:blur(8px);color:#f7f7f2;font:500 13.5px/1 "Noto Sans TC",sans-serif;padding:9px 14px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:background .18s,border-color .18s}
+.hero-btn:hover{background:rgba(36,107,84,.88);border-color:rgba(255,255,255,.65)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:70px max(4vw,18px) 38px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:13px;letter-spacing:.12em;color:#b7ebd6;font-weight:700;margin-bottom:12px}
+.eyebrow::before{content:"";width:24px;height:2px;background:#6fd3ae}
+.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.15;font-weight:800;letter-spacing:.01em;text-shadow:0 4px 20px rgba(0,0,0,.35)}
+.hero h1 span{display:block;font-size:clamp(20px,2.9vw,30px);font-weight:600;color:#dcece4;margin-top:8px}
+.hero-lead{margin:14px 0 0;max-width:58ch;font-size:16.5px;line-height:1.75;color:rgba(247,247,242,.94)}
+
+/* Meta Bar */
+.meta-bar{background:#15251f;color:#d6e2dc;border-top:1px solid rgba(255,255,255,.1)}
+.meta-in{max-width:1160px;margin:0 auto;padding:18px max(4vw,18px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 22px;font-size:14px;line-height:1.55}
+.meta-item b{display:block;font-size:11.5px;letter-spacing:.1em;color:#8ee3c3;margin-bottom:3px;font-weight:700}
+.meta-item a{color:#f2f8f5}
+
+/* Wrapper */
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Highlights Strip */
+.highlights{padding:34px 0 10px}
+.sec-cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;margin-bottom:16px}
+.sec-cap h2{font-size:clamp(21px,2.6vw,27px)}
+.sec-cap p{margin:0;font-size:14.5px;color:var(--mute)}
+.hl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.hl-card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:16px 16px 15px;box-shadow:var(--shadow)}
+.hl-card.a{border-top-color:var(--amber)}
+.hl-card.r{border-top-color:var(--river)}
+.hl-tag{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:2px 8px;border-radius:999px;background:var(--acc-soft);color:var(--acc);margin-bottom:8px}
+.hl-card.a .hl-tag{background:var(--amber-soft);color:var(--amber)}
+.hl-card.r .hl-tag{background:var(--river-soft);color:var(--river)}
+.hl-card h3{font-size:17px;line-height:1.35;margin-bottom:6px}
+.hl-card p{margin:0;font-size:14px;line-height:1.65;color:var(--mute)}
+
+/* Sticky Route Ribbon */
+.ribbon{position:sticky;top:8px;z-index:10;margin:24px 0 8px;padding:12px 16px;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.ribbon-label{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--acc);white-space:nowrap}
+.ribbon-links{display:flex;flex-wrap:wrap;gap:7px;flex:1}
+.ribbon a{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.35;transition:border-color .16s,background .16s,transform .16s}
+.ribbon a:hover{border-color:var(--acc);background:var(--acc-soft);transform:translateY(-1px)}
+.ribbon a i{font-style:normal;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:5px;background:var(--acc);color:#fff;font-size:11.5px;font-weight:700}
+
+/* Main 2-column workspace */
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:34px;padding:24px 0 18px;align-items:start}
+
+/* Article sections */
+.stop{padding:0 0 38px;margin-bottom:38px;border-bottom:1px solid var(--line)}
+.stop:last-of-type{border-bottom:none;margin-bottom:10px;padding-bottom:10px}
+.stop-head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-bottom:10px}
+.stop-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:13px;color:#fff;background:var(--acc);padding:3px 10px;border-radius:5px;letter-spacing:.05em}
+.stop-time{font-size:13.5px;color:var(--mute);font-weight:500}
+.stop-pill{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--amber-soft);color:var(--amber)}
+.stop-pill.r{background:var(--river-soft);color:var(--river)}
+.stop h2{font-size:clamp(22px,2.9vw,30px);line-height:1.3;margin-bottom:14px}
+.stop p{margin:.78em 0}
+.stop ul{margin:12px 0;padding-left:1.25em}
+.stop li{margin:.42em 0}
+.stop li::marker{color:var(--acc)}
+
+/* Callout */
+.callout{margin:18px 0;padding:15px 18px;background:var(--acc-soft);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;font-size:15px;line-height:1.75}
+.callout.amber{background:var(--amber-soft);border-left-color:var(--amber)}
+.callout.river{background:var(--river-soft);border-left-color:var(--river)}
+.callout-title{display:block;font-family:"Noto Serif TC",serif;font-size:15.5px;font-weight:800;color:var(--ink);margin-bottom:4px}
+
+/* Figures & Photo layouts */
+.fig{margin:18px 0 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:11px;overflow:hidden;background:var(--line);box-shadow:var(--shadow)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4;object-fit:cover}
+.fig button:hover img{transform:scale(1.024)}
+.fig figcaption{margin-top:8px;font-size:13.5px;line-height:1.6;color:var(--mute)}
+.fig figcaption strong{color:var(--ink);font-weight:700}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.duo .fig{margin:0}
+.mix-split{display:grid;grid-template-columns:1.18fr .82fr;gap:22px;align-items:start;margin-top:14px}
+.mix-split .fig{margin:0}
+
+/* Custom Component 1: Species Field Matrix */
+.species-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.sp-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.sp-head{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.sp-head h4{font-size:16.5px}
+.sp-badge{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.sp-badge.native{background:var(--acc-soft);color:var(--acc)}
+.sp-badge.alien{background:var(--amber-soft);color:var(--amber)}
+.sp-card p{margin:0;font-size:14px;line-height:1.65;color:var(--mute)}
+
+/* Custom Component 2: Pigeon Control Matrix */
+.matrix-4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.mx-item{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px;position:relative}
+.mx-item.win{border-color:var(--acc);background:var(--acc-soft)}
+.mx-status{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:4px;margin-bottom:7px;background:var(--amber-soft);color:var(--amber)}
+.mx-item.win .mx-status{background:var(--acc);color:#fff}
+.mx-item h4{font-size:16.5px;margin-bottom:5px}
+.mx-item p{margin:0;font-size:14px;line-height:1.65;color:var(--mute)}
+.mx-item.win p{color:var(--ink)}
+
+/* Custom Component 3: Access & Gear Reference */
+.info-strip{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+.info-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 17px;font-size:14.5px;line-height:1.68}
+.info-box h4{font-size:16px;color:var(--acc);margin-bottom:6px}
+.info-box p{margin:.35em 0;color:var(--mute)}
+
+/* Sticky Right Rail */
+.rail{position:sticky;top:76px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 17px;box-shadow:var(--shadow)}
+.rail-card h3{font-size:15px;letter-spacing:.08em;color:var(--acc);margin-bottom:10px;padding-bottom:7px;border-bottom:1px dashed var(--line)}
+.toc-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toc-list a{display:flex;gap:8px;align-items:baseline;text-decoration:none;color:var(--ink);font-size:13.5px;line-height:1.45;padding:4px 6px;border-radius:6px;transition:background .15s}
+.toc-list a:hover{background:var(--acc-soft);color:var(--acc)}
+.toc-list span{color:var(--acc);font-weight:700;font-size:12px;flex:none}
+
+.tl{list-style:none;margin:0;padding:0 0 0 12px;border-left:2px solid var(--line);display:grid;gap:9px}
+.tl li{position:relative;font-size:13px;line-height:1.48;color:var(--mute)}
+.tl li::before{content:"";position:absolute;left:-17px;top:5px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.tl b{display:block;font-size:12px;color:var(--ink)}
+
+.dossier-dl{margin:0;display:grid;gap:8px;font-size:13.5px;line-height:1.5}
+.dossier-dl dt{font-size:11.5px;letter-spacing:.06em;color:var(--mute)}
+.dossier-dl dd{margin:1px 0 0;color:var(--ink);font-weight:500}
+
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+
+/* Afterword */
+.afterword{margin:26px 0 22px;padding:26px;background:var(--paper);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.afterword-head{margin-bottom:16px}
+.afterword-head h2{font-size:clamp(21px,2.8vw,27px);margin-bottom:4px}
+.afterword-head p{margin:0;color:var(--mute);font-size:14.5px}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.af-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.af-card h3{font-size:17px;color:var(--acc);margin-bottom:7px}
+.af-card p{margin:0;font-size:14.5px;line-height:1.72}
+
+footer{max-width:1160px;margin:18px auto 10px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:rgba(8,13,11,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:16px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 115px);object-fit:contain;border-radius:8px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eef4f1;margin-top:12px;font-size:14.5px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:rgba(36,107,84,.85)}
+
+@media(max-width:980px){
+  .meta-in,.hl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .workspace{grid-template-columns:1fr}
+  .rail{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .meta-in,.hl-grid,.duo,.mix-split,.species-grid,.matrix-4,.info-strip,.rail,.af-grid{grid-template-columns:1fr}
+  .ribbon{position:static}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img,.ribbon a{transition:none}
+  .fig button:hover img,.ribbon a:hover{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body id="top"><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・118 場</p></div><ul><li class="yr-se">2026 年 12 月（8）</li><li><a href="../dangchan1226/index.html"><small>2026/12/26</small>城中帳本與街頭追問：臺北不當黨產探究小旅行</a></li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 年 11 月（2）</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li class="yr-se">2026 年 10 月（5）</li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li class="yr-se">2026 年 9 月（11）</li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 年 8 月（1）</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li class="yr-se">2026 年 7 月（2）</li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li class="yr-se">2026 年 6 月（1）</li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 年 5 月（1）</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li class="yr-se">2026 年 4 月（1）</li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li class="yr-se">2026 年 3 月（2）</li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2026 年 1 月（5）</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li class="yr-se">2025 年 12 月（6）</li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 年 11 月（13）</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li class="yr-se">2025 年 10 月（5）</li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li class="yr-se">2025 年 9 月（7）</li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 年 5 月（2）</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li class="yr-se">2025 年 4 月（2）</li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2025 年 2 月（2）</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li class="yr-se">2025 年 1 月（2）</li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li class="yr-se">2024 年 12 月（1）</li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 年 11 月（18）</li><li><a href="../nmh1130/index.html"><small>2024/11/30</small>打開史博館四樓秘境陽台：聽見博物館再造的雙重辯證</a></li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../shuiyuan1128/index.html"><small>2024/11/28</small>水源校區的多重宇宙：千年史前層與深夜草皮踏查</a></li><li><a href="../highway1123/index.html"><small>2024/11/23</small>把城市搬進巴士大客廳：從公路原點、南港方舟到修復前的菊元百貨</a></li><li><a href="../neijiang1122/index.html"><small>2024/11/22</small>內江街的六十種夜色：走讀萬華老屋新生與青山王藝閣</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 10 月（4）</li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 9 月（3）</li><li><a href="../wufengang0929/index.html" aria-current="page"><small>2024/09/29</small>五分港溪與關渡稻浪：走進臺北最後的自然河道</a></li><li><a href="../tgh0921/index.html"><small>2024/09/21</small>雨中走進百年總督官邸：臺北賓館假日開放三場導覽紀實</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 年 8 月（2）</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../dome0825/index.html"><small>2024/08/25</small>臺北大巨蛋：五星後場與公共藝術</a></li><li class="yr-se">2024 年 6 月（1）</li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 年 5 月（3）</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li class="yr-se">2024 年 4 月（3）</li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li class="yr-se">2024 年 3 月（1）</li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2024 年 2 月（2）</li><li><a href="../highway0224/index.html"><small>2024/02/24</small>從台 9 線客隨運轉到 24 小時話務中心：元宵首場打開交通部公路局</a></li><li><a href="../changck0222/index.html"><small>2024/02/22</small>現代之眼：張肇康建築展，在新莊文化部遇見臺灣現代建築的理想與妥協</a></li><li class="yr-se">2024 年 1 月（1）</li><li><a href="../banqiao0109/index.html"><small>2024/01/09</small>選前四日的枋橋雙城：從府中廣場、鐵皮競總走到古城護城河</a></li><li class="yr-se">2023 年 9 月（1）</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026 年 12 月（8）</li><li><a href="../dangchan1226/index.html"><small>2026/12/26</small>城中帳本與街頭追問：臺北不當黨產探究小旅行</a></li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 年 11 月（2）</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li class="yr-se">2026 年 10 月（5）</li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li class="yr-se">2026 年 9 月（11）</li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 年 8 月（1）</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li class="yr-se">2026 年 7 月（2）</li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li class="yr-se">2026 年 6 月（1）</li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 年 5 月（1）</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li class="yr-se">2026 年 4 月（1）</li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li class="yr-se">2026 年 3 月（2）</li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2026 年 1 月（5）</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li class="yr-se">2025 年 12 月（6）</li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 年 11 月（13）</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li class="yr-se">2025 年 10 月（5）</li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li class="yr-se">2025 年 9 月（7）</li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 年 5 月（2）</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li class="yr-se">2025 年 4 月（2）</li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2025 年 2 月（2）</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li class="yr-se">2025 年 1 月（2）</li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li class="yr-se">2024 年 12 月（1）</li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 年 11 月（18）</li><li><a href="../nmh1130/index.html"><small>2024/11/30</small>打開史博館四樓秘境陽台：聽見博物館再造的雙重辯證</a></li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../shuiyuan1128/index.html"><small>2024/11/28</small>水源校區的多重宇宙：千年史前層與深夜草皮踏查</a></li><li><a href="../highway1123/index.html"><small>2024/11/23</small>把城市搬進巴士大客廳：從公路原點、南港方舟到修復前的菊元百貨</a></li><li><a href="../neijiang1122/index.html"><small>2024/11/22</small>內江街的六十種夜色：走讀萬華老屋新生與青山王藝閣</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 10 月（4）</li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 9 月（3）</li><li><a href="../wufengang0929/index.html" aria-current="page"><small>2024/09/29</small>五分港溪與關渡稻浪：走進臺北最後的自然河道</a></li><li><a href="../tgh0921/index.html"><small>2024/09/21</small>雨中走進百年總督官邸：臺北賓館假日開放三場導覽紀實</a></li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 年 8 月（2）</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../dome0825/index.html"><small>2024/08/25</small>臺北大巨蛋：五星後場與公共藝術</a></li><li class="yr-se">2024 年 6 月（1）</li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 年 5 月（3）</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li class="yr-se">2024 年 4 月（3）</li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li class="yr-se">2024 年 3 月（1）</li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2024 年 2 月（2）</li><li><a href="../highway0224/index.html"><small>2024/02/24</small>從台 9 線客隨運轉到 24 小時話務中心：元宵首場打開交通部公路局</a></li><li><a href="../changck0222/index.html"><small>2024/02/22</small>現代之眼：張肇康建築展，在新莊文化部遇見臺灣現代建築的理想與妥協</a></li><li class="yr-se">2024 年 1 月（1）</li><li><a href="../banqiao0109/index.html"><small>2024/01/09</small>選前四日的枋橋雙城：從府中廣場、鐵皮競總走到古城護城河</a></li><li class="yr-se">2023 年 9 月（1）</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2024/09/29</span></div>
+
+<header class="hero">
+  <img class="hero-bg" src="img/154431.jpg" alt="關渡平原翠綠稻田與北投焚化廠彩繪煙囪在雨後晴空下同框">
+  <div class="hero-tools">
+    <button class="hero-btn" type="button" data-hero-lb>放大封面照片</button>
+    <button class="hero-btn" type="button" id="themeBtn" aria-label="切換亮色或暗色模式">切換亮／暗色</button>
+  </div>
+  <div class="hero-in">
+    <div class="eyebrow">2024 河你一起走讀・五分港溪第一場</div>
+    <h1>五分港溪與關渡稻浪<span>走進臺北最後的自然河道</span></h1>
+    <p class="hero-lead">一場雨後放晴的洲美午後散步，從北投焚化廠主題館出發，沿著臺北少見的非三面光舊河道與百年原生穗花棋盤腳前行，在攔水壩與稻田水圳之間讀懂都市生態保育。</p>
+  </div>
+</header>
+
+<section class="meta-bar" aria-label="活動基本資訊">
+  <div class="meta-in">
+    <div class="meta-item"><b>活動日期與時間</b>2024/09/29（日）15:00–17:00</div>
+    <div class="meta-item"><b>集合起點</b><a href="https://maps.app.goo.gl/nNVEWecYaH5mqDZQ9?g_st=com.google.maps.preview.copy" target="_blank" rel="noopener">北投焚化廠主題館</a>（北投區洲美街 271 號）</div>
+    <div class="meta-item"><b>主辦與合作單位</b>臺北市最美河川文化推廣協會 × 臺北市動物保護處</div>
+    <div class="meta-item"><b>走讀路線與尺度</b>五分港溪木棧道 → 舊雙溪河攔水壩 → 洲美水圳田埂（約 1 公里多）</div>
+  </div>
+</section>
+
+<div class="wrap">
+
+  <section class="highlights" aria-label="此行獨特之處">
+    <div class="sec-cap">
+      <h2>要走進現場才看得到的四個亮點</h2>
+      <p>都市水泥河岸之外，洲美依然保留著臺北盆地最原始的水與田</p>
+    </div>
+    <div class="hl-grid">
+      <article class="hl-card">
+        <span class="hl-tag">全臺北罕見</span>
+        <h3>沒有三面光的原始舊河道</h3>
+        <p>雙溪截彎取直後留下的五分港溪，沒有被水泥封死，保有自然護岸、839 種生態調查紀錄，以及上百年歷史的原生穗花棋盤腳。</p>
+      </article>
+      <article class="hl-card a">
+        <span class="hl-tag">臺北唯一</span>
+        <h3>稻浪與焚化廠煙囪同框</h3>
+        <p>走出樹蔭即見關渡平原僅存的大片綠稻，遠方佇立著北投焚化廠彩繪煙囪，也是黑翅鳶常駐捕鼠的珍貴農業棲地。</p>
+      </article>
+      <article class="hl-card r">
+        <span class="hl-tag">稍縱即逝</span>
+        <h3>雨後放晴的剛剛好</h3>
+        <p>午後一場陣雨剛停，既洗出清透藍天與白雲，也逼出滿地非洲大蝸牛，甚至拍到蝸牛爬上「野鴿不餵食」宣導牌的絕妙巧合。</p>
+      </article>
+      <article class="hl-card">
+        <span class="hl-tag">回程祕境</span>
+        <h3>不走原路的洲美水圳田埂</h3>
+        <p>從攔水壩折返時改走農田水圳小徑，一側是成片稻田與茭白筍田，一側是如臺北迷你四草般的樹冠水道，還有綻放的平地金針花。</p>
+      </article>
+    </div>
+  </section>
+
+  <nav class="ribbon" aria-label="走讀停留點快速索引">
+    <span class="ribbon-label">7 處停留點</span>
+    <div class="ribbon-links">
+      <a href="#s1"><i>1</i>北投焚化廠主題館</a>
+      <a href="#s2"><i>2</i>五分港溪木棧道</a>
+      <a href="#s3"><i>3</i>溪畔欄杆與雨後生態</a>
+      <a href="#s4"><i>4</i>關渡平原稻田視野</a>
+      <a href="#s5"><i>5</i>舊雙溪河攔水壩</a>
+      <a href="#s6"><i>6</i>壩畔生態宣導講堂</a>
+      <a href="#s7"><i>7</i>洲美水圳與田埂小徑</a>
+    </div>
+  </nav>
+
+  <div class="workspace">
+    <main>
+
+      <!-- Stop 1 -->
+      <section class="stop" id="s1">
+        <div class="stop-head">
+          <span class="stop-num">STOP 01</span>
+          <span class="stop-time">15:00 – 15:16</span>
+          <span class="stop-pill">集合報到與行前開場</span>
+        </div>
+        <h2>北投焚化廠主題館：從 839 種生態調查出發</h2>
+        <p>這場「2024 河你一起走讀」第一場次選在北投區洲美街的<b>北投焚化廠主題館</b>集合。這段期間天氣起伏頗大，報到時外頭剛飄過雨，大家先在寬敞明亮的大廳避雨兼聽行前說明，領取主辦單位準備的點心，趁著雨勢歇止立刻出發。</p>
+        <p>這場活動由長期認養五分港溪一帶的<b>臺北市最美河川文化推廣協會</b>與<b>臺北市動物保護處</b>攜手辦理，同行有兩位帶隊老師：一位是背著單筒望遠鏡、隨時準備帶大家賞鳥辨識的生態老師，另一位是負責動物保護與棲地宣導的大關老師。出發前，老師先拋出一個讓人眼睛一亮的數字：前幾年在五分港溪周邊做過的生態調查，共紀錄了多達 <b>839 種</b>生物，讓這趟看似低調的河岸散步，一開始就充滿尋寶的期待。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/151120.jpg" alt="學員與親子家庭在北投焚化廠主題館大廳集合聽取開場"></button>
+            <figcaption><strong>主題館大廳集合</strong>：親子家庭與民眾齊聚報到，聽取五分港溪的調查背景與安全提醒。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/151645.jpg" alt="雨後濕潤的步道上，老師背著單筒望遠鏡領隊走向五分港溪"></button>
+            <figcaption><strong>趁晴出發</strong>：剛停雨的路面還映著樹影，帶隊老師扛起單筒望遠鏡，率隊走向河道入口。</figcaption>
+          </figure>
+        </div>
+
+        <div class="info-strip">
+          <div class="info-box">
+            <h4>集合點與交通方式</h4>
+            <p><b>地址</b>：臺北市北投區洲美街 271 號（主題館備有地下停車場）。</p>
+            <p><b>大眾運輸</b>：捷運淡水信義線唭哩岸站步行約 1.5 公里，或搭 218、266、302、指南淡海線至立農國小站步行 1.3 公里；大南客運 550 往返洲美運動公園與關渡，亦可騎乘 YouBike 沿河岸抵達。</p>
+          </div>
+          <div class="info-box">
+            <h4>戶外走讀裝備與小提醒</h4>
+            <p>河岸與田間蚊蟲較多且午後易有陣雨，建議攜帶<b>飲用水、非一次性雨具、防蚊液、防曬用品</b>與望遠鏡。</p>
+            <p>活動全程免費並附小茶點，現場參與另可登記領取動保處宣導禮物。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stop 2 -->
+      <section class="stop" id="s2">
+        <div class="stop-head">
+          <span class="stop-num">STOP 02</span>
+          <span class="stop-time">15:19 – 15:36</span>
+          <span class="stop-pill r">舊雙溪河道</span>
+        </div>
+        <h2>五分港溪木棧道：非三面光河岸與百年原生穗花棋盤腳</h2>
+        <p>一踏上五分港溪旁的木棧道，都市的車聲立刻被濃密綠蔭隔絕。老師停下腳步解釋這條溪的身世：<b>五分港溪其實就是舊雙溪的河道</b>。它的源頭一路上溯至陽明山上的內、外雙溪，過去原本由此蜿蜒流向基隆河；後來因為防洪治理進行<b>截彎取直</b>，上游另開新河道將主要水流直接引往基隆河，這段舊河道才退居支流，被定名為五分港溪。</p>
+        <p>正因為不再承擔主河道排洪壓力，五分港溪奇蹟似地躲過了臺北多數河川常見的<b>「三面光」水泥化工程</b>，保留了極為原始的泥土護岸與水岸植群，也因此被協會譽為「全臺北市最美的一條河川」。步道若一路延伸，甚至可往上游走到洲美抽水站與士林兒童新樂園一帶。</p>
+
+        <div class="mix-split">
+          <div>
+            <p>走沒幾步，地上散落著不少帶纖維的果實，抬頭一望，枝葉間垂下一串串長長的總狀花序。這正是五分港溪最珍貴的植物主角：<b>原生穗花棋盤腳</b>。</p>
+            <p>現在雖然在臺大校園或部分行道樹也能見到穗花棋盤腳，但大多是人工移植栽種；五分港溪畔這片卻是<b>自然生長、已有上百年歷史的原生族群</b>。這源自遠古臺北盆地曾是「臺北湖」的濕地記憶，當周遭濕地陸續消失，這條舊河道仍悄悄留住了它們。穗花棋盤腳只在夏季夜晚綻放、清晨便飄落水面，盛開時一串串垂掛綻放，宛如河岸邊的<b>夜間煙火</b>。</p>
+            <div class="callout">
+              <span class="callout-title">現場觀察筆記：靜止的水面其實仍在流動</span>
+              站在木棧道往下望，溪水看似靜止，其實頭尾仍有連通，只是少了主河道水量，流速緩慢許多。水面上不時漾起一圈圈小漣漪，仔細看竟是成群小魚在活動，顯示水質雖不算清澈，仍足以支撐豐富的水生生命。
+            </div>
+          </div>
+          <figure class="fig portrait">
+            <button type="button" data-ph><img src="img/153622.jpg" alt="帶隊老師指著垂掛在木棧道上方的穗花棋盤腳總狀花序"></button>
+            <figcaption><strong>百年原生穗花棋盤腳</strong>：老師指著垂墜如串的花序，解說它只在夏夜盛開、隔晨即謝的「夜間煙火」奇景。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/151936.jpg" alt="步道邊翠綠的穗花棋盤腳大葉與散落滿地的果實"></button>
+            <figcaption><strong>水岸落果</strong>：步道角落堆滿落葉與穗花棋盤腳果實，見證原始護岸的自然循環。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/152146.jpg" alt="綠蔭覆蓋的五分港溪木棧道與沿途緩步的學員"></button>
+            <figcaption><strong>非三面光河岸</strong>：濃密樹冠與木棧道緊鄰水岸，是臺北盆地極少數未被水泥封死的河川風景。</figcaption>
+          </figure>
+        </div>
+
+        <figure class="fig">
+          <button type="button" data-ph><img src="img/152150.jpg" alt="五分港溪木棧道轉角長椅與靜謐水岸林蔭"></button>
+          <figcaption><strong>林蔭轉角</strong>：雨後的木棧道濕潤清涼，坐在轉角長椅上便能靜聽蟲鳴與樹間鳥聲。</figcaption>
+        </figure>
+      </section>
+
+      <!-- Stop 3 -->
+      <section class="stop" id="s3">
+        <div class="stop-head">
+          <span class="stop-num">STOP 03</span>
+          <span class="stop-time">15:26 – 15:40</span>
+          <span class="stop-pill">雨後微觀生態</span>
+        </div>
+        <h2>溪畔欄杆與雨後生態：非洲大蝸牛、攀蜥與聽音辨鳥</h2>
+        <p>剛下過雨的潮濕空氣，把藏在草叢裡的訪客全請出來了。木棧道欄杆上不時能看見體型碩大的<b>非洲大蝸牛</b>緩緩爬行，小朋友立刻好奇地湊上前圍觀。有趣的是，其中一隻大蝸牛就正好停在臺北市動保處張貼的<b>「野鴿不餵食・遛狗繫牽繩」</b>宣導牌正上方，成了這趟走讀最具巧思的現場畫面。</p>
+        <p>老師順勢聊起非洲大蝸牛的身世：約莫半世紀前因食用目的被人工引進臺灣，卻因缺乏市場而被大量棄置野外，如今成為全臺灣體型最大、幾乎沒有天敵的外來種蝸牛。相較之下，臺灣原生最大型的<b>斯文豪氏蝸牛</b>，體型大約只比五十元硬幣大上一些。一路上大家還在木欄杆發現了<b>斯文豪氏攀蜥</b>，並聽著老師示範如何先「聽聲」找線索，辨認樹梢間的綠繡眼、家燕與不易見其蹤影的褐頭鷦鶯。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/152611.jpg" alt="兩位小朋友趴在木欄杆上看非洲大蝸牛，下方貼著野鴿不餵食遛狗繫牽繩宣導牌"></button>
+            <figcaption><strong>絕妙同框</strong>：非洲大蝸牛恰巧爬在「野鴿不餵食・遛狗繫牽繩」告示牌上方，吸引小朋友駐足細看。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/154011.jpg" alt="帶隊老師扛著單筒望遠鏡沿五分港溪木棧道前行"></button>
+            <figcaption><strong>聽音尋鳥</strong>：老師扛著單筒望遠鏡邊走邊聽鳥鳴，教大家先認習性與聲音，再順著樹冠找鳥影。</figcaption>
+          </figure>
+        </div>
+
+        <div class="species-grid" aria-label="原生與外來種現場對照">
+          <article class="sp-card">
+            <div class="sp-head"><h4>穗花棋盤腳</h4><span class="sp-badge native">百年原生</span></div>
+            <p>五分港溪保有臺北罕見的野生族群，非人工補植；夏夜開花宛如垂墜煙火，是臺北湖濕地時期的活見證。</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-head"><h4>非洲大蝸牛</h4><span class="sp-badge alien">外來入侵</span></div>
+            <p>約半世紀前人為引進後棄養野外，體型遠大於臺灣原生最大型的斯文豪氏蝸牛，對本土生態造成擠壓。</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-head"><h4>臺灣冠八哥</h4><span class="sp-badge native">原生稀少</span></div>
+            <p>五分港溪曾有觀察紀錄，但近年棲地與食物受到外來種白尾八哥與家八哥排擠，在都市街頭已越來越難見到。</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-head"><h4>野鴿（原鴿）</h4><span class="sp-badge alien">過度繁衍</span></div>
+            <p>部分源於賽鴿迷途流放，近十年因民眾定點大量餵食而在關渡宮、大安森林公園等熱點急劇膨脹。</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Stop 4 -->
+      <section class="stop" id="s4">
+        <div class="stop-head">
+          <span class="stop-num">STOP 04</span>
+          <span class="stop-time">15:34 – 15:46</span>
+          <span class="stop-pill">臺北最後稻田</span>
+        </div>
+        <h2>關渡平原稻田視野：黑翅鳶的獵場與彩繪煙囪地景</h2>
+        <p>走出茂密樹林，眼前豁然開朗，一整片無邊際的翠綠稻田在藍天白雲下展開，遠處是層疊的大屯山系與北投高樓，另一側則矗立著顯眼的<b>北投焚化廠彩繪煙囪</b>。這裡正是以大度路劃分南北的<b>關渡平原</b>一隅，也是整個臺北市碩果僅存的稻田區。</p>
+        <p>這片農田不僅種出臺北最後的稻米，更是無數鳥類與生物的重要棲息地。老師特別提到一種常在關渡平原活動的猛禽：<b>黑翅鳶</b>。牠們習慣站在高處俯瞰稻田，一旦鎖定田間老鼠便俯衝捕食，一天就能抓上好幾隻，是農民最得力的天然除鼠幫手。儘管近年常有聲音討論是否要將關渡平原農地轉作開發，但站在微風拂過的稻浪前，更讓人理解為何生態界始終盼望能把這片綠洲留給臺北。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/153434.jpg" alt="從樹林間望見大片翠綠稻田與遠方北投住宅大樓"></button>
+            <figcaption><strong>林隙見稻浪</strong>：走出濃密河岸樹蔭，都市天際線與綠油油的水稻田在同一個視角裡交會。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/154434.jpg" alt="雨後晴空下的關渡平原大片翠綠稻田與遠方山稜"></button>
+            <figcaption><strong>關渡平原最後的綠洲</strong>：雨後放晴的寬闊視野裡，大屯山系與成片稻田構成黑翅鳶的天然獵場。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Stop 5 -->
+      <section class="stop" id="s5">
+        <div class="stop-head">
+          <span class="stop-num">STOP 05</span>
+          <span class="stop-time">15:47 – 16:00</span>
+          <span class="stop-pill r">舊河道水工地標</span>
+        </div>
+        <h2>舊雙溪河攔水壩：洲美水美九份溝與迷你四草水景</h2>
+        <p>沿著步道來到行程中點，跨越河道的藍色機箱與閘門就是<b>舊雙溪河攔水壩</b>。壩旁立著一面 2007 年由中華民國自然步道協會策劃、臺日扶輪社共同贈立的<b>「洲美水美九份溝」</b>雙語解說牌，上頭寫著：「屈原宮旁伴龍舟，汾陽宮外戍棧道，祂們都是洲美里民的守護神；舊雙溪河的攔水壩，壩前一泓碧水，林蔭深處的九份溝……」短短幾行字，便把洲美的水路信仰與四季風景收進眼前。</p>
+        <p>站上攔水壩護欄往下游遠望，河道兩側濃密樹冠幾乎垂落水面，映著雨後藍天，景致宛如<b>臺北版的迷你四草綠色隧道</b>，這段水域前幾年也曾經推廣過獨木舟體驗。不過靠近細看，也能直面這裡的真實課題：周邊工廠、機具場與農水排放，讓水面略帶混濁與氣味，加上今天風勢偏強，沿途見到的鳥種不多，偶爾只有珠頸斑鳩與家燕掠過。美川協會長期認養維護這塊棲地，透過移除小花蔓澤蘭、守護原生穗花棋盤腳，一步步為舊河道守住喘息的空間。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/154737.jpg" alt="2007年立於攔水壩旁的洲美水美九份溝中日雙語解說牌"></button>
+            <figcaption><strong>洲美水美九份溝</strong>：2007 年設立的雙語解說牌，記錄屈原宮龍舟、舊雙溪河攔水壩與四季花果。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/154817.jpg" alt="藍色控制箱與閘門構成的舊雙溪河攔水壩"></button>
+            <figcaption><strong>攔水壩閘門</strong>：藍漆鐵箱與橫跨河道的攔水設施，成為這趟五分港溪走讀的折返地標。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/154842.jpg" alt="從攔水壩望向兩側濃密樹冠夾道的五分港溪水面"></button>
+            <figcaption><strong>臺北迷你版四草隧道</strong>：站在壩上遠眺綠蔭夾道的水面，是只有走進舊河道才看得到的祕境視角。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/162227.jpg" alt="攔水壩閘門近景與平緩混濁的溪水"></button>
+            <figcaption><strong>水質與棲地課題</strong>：平緩的壩前水域雖有魚群活動，卻也承載周邊農水與廠區排水的治理挑戰。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Stop 6 -->
+      <section class="stop" id="s6">
+        <div class="stop-head">
+          <span class="stop-num">STOP 06</span>
+          <span class="stop-time">16:00 – 16:25</span>
+          <span class="stop-pill">動保與棲地宣導</span>
+        </div>
+        <h2>壩畔生態宣導講堂：犬貓繫牽繩與野鴿不餵食實戰</h2>
+        <p>大家在攔水壩旁的樹蔭護欄坐下小憩，由大關老師拿出圖卡，把沿途聽見的工廠犬吠聲，接回今天最重要的動保與棲地保育議題：<b>犬貓繫牽繩</b>與<b>野鴿不餵食</b>。</p>
+        <p>大度路與洲美一帶有不少工廠會養狗看門，卻偶爾發生撤場後直接放養遺棄的情況；另一方面，許多飼主總以為「我家毛孩很乖、不會亂跑」。大關老師分享了一個令人揪心的親身經歷：某個深夜在臺北街頭，一隻未繫牽繩的馬爾濟斯因突如其來的車輛驚嚇衝上馬路遭撞身亡，飼主甚至嚇到跑回家不敢面對，最後是由路過的護理師朋友與她拿著超商紙箱與手套協助善後。除此之外，未受約束的游蕩犬貓出於好奇心追咬鳥類（像華江橋泥灘地上的流浪狗便嚴重威脅過境候鳥），讓野生動物的棲地愈來愈不安全。</p>
+
+        <figure class="fig">
+          <button type="button" data-ph><img src="img/161426.jpg" alt="學員圍坐攔水壩旁護欄聽大關老師以圖卡進行生態與動保宣導"></button>
+          <figcaption><strong>壩畔戶外講堂</strong>：樹蔭下吹著微風，大關老師以圖卡分享犬貓繫牽繩、八哥原外來種與野鴿減量的真實案例。</figcaption>
+        </figure>
+
+        <p>接著登場的是都市人最常遇到、卻最容易輕忽的<b>野鴿問題</b>。賽鴿文化在臺灣已有超過六十年歷史，但臺北野鴿數量真正失控暴增其實是近十年的事，關鍵就在<b>人為定點大量餵食</b>（例如關渡宮前與大安森林公園都是知名熱點）。鴿群早已學會「吃 Buffet」，時間一到便呼朋引伴轉場，導致有餵食樣區的族群數倍膨脹。</p>
+        <p>鴿子帶來的威脅遠不只是環境髒亂：牠們的糞便、羽毛與抓握時沾在手上的粉塵（臺語稱「粉鳥」的由來）可傳播多達 <b>70 種人畜共通病原</b>，包含曾導致少年腦膜炎送醫的隱球菌、禽流感，以及讓住戶全身奇癢無比的<b>禽蟎</b>。現場就有學員立刻點頭分享，家裡冷氣主機曾被鴿子築巢，直到全家皮膚科就診才發現元凶正是從窗縫鑽進來的禽蟎。</p>
+
+        <div class="matrix-4" aria-label="野鴿減量四大對策實測評比">
+          <article class="mx-item">
+            <span class="mx-status">實測瓶頸</span>
+            <h4>1. 現場稽查開罰</h4>
+            <p>曾在榮星花園實測，但無法 24 小時派員盯梢，稽查人員一離開吃飯，餵食者立刻出現，族群數量並未減少。</p>
+          </article>
+          <article class="mx-item">
+            <span class="mx-status">實測瓶頸</span>
+            <h4>2. 人工捕捉移除</h4>
+            <p>抓走一批後其餘鴿子迅速產生戒心，加上社會大眾對捕捉動物的道德爭議與反彈，實務上極難推行。</p>
+          </article>
+          <article class="mx-item">
+            <span class="mx-status">實測瓶頸</span>
+            <h4>3. 避孕藥飼料</h4>
+            <p>臺大團隊曾做實驗，但藥飼料適口性差且不可間斷；野鴿若先吃了民眾餵食的「雞腿便當」，根本不願吃藥餌，加上臺灣潮濕易變質而告吹。</p>
+          </article>
+          <article class="mx-item win">
+            <span class="mx-status">目前最有效解方</span>
+            <h4>4. 全面不餵食＋防鳥刺與加網</h4>
+            <p>從源頭斷絕額外食物來源，並在冷氣主機與陽台加裝防鳥刺或防護網縮減築巢空間；若見違規餵食，建議以拍照檢舉取代正面衝突。</p>
+          </article>
+        </div>
+
+        <div class="callout amber">
+          <span class="callout-title">現場小提醒：勸導不衝突，拍照檢舉最安全</span>
+          宣導尾聲，大關老師特別叮囑小朋友與大人：遇到有人在公園或河濱倒飼料甚至丟便當餵鴿子時，千萬不要當面起口角衝突，改以手機記錄並向相關單位通報，既能保護自己，也能實質協助改善環境。
+        </div>
+      </section>
+
+      <!-- Stop 7 -->
+      <section class="stop" id="s7">
+        <div class="stop-head">
+          <span class="stop-num">STOP 07</span>
+          <span class="stop-time">16:29 – 16:50</span>
+          <span class="stop-pill">回程田野祕境</span>
+        </div>
+        <h2>洲美水圳與田埂小徑：茭白筍、金針花與午後斜陽</h2>
+        <p>掃完宣導品寄送登記的 QR Code、拍完大合照後，回程迎來整趟走讀最驚喜的安排：<b>不走原路木棧道，直接轉下階梯踏進洲美的灌溉水圳與田埂小徑</b>。大家排成一列走在狹窄的水泥圳岸上，左手邊是隨風起伏的綠稻，右手邊是枝葉低垂的密林水道，偶爾還能看見農民架設的注水管，為水田引入水源。</p>
+        <p>這條貼著農田延伸的小路，藏著許多在木棧道上看不見的農村細節。老師指著一片比水稻更高大挺拔的青綠水生作物，原來洲美除了稻米，也種植<b>茭白筍</b>；再往前走，水圳邊竟冒出幾株開得正亮的<b>平地金針花</b>，金黃花瓣在潮濕綠葉間格外耀眼。樹梢上則停著麻雀與<b>珠頸斑鳩</b>（老師還順口教大家辨認頸部像戴著珍珠項鍊的珠頸斑鳩，與羽毛帶條紋的金背鳩差異）。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/163043.jpg" alt="學員走下階梯踏上洲美稻田間的灌溉水圳與田埂"></button>
+            <figcaption><strong>轉進田埂水路</strong>：回程改走農田水圳小徑，從另一個高度貼近洲美平原的農耕紋理。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/163500.jpg" alt="學員排成一列沿著狹窄水圳堤岸前行，兩側是稻田與河岸密林"></button>
+            <figcaption><strong>水圳漫行</strong>：一邊是無遮蔽的翠綠稻浪，一邊是濃密樹林，走起來像踏進城市裡的鄉間祕境。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/163504.jpg" alt="午後斜陽逆光下的水圳、稻田與北投焚化廠煙囪"></button>
+            <figcaption><strong>逆光回程路標</strong>：下午四點半的斜陽把稻田染上一層暖金，遠方的北投焚化廠煙囪靜靜指引著終點方向。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/163528.jpg" alt="筆直的洲美田埂向遠方高樓與大屯山系延伸"></button>
+            <figcaption><strong>田埂盡頭是城市</strong>：一條筆直小徑切過稻田，把關渡的農業記憶與北投的現代高樓接在同一個畫框裡。</figcaption>
+          </figure>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/163644.jpg" alt="洲美田間高聳茂密的茭白筍田"></button>
+            <figcaption><strong>洲美另一特產</strong>：水稻之外，這片濕潤平原也孕育著成片青綠的茭白筍田。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-ph><img src="img/163931.jpg" alt="水圳旁綠叢中綻放的一朵亮黃色平地金針花"></button>
+            <figcaption><strong>田畔平地金針花</strong>：不用遠赴花蓮赤柯山或六十石山，在洲美水圳邊也能遇見綻放的平地金針。</figcaption>
+          </figure>
+        </div>
+
+        <p>隨著斜陽西沉，眾人一路聊著臺北各地的走讀經驗、北投焚化廠觀景台與社區回饋設施，慢步走回主題館。這一趟看似只有一公里多的短程路線，卻把舊河道歷史、原生植物、都市農田與動保保育全都串成了一條有溫度的水岸記憶。</p>
+      </section>
+
+    </main>
+
+    <aside class="rail" aria-label="本場走讀側欄資訊">
+      <div class="rail-card">
+        <h3>站點快速目錄</h3>
+        <ul class="toc-list">
+          <li><a href="#s1"><span>01</span>北投焚化廠主題館</a></li>
+          <li><a href="#s2"><span>02</span>五分港溪木棧道</a></li>
+          <li><a href="#s3"><span>03</span>溪畔欄杆與雨後生態</a></li>
+          <li><a href="#s4"><span>04</span>關渡平原稻田視野</a></li>
+          <li><a href="#s5"><span>05</span>舊雙溪河攔水壩</a></li>
+          <li><a href="#s6"><span>06</span>壩畔生態宣導講堂</a></li>
+          <li><a href="#s7"><span>07</span>洲美水圳與田埂小徑</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>午後走讀時序</h3>
+        <ul class="tl">
+          <li><b>15:00 – 15:16</b>主題館大廳報到、領點心與生態背景開場</li>
+          <li><b>15:19 – 15:36</b>步入五分港溪木棧道，認識舊雙溪河與百年穗花棋盤腳</li>
+          <li><b>15:26 – 15:40</b>雨後巧遇非洲大蝸牛、斯文豪氏攀蜥與聽音辨鳥</li>
+          <li><b>15:44</b>步出林蔭，眺望關渡平原稻浪與焚化廠煙囪</li>
+          <li><b>15:47 – 16:00</b>抵達舊雙溪河攔水壩，讀洲美水美九份溝解說牌</li>
+          <li><b>16:00 – 16:25</b>壩畔宣導：犬貓繫牽繩、八哥原外來種與野鴿不餵食</li>
+          <li><b>16:29 – 16:50</b>折返改走水圳田埂，看茭白筍與金針花後返抵主題館</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>走讀檔案卡</h3>
+        <dl class="dossier-dl">
+          <div><dt>主辦／合作</dt><dd>臺北市最美河川文化推廣協會 × 臺北市動物保護處</dd></div>
+          <div><dt>計畫名稱</dt><dd>113 年度維護河川棲息生態宣導說明會（第一場）</dd></div>
+          <div><dt>關鍵數字</dt><dd>839 種生態調查紀錄・70 種野鴿傳染病原・全臺北僅存稻田區</dd></div>
+          <div><dt>當日天候</dt><dd>陣雨初歇轉晴、微風涼爽</dd></div>
+        </dl>
+      </div>
+
+      <div class="rail-card">
+        <h3>主題關鍵詞</h3>
+        <div class="tags">
+          <span>五分港溪</span>
+          <span>舊雙溪河道</span>
+          <span>非三面光河岸</span>
+          <span>原生穗花棋盤腳</span>
+          <span>關渡平原稻田</span>
+          <span>舊雙溪河攔水壩</span>
+          <span>洲美水美九份溝</span>
+          <span>野鴿不餵食</span>
+          <span>犬貓繫牽繩</span>
+          <span>茭白筍田</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <section class="afterword" aria-label="散場後記">
+    <div class="afterword-head">
+      <h2>散場後記：離開五分港溪之後帶走的四件事</h2>
+      <p>短短兩小時的洲美水岸散步，讓「臺北還有自然河川」不再只是地圖上的名詞</p>
+    </div>
+    <div class="af-grid">
+      <article class="af-card">
+        <h3>全臺北最難得的非三面光河岸</h3>
+        <p>習慣了市區被水泥堤防與截流管包覆的水道，親眼看見五分港溪被百年原生穗花棋盤腳與自然泥岸擁抱，才明白截彎取直陰錯陽差留下的這條舊河道有多珍貴。</p>
+      </article>
+      <article class="af-card">
+        <h3>牽繩與不餵食，都是對生命的負責</h3>
+        <p>從深夜街頭未繫牽繩的馬爾濟斯悲劇，到榮星花園開罰與避孕藥實驗相繼受挫的真實案例，最直接的生態保護往往就藏在日常的「牽好繩」與「不餵食」。</p>
+      </article>
+      <article class="af-card">
+        <h3>稻浪、煙囪與黑翅鳶的微妙共存</h3>
+        <p>一邊是焚化廠高聳煙囪與北投高樓，一邊是臺北僅存的水稻、茭白筍與平地金針花，這片關渡平原邊緣提醒著城市：留住農田，其實也是留住都市的生態緩衝帶。</p>
+      </article>
+      <article class="af-card">
+        <h3>下回再訪五分港溪的小計畫</h3>
+        <p>若在夏夜造訪，不妨帶上手電筒一睹原生穗花棋盤腳如煙火般綻放的模樣；秋冬晴朗午後，則適合騎著 YouBike 沿河岸往關渡或兒童新樂園延伸探索。</p>
+      </article>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <span>2024/09/29「2024 河你一起走讀・五分港溪第一場」（臺北市最美河川文化推廣協會 × 臺北市動物保護處）走讀筆記</span>
+  <a href="#top">回到頁首 ↑</a>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a href="../dangchan1006/index.html"><small>‹ 較新的一場・2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a><a class="nx" href="../tgh0921/index.html"><small>較早的一場・2024/09/21 ›</small>雨中走進百年總督官邸：臺北賓館假日開放三場導覽紀實</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbi" alt="">
+  <div class="bar">
+    <button id="lbp" aria-label="上一張">‹</button>
+    <span id="lbc"></span>
+    <button id="lbn" aria-label="下一張">›</button>
+    <button id="lbx" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  /* Theme toggle */
+  const root=document.documentElement;
+  const saved=localStorage.getItem('wn-theme');
+  if(saved==='light'||saved==='dark')root.dataset.theme=saved;
+  document.getElementById('themeBtn').addEventListener('click',()=>{
+    const dark=root.dataset.theme==='dark'||(!root.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);
+    const next=dark?'light':'dark';
+    root.dataset.theme=next;
+    localStorage.setItem('wn-theme',next);
+  });
+
+  /* Lightbox (Hero + all figures) */
+  const items=[{
+    src:'img/154431.jpg',
+    alt:'關渡平原翠綠稻田與北投焚化廠彩繪煙囪在雨後晴空下同框',
+    cap:'封面主圖：關渡平原翠綠稻浪與北投焚化廠彩繪煙囪在雨後晴空下同框'
+  }];
+  const btns=[...document.querySelectorAll('main button[data-ph]')];
+  btns.forEach(b=>{
+    const img=b.querySelector('img');
+    const fig=b.closest('figure');
+    const cap=fig?fig.querySelector('figcaption').textContent:img.alt;
+    b.dataset.idx=items.length;
+    items.push({src:img.getAttribute('src'),alt:img.alt,cap});
+  });
+
+  const lb=document.getElementById('lb'),im=document.getElementById('lbi'),cp=document.getElementById('lbc');
+  let cur=0;
+  const show=i=>{
+    cur=(i+items.length)%items.length;
+    const x=items[cur];
+    im.src=x.src;
+    im.alt=x.alt;
+    cp.textContent=`${x.cap}　（${cur+1}/${items.length}）`;
+  };
+  document.querySelector('[data-hero-lb]').addEventListener('click',()=>{show(0);lb.classList.add('on');document.getElementById('lbx').focus();});
+  document.querySelector('main').addEventListener('click',e=>{
+    const b=e.target.closest('button[data-ph]');
+    if(b){show(+b.dataset.idx);lb.classList.add('on');document.getElementById('lbx').focus();}
+  });
+  document.getElementById('lbp').onclick=()=>show(cur-1);
+  document.getElementById('lbn').onclick=()=>show(cur+1);
+  const close=()=>lb.classList.remove('on');
+  document.getElementById('lbx').onclick=close;
+  lb.addEventListener('click',e=>{if(e.target===lb)close();});
+  document.addEventListener('keydown',e=>{
+    if(!lb.classList.contains('on'))return;
+    if(e.key==='Escape')close();
+    if(e.key==='ArrowLeft')show(cur-1);
+    if(e.key==='ArrowRight')show(cur+1);
+  });
+}
+</script>
+</body>
+</html>
