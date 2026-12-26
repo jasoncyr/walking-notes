@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從五星級後場到松菸縫合荒園：臺北大巨蛋「Dome 一夏藝遊趣」全日探索（2024/08/25）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 以第一人稱記錄 2024 年盛夏週日的大巨蛋全日探索：早上憑抽選名額從 Gate 5 潛入三壘側球員更衣室、牛棚與美津濃人工草皮，中午在冷氣館內逛夏日市集，下午三點半更意外旁聽遠雄員工及眷屬團，一次收穫《公共藝術尋寶》與限定環境舞蹈演出，傍晚走進尚未開幕的 B2 地下商店街與國父紀念館連通道。
+   IDEA: 結合「場館藍圖剖面」與「夏日藝遊紀實」的雙欄誌編排，將冷冽精準的工程結構（74 公尺無柱穹頂、7,000 支鋼管、捲曲草皮）與溫潤野性的戶外公共藝術（鑄鐵人孔蓋寓言、原生菸草荒園）並置對話。
+   PICTURE: 滿版 Hero 封面採用站在大巨蛋美津濃草皮中央環顧四萬人看台與菱格紋穹頂的大景（img/113146.jpg），呈現只有踏入場內才能擁有的 360 度開闊視野。
+   COLOUR & TYPE: 清涼場館灰白 #f3f6f8 / 深海夜色 #0f151b、主強調色為巨蛋球衣深藍 #16528e（暗色 #6db6f7，用於文章關鍵詞加粗）、輔助色為美津濃草皮綠 #257254（暗色 #5bc498）與牛棚紅土橘 #b8532a（暗色 #e8926a）；Noto Serif TC 標題搭配 Noto Sans TC 內文。
+   LAYOUT: 滿版 Hero（僅留 1–2 句精煉簡介與 4 格數據）＋深色活動資訊列＋獨立「前言」區塊＋4 格現場限定亮點條＋吸頂毛玻璃 8 站快速索引＋左側主文（穿插工程數據矩陣、草皮 Q&A 拆解卡、公共藝術策展檔案卡）與右側黏性檔案欄＋4 格散場後記＋互動燈箱。 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f3f6f8,#0f151b);
+  --paper:light-dark(#ffffff,#161f28);
+  --ink:light-dark(#18222c,#e9eff4);
+  --mute:light-dark(#566471,#9aa9b8);
+  --acc:light-dark(#16528e,#6db6f7);
+  --turf:light-dark(#257254,#5bc498);
+  --clay:light-dark(#b8532a,#e8926a);
+  --tint:light-dark(#e9f1f8,#192736);
+  --tint-turf:light-dark(#e8f4ee,#162922);
+  --tint-clay:light-dark(#f9efe9,#2b1e19);
+  --line:light-dark(#d8e1e8,#263340);
+  --glass:light-dark(rgba(255,255,255,.86),rgba(22,31,40,.86));
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+
+/* Theme toggle button */
+.theme-btn{position:fixed;right:16px;bottom:18px;z-index:25;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(10px);color:var(--ink);font:600 13px/1 "Noto Sans TC",sans-serif;cursor:pointer;box-shadow:0 6px 20px rgba(0,0,0,.14)}
+.theme-btn:hover{border-color:var(--acc)}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(440px,66vh,640px);display:flex;align-items:flex-end;background:#0d1a26;color:#f4f7fa;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 52%;filter:saturate(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,20,30,.24) 0%,rgba(10,22,34,.58) 48%,rgba(9,17,26,.94) 100%)}
+.hero-zoom{position:absolute;top:16px;right:16px;z-index:2;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(10,18,26,.55);backdrop-filter:blur(6px);color:#fff;font:500 13px/1.2 "Noto Sans TC",sans-serif;cursor:pointer}
+.hero-zoom:hover{background:rgba(22,82,142,.82)}
+.hero-in{position:relative;z-index:1;width:100%;max-width:1160px;margin:0 auto;padding:54px max(4vw,18px) 34px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.12em;color:#8ec8ff;font-weight:700;margin-bottom:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:#5bc498}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;font-weight:800;letter-spacing:.01em}
+.hero h1 span{display:block;font-size:clamp(19px,2.8vw,30px);font-weight:600;color:#d6e6f5;margin-top:8px}
+.hero-lead{margin:14px 0 0;max-width:60ch;font-size:16.5px;line-height:1.72;color:rgba(240,246,252,.92)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:24px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16)}
+.hstat small{display:block;font-size:12px;letter-spacing:.06em;color:#8ec8ff;margin-bottom:2px}
+.hstat b{font-size:15px;font-weight:700;color:#fff}
+
+/* Meta bar */
+.meta-bar{background:#12202e;color:#d4e0eb;border-top:1px solid rgba(255,255,255,.08)}
+.meta-in{max-width:1160px;margin:0 auto;padding:15px max(4vw,18px);display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:10px 22px;font-size:14px}
+.meta-item b{display:block;font-size:12px;letter-spacing:.08em;color:#6fd4aa;margin-bottom:2px}
+
+/* Container */
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Standalone Preface (前言) */
+.preface{margin:34px 0 26px;padding:26px 28px;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:12px;box-shadow:0 6px 22px rgba(0,0,0,.04)}
+.preface-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--acc);background:var(--tint);padding:3px 10px;border-radius:999px;margin-bottom:10px}
+.preface h2{font-size:clamp(21px,2.8vw,27px);margin-bottom:12px}
+.preface p{margin:.65em 0;font-size:16.5px}
+.preface b,.prose b,.callout b,.qa-card b,.art-card b,.af-card b{color:var(--acc);font-weight:700}
+
+/* 4-card Rarity / Unique Highlights */
+.rarity{margin:0 0 26px}
+.rarity-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 18px;margin-bottom:12px}
+.rarity-head h2{font-size:clamp(19px,2.4vw,24px)}
+.rarity-head span{font-size:14px;color:var(--mute)}
+.rarity-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.rcard{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:15px 16px}
+.rcard.g{border-top-color:var(--turf)}
+.rcard.c{border-top-color:var(--clay)}
+.rcard small{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--acc);margin-bottom:6px}
+.rcard.g small{color:var(--turf)}
+.rcard.c small{color:var(--clay)}
+.rcard h3{font-size:16px;line-height:1.38;margin-bottom:6px}
+.rcard p{margin:0;font-size:13.8px;line-height:1.62;color:var(--mute)}
+
+/* Sticky Route Ribbon (走讀停留點快速索引) */
+.ribbon{position:sticky;top:8px;z-index:12;margin:12px 0 28px;padding:12px 16px;background:var(--glass);backdrop-filter:blur(10px);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.07);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.ribbon-lbl{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--acc);white-space:nowrap;padding:4px 10px;background:var(--tint);border-radius:6px}
+.ribbon-links{display:flex;flex-wrap:wrap;gap:7px;flex:1}
+.ribbon a{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.3;transition:border-color .15s,background .15s}
+.ribbon a:hover{border-color:var(--acc);background:var(--tint)}
+.ribbon a i{font-style:normal;font-weight:700;color:var(--acc);font-size:12.5px}
+
+/* 2-Column Workspace */
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:34px;align-items:start}
+
+/* Chapters */
+.chapter{padding:0 0 38px;margin-bottom:38px;border-bottom:1px solid var(--line)}
+.chapter:last-of-type{border-bottom:none;margin-bottom:10px}
+.ch-kicker{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:10px}
+.ch-no{display:inline-grid;place-items:center;padding:2px 10px;border-radius:6px;background:var(--acc);color:#fff;font:700 13px/1.4 "Noto Serif TC",serif}
+.ch-no.g{background:var(--turf)}
+.ch-no.c{background:var(--clay)}
+.ch-time{font-size:13.5px;color:var(--mute);font-weight:500}
+.ch-badge{font-size:12px;font-weight:700;color:var(--turf);background:var(--tint-turf);padding:2px 9px;border-radius:999px}
+.ch-badge.c{color:var(--clay);background:var(--tint-clay)}
+.prose h2{font-size:clamp(22px,2.9vw,29px);line-height:1.3;margin-bottom:14px}
+.prose p{margin:.78em 0;font-size:16.5px}
+.prose ul{margin:12px 0;padding-left:1.25em}
+.prose li{margin:.45em 0}
+.prose li::marker{color:var(--acc)}
+
+/* Callouts */
+.callout{margin:18px 0;padding:15px 18px;background:var(--tint);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;font-size:15.2px;line-height:1.72}
+.callout.g{background:var(--tint-turf);border-left-color:var(--turf)}
+.callout.c{background:var(--tint-clay);border-left-color:var(--clay)}
+.callout-title{display:block;font-family:"Noto Serif TC",serif;font-weight:800;font-size:15.5px;color:var(--ink);margin-bottom:4px}
+
+/* Figures & Photo Grids */
+.fig{margin:18px 0 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--line);box-shadow:0 6px 20px rgba(0,0,0,.07)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .32s ease}
+.fig.wide img{aspect-ratio:16/9}
+.fig button:hover img{transform:scale(1.022)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.58;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:18px}
+.duo .fig{margin-top:0}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.trio .fig{margin-top:0}
+
+/* Custom Component 1: Engineering Spec Matrix */
+.spec-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.spec-box{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:15px 16px;display:flex;flex-direction:column;gap:4px}
+.spec-num{font-family:"Noto Serif TC",serif;font-size:26px;font-weight:800;color:var(--acc);line-height:1.15}
+.spec-box.g .spec-num{color:var(--turf)}
+.spec-box.c .spec-num{color:var(--clay)}
+.spec-box h4{font-size:15px;font-family:"Noto Sans TC",sans-serif;font-weight:700;color:var(--ink)}
+.spec-box p{margin:2px 0 0;font-size:13.6px;line-height:1.58;color:var(--mute)}
+
+/* Custom Component 2: Turf Q&A Cards */
+.qa-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px 0}
+.qa-card{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--turf);border-radius:0 10px 10px 0;padding:14px 16px}
+.qa-q{font-size:14.5px;font-weight:700;color:var(--turf);margin-bottom:5px}
+.qa-card p{margin:0;font-size:14.2px;line-height:1.65;color:var(--ink)}
+
+/* Custom Component 3: Public Art Curatorial Dossier Cards */
+.art-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}
+.art-card{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--clay);border-radius:10px;padding:15px 14px;display:flex;flex-direction:column;gap:6px}
+.art-card.g{border-top-color:var(--turf)}
+.art-card.b{border-top-color:var(--acc)}
+.art-meta{font-size:12px;font-weight:700;color:var(--mute)}
+.art-card h4{font-size:17px;line-height:1.3}
+.art-card p{margin:0;font-size:13.6px;line-height:1.6;color:var(--mute)}
+
+/* Sticky Right Rail */
+.rail{position:sticky;top:76px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.rail-card h3{font-size:15px;letter-spacing:.06em;color:var(--acc);padding-bottom:8px;margin-bottom:10px;border-bottom:1px dashed var(--line)}
+.toc-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toc-list a{display:flex;gap:8px;text-decoration:none;color:var(--ink);font-size:13.8px;line-height:1.45;padding:4px 6px;border-radius:6px}
+.toc-list a:hover{background:var(--tint);color:var(--acc)}
+.toc-list span{color:var(--acc);font-weight:700;flex:none}
+.tl-list{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:13.5px;line-height:1.5}
+.tl-list li{display:grid;grid-template-columns:48px 1fr;gap:8px;align-items:baseline}
+.tl-list time{font-weight:700;color:var(--turf);font-variant-numeric:tabular-nums}
+.dossier-dl{margin:0;display:grid;gap:8px;font-size:13.5px;line-height:1.55}
+.dossier-dl dt{font-weight:700;color:var(--ink)}
+.dossier-dl dd{margin:2px 0 0;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font-size:12.5px;padding:3px 9px;border-radius:999px;background:var(--tint);color:var(--acc);font-weight:500}
+
+/* Afterword (4 cards) */
+.afterword{margin:34px 0 20px;padding:26px;background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.afterword-head{margin-bottom:16px}
+.afterword-head h2{font-size:clamp(21px,2.8vw,27px);margin-bottom:4px}
+.afterword-head p{margin:0;color:var(--mute);font-size:14.8px}
+.af-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.af-card{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:17px 18px}
+.af-card h3{font-size:17px;color:var(--acc);margin-bottom:7px}
+.af-card p{margin:0;font-size:14.8px;line-height:1.72}
+
+footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;border-top:1px solid var(--line);color:var(--mute);font-size:13.8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 18px}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:rgba(8,12,18,.94);display:none;align-items:center;justify-content:center;flex-direction:column;padding:18px}
+#lb.on{display:flex}
+#lb img{max-width:100%;max-height:calc(100vh - 118px);object-fit:contain;border-radius:6px}
+#lb .bar{display:flex;gap:12px;align-items:center;color:#eaf1f7;margin-top:14px;font-size:14.8px;max-width:920px;text-align:center}
+#lb button{min-width:44px;min-height:44px;border-radius:22px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);color:#fff;font-size:18px;cursor:pointer;flex:none}
+#lb button:hover{background:rgba(22,82,142,.85)}
+
+@media(max-width:980px){
+  .workspace{grid-template-columns:1fr}
+  .rail{position:static;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+  .rarity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:680px){
+  .rarity-grid,.duo,.trio,.spec-grid,.qa-grid,.art-grid,.af-grid{grid-template-columns:1fr}
+  .ribbon{position:static}
+  .preface{padding:20px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+  .fig img{transition:none}
+  .fig button:hover img{transform:none}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・116 場</p></div><ul><li class="yr-se">2026 年 12 月（8）</li><li><a href="../dangchan1226/index.html"><small>2026/12/26</small>城中帳本與街頭追問：臺北不當黨產探究小旅行</a></li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 年 11 月（2）</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li class="yr-se">2026 年 10 月（5）</li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li class="yr-se">2026 年 9 月（11）</li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 年 8 月（1）</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li class="yr-se">2026 年 7 月（2）</li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li class="yr-se">2026 年 6 月（1）</li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 年 5 月（1）</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li class="yr-se">2026 年 4 月（1）</li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li class="yr-se">2026 年 3 月（2）</li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2026 年 1 月（5）</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li class="yr-se">2025 年 12 月（6）</li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 年 11 月（13）</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li class="yr-se">2025 年 10 月（5）</li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li class="yr-se">2025 年 9 月（7）</li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 年 5 月（2）</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li class="yr-se">2025 年 4 月（2）</li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2025 年 2 月（2）</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li class="yr-se">2025 年 1 月（2）</li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li class="yr-se">2024 年 12 月（1）</li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 年 11 月（18）</li><li><a href="../nmh1130/index.html"><small>2024/11/30</small>打開史博館四樓秘境陽台：聽見博物館再造的雙重辯證</a></li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../shuiyuan1128/index.html"><small>2024/11/28</small>水源校區的多重宇宙：千年史前層與深夜草皮踏查</a></li><li><a href="../highway1123/index.html"><small>2024/11/23</small>把城市搬進巴士大客廳：從公路原點、南港方舟到修復前的菊元百貨</a></li><li><a href="../neijiang1122/index.html"><small>2024/11/22</small>內江街的六十種夜色：走讀萬華老屋新生與青山王藝閣</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 10 月（4）</li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 9 月（1）</li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 年 8 月（2）</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../dome0825/index.html" aria-current="page"><small>2024/08/25</small>從五星級後場到松菸縫合荒園：臺北大巨蛋「Dome 一夏藝遊趣」全日探索</a></li><li class="yr-se">2024 年 6 月（1）</li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 年 5 月（3）</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li class="yr-se">2024 年 4 月（3）</li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li class="yr-se">2024 年 3 月（1）</li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2024 年 2 月（2）</li><li><a href="../highway0224/index.html"><small>2024/02/24</small>從台 9 線客隨運轉到 24 小時話務中心：元宵首場打開交通部公路局</a></li><li><a href="../changck0222/index.html"><small>2024/02/22</small>現代之眼：張肇康建築展，在新莊文化部遇見臺灣現代建築的理想與妥協</a></li><li class="yr-se">2024 年 1 月（1）</li><li><a href="../banqiao0109/index.html"><small>2024/01/09</small>選前四日的枋橋雙城：從府中廣場、鐵皮競總走到古城護城河</a></li><li class="yr-se">2023 年 9 月（1）</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026 年 12 月（8）</li><li><a href="../dangchan1226/index.html"><small>2026/12/26</small>城中帳本與街頭追問：臺北不當黨產探究小旅行</a></li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 年 11 月（2）</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li class="yr-se">2026 年 10 月（5）</li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li class="yr-se">2026 年 9 月（11）</li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 年 8 月（1）</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li class="yr-se">2026 年 7 月（2）</li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li class="yr-se">2026 年 6 月（1）</li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 年 5 月（1）</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li class="yr-se">2026 年 4 月（1）</li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li class="yr-se">2026 年 3 月（2）</li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2026 年 1 月（5）</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li class="yr-se">2025 年 12 月（6）</li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 年 11 月（13）</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li class="yr-se">2025 年 10 月（5）</li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li class="yr-se">2025 年 9 月（7）</li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 年 5 月（2）</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li class="yr-se">2025 年 4 月（2）</li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2025 年 2 月（2）</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li class="yr-se">2025 年 1 月（2）</li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li class="yr-se">2024 年 12 月（1）</li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 年 11 月（18）</li><li><a href="../nmh1130/index.html"><small>2024/11/30</small>打開史博館四樓秘境陽台：聽見博物館再造的雙重辯證</a></li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../shuiyuan1128/index.html"><small>2024/11/28</small>水源校區的多重宇宙：千年史前層與深夜草皮踏查</a></li><li><a href="../highway1123/index.html"><small>2024/11/23</small>把城市搬進巴士大客廳：從公路原點、南港方舟到修復前的菊元百貨</a></li><li><a href="../neijiang1122/index.html"><small>2024/11/22</small>內江街的六十種夜色：走讀萬華老屋新生與青山王藝閣</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 10 月（4）</li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 9 月（1）</li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 年 8 月（2）</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li><a href="../dome0825/index.html" aria-current="page"><small>2024/08/25</small>從五星級後場到松菸縫合荒園：臺北大巨蛋「Dome 一夏藝遊趣」全日探索</a></li><li class="yr-se">2024 年 6 月（1）</li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 年 5 月（3）</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li class="yr-se">2024 年 4 月（3）</li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li class="yr-se">2024 年 3 月（1）</li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2024 年 2 月（2）</li><li><a href="../highway0224/index.html"><small>2024/02/24</small>從台 9 線客隨運轉到 24 小時話務中心：元宵首場打開交通部公路局</a></li><li><a href="../changck0222/index.html"><small>2024/02/22</small>現代之眼：張肇康建築展，在新莊文化部遇見臺灣現代建築的理想與妥協</a></li><li class="yr-se">2024 年 1 月（1）</li><li><a href="../banqiao0109/index.html"><small>2024/01/09</small>選前四日的枋橋雙城：從府中廣場、鐵皮競總走到古城護城河</a></li><li class="yr-se">2023 年 9 月（1）</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2024/08/25</span></div>
+
+<button class="theme-btn" id="themeBtn" type="button" aria-label="切換亮暗色模式">◐ 切換模式</button>
+
+<header class="hero">
+  <img class="hero-bg" src="img/113146.jpg" alt="站在臺北大巨蛋美津濃捲曲式人工草皮中央，環視四萬人看台與 74 公尺無柱穹頂">
+  <button class="hero-zoom" type="button" data-lb="0">⤢ 放大封面</button>
+  <div class="hero-in">
+    <div class="eyebrow">TAIPEI DOME · DOME 一夏藝遊趣 · 2024/08/25</div>
+    <h1>從五星級後場到松菸縫合荒園<span>臺北大巨蛋「Dome 一夏藝遊趣」全日探索</span></h1>
+    <p class="hero-lead">走進平時只對球員開放的 Gate 5 與三壘側後場、席地感受美津濃捲曲草皮與 74 公尺無柱穹頂，再於午後收穫園區公共藝術導覽、環境舞蹈與未啟用的 B2 地下連通道。</p>
+    <div class="hero-stats">
+      <div class="hstat"><small>活動日期</small><b>2024 年 8 月 25 日（日）</b></div>
+      <div class="hstat"><small>探索時段</small><b>10:45 – 17:25（約 6.5 小時）</b></div>
+      <div class="hstat"><small>實地停駐</small><b>8 處場館內外與園區站點</b></div>
+      <div class="hstat"><small>場次性質</small><b>抽選後場導覽 × 免費市集音樂會</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="meta-bar">
+  <div class="meta-in">
+    <div class="meta-item"><b>主辦與活動</b>臺北大巨蛋「Dome 一夏藝遊趣」（2024/8/24–25）</div>
+    <div class="meta-item"><b>報到與動線</b>B1 Gate 4 報到領證 → B2 Gate 5 進三壘側後場</div>
+    <div class="meta-item"><b>公共藝術策展</b>華麗邏輯策展團隊 × 吳漢中（10 件園區作品）</div>
+    <div class="meta-item"><b>場館亮點</b>MLB 等級更衣室、室內牛棚、捲曲草皮、無柱鋼構穹頂</div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="preface" aria-label="前言">
+    <span class="preface-tag">前言 · 一日雙重奇遇</span>
+    <h2>為了 11 點的五星級後場而來，卻在午後意外收穫了另一半的大巨蛋</h2>
+    <p>這場「Dome 一夏藝遊趣」是臺北大巨蛋啟用後首次把<b>夏日市集</b>、<b>棒球體驗</b>與<b>特色主題導覽</b>打包成週末開放日。因為報名踴躍，主辦方改採隨機抽選並以 Email 通知錄取。我幸運抽中 8 月 25 日早上 11 點的「<b>五星級後場解鎖</b>」，照著行前通知換上平底鞋、備妥證件與現金，準時在 10 點半前趕抵 Gate 4 報到處。</p>
+    <p>原本以為中午結束後場導覽、逛完館內冷氣市集與避暑音樂會就差不多畫下句點，沒想到下午三點半左右在園區散步時，竟然巧遇一場專為<b>遠雄員工及眷屬</b>安排的特別導覽。更驚喜的是，他們的行程一次結合了兩大主題：先走戶外「<b>公共藝術尋寶</b>」，現場還特別請來<b>舞蹈生態系</b>在作品間演出，我一路默默旁聽跟完公共藝術段，直到隊伍準備刷證再進後場才在 Gate 5 門前止步。其餘空檔我則把館內市集、公共藝術閉幕儀式，以及當時還圍著施工看板的 <b>B2 地下商店街</b>與<b>國父紀念館連通道</b>全走了一遍，留下啟用元年極為完整的一日切片。</p>
+  </section>
+
+  <section class="rarity" aria-label="這場才看得到的現場限定">
+    <div class="rarity-head">
+      <h2>這場才看得到的現場限定</h2>
+      <span>錯過這一天，有些空間管制、演出與通商前樣貌都已成絕版</span>
+    </div>
+    <div class="rarity-grid">
+      <article class="rcard">
+        <small>01 · 管制通道開啟</small>
+        <h3>平時封閉的 Gate 5 上班路</h3>
+        <p>例行賽事只開放 Gate 2、3、4 給觀眾，唯獨專場導覽與未來演唱會搖滾區，才推開通往球場層的 Gate 5。</p>
+      </article>
+      <article class="rcard g">
+        <small>02 · 唯一紅土體驗</small>
+        <h3>牛棚投手丘的專屬踏足</h3>
+        <p>正式球場本體嚴禁踩踏投手丘，導覽員特別在室內牛棚放行，讓團員站上紅土丘感受蓬鬆的捲曲草皮。</p>
+      </article>
+      <article class="rcard c">
+        <small>03 · 親友團限定彩蛋</small>
+        <h3>藝術家團隊親解與環境舞</h3>
+        <p>下午旁聽遠雄員工團，遇見太研設計代表現場解說《迴旋荒園》，更直擊舞蹈生態系在廣場與作品間互動演出。</p>
+      </article>
+      <article class="rcard">
+        <small>04 · 啟用元年絕版畫面</small>
+        <h3>通商前的 B2 綠廊與連通道</h3>
+        <p>2024 年 8 月底正倒數九月商街開幕，尚未進駐店家的施工預告牆與空曠地下連通道光影，如今已成歷史紀錄。</p>
+      </article>
+    </div>
+  </section>
+
+  <nav class="ribbon" aria-label="走讀停留點快速索引">
+    <span class="ribbon-lbl">8 站實地索引</span>
+    <div class="ribbon-links">
+      <a href="#s1"><i>1</i>Gate 4 報到 × Gate 5 球員通道</a>
+      <a href="#s2"><i>2</i>三壘側五星級球員更衣室</a>
+      <a href="#s3"><i>3</i>室內牛棚、打擊區與選手餐廳</a>
+      <a href="#s4"><i>4</i>選手席 × 74 公尺無柱穹頂</a>
+      <a href="#s5"><i>5</i>踏上美津濃捲曲草皮與 Q&amp;A</a>
+      <a href="#s6"><i>6</i>B1 館內夏日市集與避暑音樂會</a>
+      <a href="#s7"><i>7</i>《巨蛋寓言》與《迴旋荒園》環境舞</a>
+      <a href="#s8"><i>8</i>閉幕儀式 × 未啟用 B2 地下連通道</a>
+    </div>
+  </nav>
+
+  <div class="workspace">
+    <div class="main-col">
+
+      <!-- S1 -->
+      <section class="chapter prose" id="s1">
+        <div class="ch-kicker">
+          <span class="ch-no">站點 01</span>
+          <span class="ch-time">10:45 – 11:02</span>
+          <span class="ch-badge">五星級後場解鎖</span>
+        </div>
+        <h2>Gate 4 報到領證與 Gate 5 球員上班路</h2>
+        <p>上午 10 點半出頭，<b>B1 Gate 4 售票處</b>前已排起長隊。依行前規定，必須出示錄取信、核對身分證件並以現金繳費，10 點 50 分未報到就會釋出候補。換上掛繩參加證後，導覽員強明點齊第一梯 25 位團員，邊躲進館內吹冷氣邊替大家建立整個大巨蛋園區的空間座標。</p>
+        <p>整個臺北大巨蛋園區由<b>五大主體</b>構成：最核心的<b>體育館</b>、光復南路側的<b>遠東 Garden City 商場</b>、即將接續開幕的<b>影城</b>，以及另一側的<b>辦公大樓</b>與<b>洲際酒店</b>。當時一樓 C 區的餐廳街已率先迎客，而直通捷運國父紀念館站 5 號出口的 B2 地下商店街仍在趕工，預計九、十月就能打通。</p>
+        <p>搭手扶梯下到 B2，眼前出現平時看球絕不會開放的 <b>Gate 5</b>。這道門直接連通球場底層，平時僅供球員與工作人員出入，未來舉行演唱會時則會成為搖滾區與特區觀眾的專屬入口。推門進去立刻兵分兩路：右側一壘、左側三壘，兩側後場採完全對稱配置。我們轉進<b>三壘側球員通道</b>，腳下走的正是職棒選手搭大巴抵達後走進休息室的「上班路」。沿途鐵門後方則是專為 B2 層觀眾與未來演唱會預留的販賣部與洗手間。</p>
+        <div class="callout">
+          <span class="callout-title">大巨蛋的起點：1991 年那場大雨裡的呼喊</span>
+          行進間導覽員也重提了臺灣巨蛋夢的緣起。1991 年中華職棒二年總冠軍賽在臺北市立棒球場遭遇大雨中斷，現場球迷冒雨齊喊「我們要巨蛋」，這句口號從此開啟長達三十餘年的選址、設計與興建歷程，直到此刻我們終於能踩在室內球場的底層通道裡。
+        </div>
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="1"><img src="img/104908.jpg" alt="B1 Gate 4 售票處前排隊核對身分與現金繳費的報到人潮" loading="lazy"></button>
+            <figcaption><b>Gate 4 報到處</b>：10:50 前未報到即視同放棄，現場核對證件後配發參加證分梯出發。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="2"><img src="img/110029.jpg" alt="從 B2 Gate 5 進入三壘側球員通道，導覽員帶領團員沿著球員上班路前進" loading="lazy"></button>
+            <figcaption><b>B2 Gate 5 球員通道</b>：平時不對觀眾開放的「球員上班路」，左右對稱通往一、三壘後場。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- S2 -->
+      <section class="chapter prose" id="s2">
+        <div class="ch-kicker">
+          <span class="ch-no">站點 02</span>
+          <span class="ch-time">11:03 – 11:08</span>
+          <span class="ch-badge">後場核心空間</span>
+        </div>
+        <h2>走進三壘側五星級球員更衣室</h2>
+        <p>穿過防護員室、冰敷製冰機、重量訓練健身房與教練專屬房間後，推開重頭戲大門，映入眼簾的是被無數球員與教練盛讚為「五星級」的<b>三壘側球員更衣室</b>。挑高黑色天花板懸掛著巨大的白色環形燈帶，中央擺放圍合式沙發，腳下鋪的竟然與正式球場一樣，都是<b>捲曲式人工草皮</b>，踩起來帶著微彈的緩衝感。</p>
+        <p>環繞四周的木質置物格讓每位選手都擁有獨立小空間：上層附鎖置物櫃內建<b>電源插座</b>方便手機充電，中段懸掛球衣，下方收納釘鞋與球具。導覽員特別鼓勵大家把椅子拉開坐坐看，這些厚實有靠背的黑色摺疊椅是比照 <b>MLB 大聯盟等級</b>訂製的座椅，包覆感與支撐度遠勝一般休息凳。牆上兩具大型螢幕在賽時會即時播放場上 Live 轉播訊號，讓在後方更衣或治療的選手隨時掌握戰局；更衣室後方則連通寬敞的盥洗室與整排獨立淋浴間，比賽結束就能原地沖澡換裝，俐落趕赴下一場行程。</p>
+        <figure class="fig">
+          <button type="button" data-lb="3"><img src="img/110759.jpg" alt="三壘側五星級球員更衣室全景，環形燈光、中央沙發與草皮地板" loading="lazy"></button>
+          <figcaption><b>三壘側球員更衣室全景</b>：環形主燈、中央沙發與捲曲式人工草皮地墊，空間寬敞明亮。</figcaption>
+        </figure>
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="4"><img src="img/110447.jpg" alt="比照 MLB 等級訂製的黑色球員摺疊椅與附插座的個人置物格" loading="lazy"></button>
+            <figcaption><b>MLB 等級座椅與個人置物格</b>：現場開放試坐，上櫃暗藏插座，細節全為賽事節奏考量。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="5"><img src="img/110745.jpg" alt="球員更衣室後方的整排獨立木門淋浴間" loading="lazy"></button>
+            <figcaption><b>賽後獨立淋浴間</b>：緊鄰更衣室後方，讓球員賽後不必舟車勞頓即可梳洗換裝。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- S3 -->
+      <section class="chapter prose" id="s3">
+        <div class="ch-kicker">
+          <span class="ch-no g">站點 03</span>
+          <span class="ch-time">11:09 – 11:19</span>
+          <span class="ch-badge">賽前熱身基地</span>
+        </div>
+        <h2>室內牛棚、打擊練習區與選手餐廳</h2>
+        <p>離開更衣室，我們依序走進兩座平時只能在轉播畫面一隅瞥見的室內訓練空間。第一站是<b>室內牛棚（投手練習區）</b>，整齊劃分出兩條練投球道。導覽員提醒大家一定要把握這裡的拍照時間：等會兒走進正式球場時，為了保護場地，所有人皆嚴禁踏上投手丘，因此這裡成為整趟行程中<b>唯一能真正踩上紅土投手丘</b>的機會。草皮區踩起來那股明顯的「蓬蓬感」，正是捲曲人工草皮的招牌觸感。</p>
+        <p>隔壁緊鄰的<b>室內打擊練習區</b>沒有紅土，取而代之的是完整的打擊區白線、投球機護網與層層安全網。和更衣室一樣，牆角同樣架設了場上 Live 轉播螢幕與直通電話，讓隨時待命代打的選手一邊揮棒熱身，一邊聽候總教練調度。轉出訓練區便來到<b>選手餐廳與交誼空間</b>，平時球隊會在長桌上張羅早餐、午餐或外燴，賽前後也常作為球員短暫用餐與簽名交流的緩衝地帶。</p>
+        <div class="trio">
+          <figure class="fig">
+            <button type="button" data-lb="6"><img src="img/111012.jpg" alt="室內牛棚投手練習區，團員把握機會踏上紅土投手丘體驗" loading="lazy"></button>
+            <figcaption><b>室內牛棚</b>：正式球場禁止踩踏投手丘，這裡是唯一能踏上紅土丘的珍貴時刻。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="7"><img src="img/111559.jpg" alt="室內打擊練習區，設有護網、打擊白線與即時賽事轉播螢幕" loading="lazy"></button>
+            <figcaption><b>室內打擊練習區</b>：配備護網與即時轉播電視，讓熱身中的打者隨時掌握出棒時機。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="8"><img src="img/111755.jpg" alt="選手餐廳與交誼區，設有木質長桌與配餐吧台" loading="lazy"></button>
+            <figcaption><b>選手餐廳與交誼區</b>：球隊安排餐點外燴與球員賽前休息補充體力的專屬空間。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- S4 -->
+      <section class="chapter prose" id="s4">
+        <div class="ch-kicker">
+          <span class="ch-no">站點 04</span>
+          <span class="ch-time">11:20 – 11:29</span>
+          <span class="ch-badge">建築結構解密</span>
+        </div>
+        <h2>三壘側選手席與 74 公尺無柱穹頂</h2>
+        <p>穿過最後一道短廊，眼前驟然豁亮，我們已經站在<b>三壘側選手席（Dugout）</b>裡。木質長凳後方設有球具格與直通牛棚、中控台的專線電話，頭頂正上方就是<b>啦啦隊應援台</b>。導覽員笑著分享一個只有站進來才懂的小趣聞：因為選手席略低於場地平面，不少總教練習慣在欄杆旁多墊一只箱子，才能把整座球場看個通透。</p>
+        <p>踏出草皮之前，導覽員要大家先抬頭仰望這片一望無際的屋頂。整座四萬人室內球場竟然<b>沒有任何一根落柱、主樑或副樑</b>，靠的是臺灣少見的「<b>地面組裝、整體頂升</b>」工法：超過 <b>7,000 支菱格紋鋼管</b>先在地面拼組，再逐段拉升到 <b>74 公尺</b>最高點與周圍環形結構鎖合，讓重達 <b>4,600 多噸</b>的屋頂重量均勻分散到外環。</p>
+        <p>順著雷射筆光點往穹頂細看，白色鋼管之間藏著許多機關：中央方形的<b>母桁架</b>可一路降到離地 1 公尺，方便未來演唱會快速吊掛燈光音響；全館還預留了 <b>134 具鏈條吊車</b>供主辦方靈活調度；而穿梭在 74 公尺高空的黑色通道，則是號稱<b>全臺最安全的貓道</b>，館方當時已悄悄評估未來開放貓道高空導覽的可能性，讓現場團員聽得既期待又腿軟。</p>
+
+        <div class="spec-grid" aria-label="大巨蛋屋頂工程數據矩陣">
+          <div class="spec-box">
+            <span class="spec-num">74 公尺</span>
+            <h4>無柱挑高與全臺最安全貓道</h4>
+            <p>約莫與園區辦公大樓十樓齊高，黑色高空貓道負責燈光訊號檢修，未來也評估發展特色體驗。</p>
+          </div>
+          <div class="spec-box g">
+            <span class="spec-num">7,000+ 支</span>
+            <h4>菱格紋鋼管地面組裝頂升</h4>
+            <p>無主樑與副樑阻擋視線，先於地面拼構再整體頂升至最高點與環形外構接合。</p>
+          </div>
+          <div class="spec-box c">
+            <span class="spec-num">4,600 噸</span>
+            <h4>均勻分散的大跨距穹頂重量</h4>
+            <p>巨型屋蓋荷載均勻導入環形結構，造就館內四萬席一望無際的開闊視覺。</p>
+          </div>
+          <div class="spec-box">
+            <span class="spec-num">134 具</span>
+            <h4>鏈條吊車與可升降方形母桁架</h4>
+            <p>母桁架可降至離地 1 公尺架設燈光視訊，大幅縮短未來大型演唱會的搭台工期。</p>
+          </div>
+        </div>
+
+        <div class="trio">
+          <figure class="fig">
+            <button type="button" data-lb="9"><img src="img/112126.jpg" alt="三壘側選手席的木質長凳與觀賽視角" loading="lazy"></button>
+            <figcaption><b>三壘側選手席</b>：木凳後方設有直通牛棚的電話，正上方就是啦啦隊應援台。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="10"><img src="img/112143.jpg" alt="從選手席護欄平視大巨蛋紅土與內外野草皮" loading="lazy"></button>
+            <figcaption><b>球員平視視角</b>：從略低於草皮的選手席望出去，總教練看球得墊箱子的說法瞬間明白。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="11"><img src="img/112413.jpg" alt="仰望 74 公尺無柱穹頂的白色菱格紋鋼管與黑色高空貓道" loading="lazy"></button>
+            <figcaption><b>無柱菱格紋穹頂</b>：白色鋼管網格間可見黑色高空貓道與預留吊點。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- S5 -->
+      <section class="chapter prose" id="s5">
+        <div class="ch-kicker">
+          <span class="ch-no g">站點 05</span>
+          <span class="ch-time">11:30 – 12:02</span>
+          <span class="ch-badge">踏上球場本體</span>
+        </div>
+        <h2>席地坐上美津濃捲曲草皮與場館直球 Q&amp;A</h2>
+        <p>終於迎來全場最興奮的一刻：跨過三壘邊線，雙腳真正踏上大巨蛋草皮！唯一守則是「<b>不踩投手丘</b>」，其餘內外野草皮都可以盡情漫步、拍照，甚至直接席地而坐。腳下這片<b>美津濃捲曲式人工草皮</b>並非一整張鋪死，而是分區拼接而成，局部磨損可請原廠單區替換。之所以選擇「捲曲式」，正是為了場館多元使用：當演唱會或籃球賽鋪上美津濃專用負重保護墊、搭完舞台與座位後，只要派出專用<b>梳草機</b>像梳頭髮一樣梳理，草皮就能恢復原本的蓬鬆彈性。</p>
+        <p>拍完一輪 360 度環景照後，大家圍在草皮上展開一場誠意十足的場館 Q&amp;A。從大家最關心的外野座椅椅套趕工、漏水抓漏進度、五樓空調體感，到音響、中控中心與演唱會法規，導覽員都知無不言，把大巨蛋作為臺灣第一座室內巨蛋的磨合現場攤開在陽光（燈光）下。</p>
+
+        <div class="qa-grid" aria-label="草皮現場 Q&A 精華整理">
+          <div class="qa-card">
+            <div class="qa-q">Q1. 內建音響與演唱會音響有何不同？</div>
+            <p>場館內建 <b>TOA 音響</b>主要負責消防與場內廣播；賽後演出或演唱會需由主辦方依預算與時程另外架設外場音響，館方會分享過往口碑較佳的架設經驗供參考。</p>
+          </div>
+          <div class="qa-card">
+            <div class="qa-q">Q2. 座位層級與神祕的 L1 樓層在哪？</div>
+            <p>內野分為 B1、L2、L3（<b>VIP 包廂與 Lounge</b>）、L4、L5；<b>L1 刻意不設座位</b>，專門作為媒體區、VIP 通道與上下樓層的分流緩衝層。中控中心與媒體轉播室則坐鎮本壘後方高處。</p>
+          </div>
+          <div class="qa-card">
+            <div class="qa-q">Q3. 外野黑布與大型卸貨口藏在哪裡？</div>
+            <p>中外野未開放席次覆蓋黑布是依棒球規範設置的「<b>打擊者之眼</b>」，避免影響打者視線；外野側另設有可推開的<b>大型卸貨口</b>直通後場車道，未來鋪妥保護墊後硬體卡車可直接開進球場搭台。</p>
+          </div>
+          <div class="qa-card">
+            <div class="qa-q">Q4. 漏水抓漏、外野椅套與五樓溫度？</div>
+            <p>導覽員坦承大跨距場館抓漏需趁下雨逐點比對，正從源頭與補強雙管齊下；<b>外野椅套</b>預計九、十月總冠軍賽前完成，<b>五樓空調</b>也在持續量測調校，所有設備優化都列在清單上逐步推進。</p>
+          </div>
+        </div>
+
+        <p>中午 12 點前夕，導覽在滿場意猶未盡的提問中收尾，回到出口填完意見問卷，每人都獲贈一份只送不賣的「<b>臺北大巨蛋專屬禮品</b>」黑黃幾何造型杯墊，替上午的後場行程畫下滿足的句點。</p>
+        <div class="trio">
+          <figure class="fig">
+            <button type="button" data-lb="12"><img src="img/113137.jpg" alt="直接席地坐在美津濃捲曲式人工草皮上望向球場" loading="lazy"></button>
+            <figcaption><b>席地感受捲曲草皮</b>：親腳體驗蓬鬆彈性，賽後再以專用梳草機恢復原貌。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="13"><img src="img/113605.jpg" alt="從草皮中央望向大螢幕與四萬人室內看台" loading="lazy"></button>
+            <figcaption><b>四萬人場館中央視角</b>：中外野可見為打者預留的黑色「打擊者之眼」區塊。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="14"><img src="img/114209.jpg" alt="手持「Dome 一夏藝遊趣」五星後場導覽參加證" loading="lazy"></button>
+            <figcaption><b>限量抽選參加證</b>：掛在胸前暢行平時不對外開放的 B2 後場與球場草皮。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- S6 -->
+      <section class="chapter prose" id="s6">
+        <div class="ch-kicker">
+          <span class="ch-no">站點 06</span>
+          <span class="ch-time">12:08 – 13:00</span>
+          <span class="ch-badge">免費開放活動</span>
+        </div>
+        <h2>B1 館內夏日市集與避暑音樂會</h2>
+        <p>離開 B2 後場登上 <b>B1 觀眾席環狀廊道</b>，立刻從專業球場切換成清涼的夏日嘉年華。這回「Dome 一夏藝遊趣」最受好評的巧思，就是把原本容易曬到融化或遇午後雷陣雨的戶外市集整座搬進冷氣房裡。只要追蹤官方社群即可免費入場，沿著 B1 內外野走道擺滿<b>手作選物</b>、<b>甜點美食</b>與<b>中職周邊商品</b>攤位。</p>
+        <p>更愜意的是動線設計：左手邊逛著市集，右手邊一轉頭就能俯瞰整座球場。中午時段 107 至 119 區觀眾席開放自由入座，<b>藝遊趣避暑音樂會</b>（週日陣容集結阿護、高以馨與脆樂團）輪番開唱，底下外野草皮同步進行著民眾報名的<b>棒球九宮格</b>體驗。逛累了隨意找個看台位置吹冷氣聽歌，徹底顛覆了「進大巨蛋只能看球賽」的單一想像。</p>
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="15"><img src="img/120857.jpg" alt="B1 內外野觀眾席環狀廊道上的藝遊趣夏日市集攤位" loading="lazy"></button>
+            <figcaption><b>冷氣館內夏日市集</b>：把文創手作、美食與中職商品直接搬進 B1 環狀看台走道。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="16"><img src="img/121001.jpg" alt="從 B1 觀眾席俯瞰球場草皮上的體驗活動與避暑音樂會現場" loading="lazy"></button>
+            <figcaption><b>逛市集兼看球場風景</b>：107–119 區自由入座吹冷氣聽音樂會，一眼望盡場內動靜。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- S7 -->
+      <section class="chapter prose" id="s7">
+        <div class="ch-kicker">
+          <span class="ch-no c">站點 07</span>
+          <span class="ch-time">15:15 – 16:06</span>
+          <span class="ch-badge c">午後驚喜彩蛋</span>
+        </div>
+        <h2>旁聽遠雄員工團：《巨蛋寓言》與《迴旋荒園》環境舞</h2>
+        <p>下午三點出頭，我在園區戶外巡禮公共藝術作品（包含噪咖藝術以電子紙呈現球場呼喊節奏的《光動浪潮》），拿著早上獲贈的大巨蛋杯墊在地面鑄鐵浮雕前拍照留念。沒想到三點半左右，正好撞見一場<b>專為遠雄員工及眷屬設計的雙主題導覽團</b>出發，他們一次涵蓋「公共藝術尋寶」與「後場解鎖」，而且沿途還安排了創作團隊解說與藝術家現場演出，我便趁著戶外開放空間一路默默旁聽，撿到整天最意想不到的豪華彩蛋！</p>
+        <p>這套以「松菸巨蛋野球場的九局下半」為題的園區公共藝術，由<b>華麗邏輯策展團隊</b>與<b>吳漢中</b>聯手策畫，核心任務是用藝術縫合現代大巨蛋與百年松山菸廠之間的空間斷裂。第一處停留在大巨蛋與松菸之間原來的鐵道廊道，腳下色彩繽紛的《<b>巨蛋寓言</b>》出自旅居米蘭的日本藝術家<b>長尾智子（Tomoko Nagao）</b>之手。她以超扁平（Superflat）潮流小 icon 轉譯古典巴洛克與洛可可構圖，並與臺灣下水道人孔蓋工程單位合作，以<b>地下鑄鐵工法</b>嵌進地面。仔細找方向藏著滿滿巧思：面向影城是捧著爆米花的天使，面向商場是提滿購物袋的天使，面向大巨蛋則化作棒球精靈一路貫穿到松菸文創場域，一旁還有四座會在夜間點亮變色的光柱彼此呼應。</p>
+        <p>接著隊伍走到松菸與大巨蛋之間原本被高聳圍籬隔開的「<b>縫合三角地帶</b>」。拆掉圍籬後，策展團隊邀集兩組人馬跨界共構：由<b>太研規劃設計（吳書原團隊）</b>代表親自現身解說《<b>迴旋荒園</b>》，這片約 911.8 平方公尺的複層原生植栽刻意種入臺北盆地原生植物與<b>菸草</b>，搭配微霧呈現百年前雨林般的潮濕氣息與四季變色；緊密交織其中的《<b>時光流環</b>》則由<b>偶然設計</b>打造，從靠近松菸一側的混凝土座椅出發，朝巨蛋方向延伸時堅硬水泥逐漸褪去，化為裸露的鏽化鋼筋流環，既是可走上去漫步的類雕塑步道，也是連結古蹟與未來的橋梁。</p>
+        <p>導覽才剛說完，現場氣氛瞬間切換！主辦方特別邀請<b>舞蹈生態系（Dancecology）</b>在《迴旋荒園》與《時光流環》之間展開現地互動演出。身穿飄逸黑紅舞衣的舞者踩著流暢肢體穿過人群與廣場，把剛聽完的空間縫合故事化為活生生的身體流動，讓旁聽的我直呼這趟實在太幸運。</p>
+
+        <div class="art-grid" aria-label="臺北大巨蛋園區公共藝術重點檔案">
+          <article class="art-card b">
+            <span class="art-meta">長尾智子 × 瘋設計 · 鑄鐵浮雕與光柱</span>
+            <h4>《巨蛋寓言》</h4>
+            <p>借鏡臺灣人孔蓋鑄鐵工法，以爆米花、購物與棒球天使 icon 串聯影城、商場、大巨蛋與松菸。</p>
+          </article>
+          <article class="art-card g">
+            <span class="art-meta">太研規劃設計 · 約 911.8 m²</span>
+            <h4>《迴旋荒園》</h4>
+            <p>選用臺北盆地原生植栽與菸草，在松菸與巨蛋邊界創造冬日蕭瑟、夏日蔥綠的迷離野味庭園。</p>
+          </article>
+          <article class="art-card">
+            <span class="art-meta">偶然設計 · 混凝土、鋼筋</span>
+            <h4>《時光流環》</h4>
+            <p>長 19.5 × 寬 18.5 公尺環狀雕塑步道，水泥自松菸側漸褪為裸露鋼筋流環，兼具街道家具功能。</p>
+          </article>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="17"><img src="img/152338.jpg" alt="日本藝術家長尾智子創作的地面鑄鐵浮雕作品《巨蛋寓言》" loading="lazy"></button>
+            <figcaption><b>長尾智子《巨蛋寓言》</b>：以臺灣人孔蓋鑄鐵工法打造，藏著爆米花、購物與棒球天使圖騰。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="18"><img src="img/152435.jpg" alt="手持早上導覽獲贈的大巨蛋專屬杯墊與《巨蛋寓言》地面浮雕合影" loading="lazy"></button>
+            <figcaption><b>上午戰利品同框</b>：拿著填問卷獲贈的限量大巨蛋杯墊，與《巨蛋寓言》繽紛浮雕合影。</figcaption>
+          </figure>
+        </div>
+        <div class="trio">
+          <figure class="fig">
+            <button type="button" data-lb="19"><img src="img/153925.jpg" alt="下午三點半巧遇遠雄員工及眷屬專屬導覽團，展開公共藝術尋寶" loading="lazy"></button>
+            <figcaption><b>巧遇遠雄親友團</b>：專場一次結合公共藝術與後場，在戶外段幸運跟上一路旁聽。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="20"><img src="img/151711.jpg" alt="松菸與大巨蛋交界的《迴旋荒園》複層原生植栽與《時光流環》混凝土鋼筋步道" loading="lazy"></button>
+            <figcaption><b>《迴旋荒園》×《時光流環》</b>：拆掉圍籬後的縫合三角地帶，讓古蹟菸廠與巨蛋重新連通。</figcaption>
+          </figure>
+          <figure class="fig wide">
+            <button type="button" data-lb="21"><img src="img/160248.jpg" alt="舞蹈生態系舞者身穿飄逸黑紅舞衣，在廣場與公共藝術間進行現場互動演出" loading="lazy"></button>
+            <figcaption><b>舞蹈生態系限定演出</b>：遠雄員工團特別加碼的現地環境舞，舞者穿梭人群點亮廣場。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- S8 -->
+      <section class="chapter prose" id="s8">
+        <div class="ch-kicker">
+          <span class="ch-no">站點 08</span>
+          <span class="ch-time">16:09 – 17:25</span>
+          <span class="ch-badge">絕版通商前記錄</span>
+        </div>
+        <h2>公共藝術閉幕儀式與尚未開幕的 B2 地下連通道</h2>
+        <p>下午四點，我回到館內看台，場內坐滿了欣賞<b>公共藝術閉幕儀式</b>與觀看內野<b>民眾棒球友誼賽</b>的週末人潮。隨後遠雄親友團再度整隊移動到 B1 與 B2 巨蛋廣場準備進入後場，在 Gate 5 門前止步前，我還順耳聽見了一段極具巧思的有獎徵答：親友團準備的兩款隱藏版小禮，分別是背面貼有<b>獨立雷射編號的「大巨蛋回收紅土小玻璃瓶」</b>（裝著球員征戰賽事後回收的真實紅土，每瓶編號獨一無二），以及取自巨蛋 Logo 與屋頂菱格紋雕刻而成的<b>精緻金屬書籤</b>。由於進後場需嚴格核對親友團參觀證，我的「旁聽任務」也在此功德圓滿。</p>
+        <p>離場前，我刻意繞進當時仍在最後收尾階段的 <b>B2 花園綠廊地下商店街</b>與<b>國父紀念館 5 號出口地下連通道</b>。2024 年 8 月底的此刻，商街仍拉著整排預告看板，上頭印著即將進駐的麥當勞、摩斯、全家、大戶屋等品牌，一旁還看得到未拆封的毛胚空間；再往捷運方向走去，寬敞弧形天花板下的地下連通道幾乎空無一人，柔白燈帶勾勒出純粹俐落的建築幾何。如今商街早已熱鬧營運，回頭看這幾張通商前夕的靜謐空景，反而成了這一天最難複製的時代定格。</p>
+        <div class="callout c">
+          <span class="callout-title">門前聽見的兩樣隱藏版紀念品</span>
+          親友團有獎徵答送出的兩樣小物把場館記憶濃縮到極致：一瓶是承載球員汗水與賽事足跡、每瓶都有專屬雷射編號的<b>回收紅土玻璃瓶</b>；另一件則是把 74 公尺菱格紋屋頂縮小在指尖的<b>金屬雕刻書籤</b>。
+        </div>
+        <div class="trio">
+          <figure class="fig">
+            <button type="button" data-lb="22"><img src="img/161146.jpg" alt="下午四點大巨蛋館內看台坐滿參與公共藝術閉幕儀式與觀看棒球友誼賽的民眾" loading="lazy"></button>
+            <figcaption><b>公共藝術閉幕儀式</b>：傍晚看台人氣不減，內野同步進行著民眾棒球友誼賽。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="23"><img src="img/164722.jpg" alt="尚未開幕的 B2 花園綠廊地下商店街施工預告看板，列出即將進駐的品牌" loading="lazy"></button>
+            <figcaption><b>開幕前夕的 B2 商店街</b>：2024 年 8 月底仍圍著進駐品牌預告牆，如今已成絕版紀錄。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="24"><img src="img/171428.jpg" alt="尚未完全通商的國父紀念館 5 號出口地下連通道，呈現純粹的弧形建築光影" loading="lazy"></button>
+            <figcaption><b>國父紀念館 5 號出口連通道</b>：通商前難得的無人群空景，弧形頂棚與光線格外俐落。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Sticky Right Rail -->
+    <aside class="rail" aria-label="本場檔案欄">
+      <div class="rail-card">
+        <h3>站點快速目錄</h3>
+        <ul class="toc-list">
+          <li><a href="#s1"><span>01</span>Gate 4 報到 × Gate 5 球員通道</a></li>
+          <li><a href="#s2"><span>02</span>三壘側五星級球員更衣室</a></li>
+          <li><a href="#s3"><span>03</span>室內牛棚、打擊區與選手餐廳</a></li>
+          <li><a href="#s4"><span>04</span>選手席 × 74 公尺無柱穹頂</a></li>
+          <li><a href="#s5"><span>05</span>踏上美津濃捲曲草皮與 Q&amp;A</a></li>
+          <li><a href="#s6"><span>06</span>B1 館內夏日市集與避暑音樂會</a></li>
+          <li><a href="#s7"><span>07</span>《巨蛋寓言》與《迴旋荒園》環境舞</a></li>
+          <li><a href="#s8"><span>08</span>閉幕儀式 × 未啟用 B2 地下連通道</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>全日現場時間軸</h3>
+        <ul class="tl-list">
+          <li><time>10:45</time><span>Gate 4 售票處核對證件報到</span></li>
+          <li><time>11:00</time><span>從 Gate 5 進三壘側球員通道</span></li>
+          <li><time>11:03</time><span>五星級更衣室、牛棚與打擊區</span></li>
+          <li><time>11:20</time><span>三壘選手席與 74 公尺穹頂解密</span></li>
+          <li><time>11:30</time><span>踏上美津濃草皮與深度 Q&amp;A</span></li>
+          <li><time>12:10</time><span>B1 館內夏日市集與避暑音樂會</span></li>
+          <li><time>15:30</time><span>旁聽遠雄員工團公共藝術與環境舞</span></li>
+          <li><time>16:10</time><span>閉幕儀式、未完工 B2 商街與連通道</span></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <h3>園區與策展檔案</h3>
+        <dl class="dossier-dl">
+          <div>
+            <dt>大巨蛋五大園區主體</dt>
+            <dd>體育館、遠東 Garden City 商場、影城、辦公大樓、洲際酒店。</dd>
+          </div>
+          <div>
+            <dt>公共藝術策展團隊</dt>
+            <dd>華麗邏輯策展團隊 × 吳漢中（以「松菸巨蛋野球場的九局下半」為題）。</dd>
+          </div>
+          <div>
+            <dt>現場特別演出</dt>
+            <dd>舞蹈生態系（Dancecology）於《迴旋荒園》×《時光流環》現地互動演出。</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="rail-card">
+        <h3>關鍵詞標籤</h3>
+        <div class="tags">
+          <span>臺北大巨蛋</span>
+          <span>五星級後場</span>
+          <span>Gate 5</span>
+          <span>捲曲式人工草皮</span>
+          <span>74公尺無柱穹頂</span>
+          <span>巨蛋寓言</span>
+          <span>迴旋荒園</span>
+          <span>時光流環</span>
+          <span>舞蹈生態系</span>
+          <span>B2花園綠廊</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <section class="afterword" aria-label="散場後記">
+    <div class="afterword-head">
+      <h2>散場後記</h2>
+      <p>六個半小時裡，從地底 B2 的工程心臟走到松菸邊界的荒園綠意，拼出啟用元年最立體的大巨蛋。</p>
+    </div>
+    <div class="af-grid">
+      <article class="af-card">
+        <h3>1. 看得見的星級規格，與看得見的磨合誠意</h3>
+        <p>從 MLB 等級更衣室座椅、7,000 支鋼管整體頂升到 134 具預留吊車，硬體氣勢無庸置疑；但更難得的是在草皮 Q&amp;A 裡，館方對漏水抓漏、外野椅套與五樓空調不避諱、直接回應的坦誠態度。</p>
+      </article>
+      <article class="af-card">
+        <h3>2. 當冷氣場館把夏日市集與音樂會收進室內</h3>
+        <p>八月下旬的臺北正值酷暑，大巨蛋把市集與音樂會搬進 B1 環狀廊道與觀眾席，讓「進巨蛋」不再只有買票看球一種選項，也預演了未來多元複合場館的日常樣貌。</p>
+      </article>
+      <article class="af-card">
+        <h3>3. 用原生菸草與人孔蓋，溫柔縫合松菸與巨蛋</h3>
+        <p>若沒有下午那場意外的旁聽，恐怕只會把戶外雕塑當作路過造景；聽完太研設計與策展脈絡，才看懂《巨蛋寓言》與《迴旋荒園》如何拆掉心理與物理圍籬，讓百年菸廠與新巨蛋重新對話。</p>
+      </article>
+      <article class="af-card">
+        <h3>4. 記錄一座地標「尚未完全就定位」的瞬間</h3>
+        <p>傍晚走過還沒開張的 B2 地下商店街與空無一人的捷運連通道，特別有感：所有宏偉建築都有一個轉瞬即逝的過渡期，而我們剛好在它全面商業化之前，替那個夏天按下了快門。</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>走讀紀錄：2024 年 8 月 25 日 · 臺北大巨蛋「Dome 一夏藝遊趣」</span>
+  <span>共 8 處實地站點 · 25 張現場精選照片（點擊任一照片可放大檢視）</span>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a href="../zoo/index.html"><small>‹ 較新的一場・2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a><a class="nx" href="../luzhou/index.html"><small>較早的一場・2024/06/01 ›</small>蘆洲故事島：從李宅走到保和宮</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbImg" src="" alt="">
+  <div class="bar">
+    <button type="button" id="lbPrev" aria-label="上一張">‹</button>
+    <span id="lbCap"></span>
+    <button type="button" id="lbNext" aria-label="下一張">›</button>
+    <button type="button" id="lbClose" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+(() => {
+  // Theme toggle
+  const root = document.documentElement;
+  const btn = document.getElementById('themeBtn');
+  const saved = localStorage.getItem('yr-theme');
+  if (saved) root.setAttribute('data-theme', saved);
+  btn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme') || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light');
+    const next = cur === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('yr-theme', next);
+  });
+
+  // Lightbox
+  const items = [
+    { src: 'img/113146.jpg', cap: '封面主視覺：站在臺北大巨蛋美津濃捲曲式人工草皮中央，環顧四萬人看台與 74 公尺無柱穹頂。' },
+    { src: 'img/104908.jpg', cap: 'Gate 4 報到處：10:50 前核對身分與現金繳費，換取「Dome 一夏藝遊趣」參加證。' },
+    { src: 'img/110029.jpg', cap: 'B2 Gate 5 球員通道：平時不對一般民眾開放的「球員上班路」，通往三壘側後場空間。' },
+    { src: 'img/110759.jpg', cap: '三壘側五星級球員更衣室全景：白色環形燈帶、中央沙發與捲曲式人工草皮地墊。' },
+    { src: 'img/110447.jpg', cap: 'MLB 等級黑色摺疊椅與個人獨立置物格，上櫃附電源插座方便球員充電。' },
+    { src: 'img/110745.jpg', cap: '球員更衣室後方的整排獨立淋浴間，賽後可直接梳洗換裝。' },
+    { src: 'img/111012.jpg', cap: '室內牛棚（投手練習區）：正式球場嚴禁踩踏投手丘，這裡是唯一能站上紅土丘體驗的機會。' },
+    { src: 'img/111559.jpg', cap: '室內打擊練習區：設有打擊白線、護網與即時賽事轉播螢幕。' },
+    { src: 'img/111755.jpg', cap: '選手餐廳與交誼空間：球隊準備餐飲外燴、休息與簽名交流的區域。' },
+    { src: 'img/112126.jpg', cap: '三壘側選手席（Dugout）：木質長凳後方設有直通牛棚電話，正上方即為啦啦隊應援台。' },
+    { src: 'img/112143.jpg', cap: '從選手席護欄平視大巨蛋球場，切身理解總教練看球常須墊箱子的視角差。' },
+    { src: 'img/112413.jpg', cap: '74 公尺無柱大跨距穹頂：超過 7,000 支菱格紋鋼管整體頂升，其間可見黑色高空貓道。' },
+    { src: 'img/113137.jpg', cap: '席地坐在美津濃捲曲式人工草皮上，親腳感受蓬鬆彈性。' },
+    { src: 'img/113605.jpg', cap: '草皮中央望向中外野大螢幕與黑色「打擊者之眼」區塊。' },
+    { src: 'img/114209.jpg', cap: '「Dome 一夏藝遊趣」限量抽選參加證，印有當日行程與場館須知。' },
+    { src: 'img/120857.jpg', cap: 'B1 館內藝遊趣夏日市集：冷氣房裡逛手作、美食與中職商品，不必怕酷暑雷雨。' },
+    { src: 'img/121001.jpg', cap: '從 B1 看台俯瞰球場體驗活動與避暑音樂會現場，107–119 區自由入座。' },
+    { src: 'img/152338.jpg', cap: '長尾智子《巨蛋寓言》地面鑄鐵浮雕：臺灣人孔蓋工法結合爆米花、購物與棒球天使 icon。' },
+    { src: 'img/152435.jpg', cap: '上午導覽獲贈的限量臺北大巨蛋杯墊，與《巨蛋寓言》地面浮雕合影留念。' },
+    { src: 'img/153925.jpg', cap: '下午三點半巧遇遠雄員工及眷屬專屬導覽團，一路旁聽戶外公共藝術尋寶。' },
+    { src: 'img/151711.jpg', cap: '《迴旋荒園》×《時光流環》：拆掉圍籬後的松菸與巨蛋縫合三角地帶，結合原生植栽與鋼筋環道。' },
+    { src: 'img/160248.jpg', cap: '舞蹈生態系（Dancecology）限定環境互動演出，舞者身穿飄逸黑紅舞衣穿梭廣場。' },
+    { src: 'img/161146.jpg', cap: '下午四點館內公共藝術閉幕儀式，看台坐滿觀眾，內野同步進行民眾棒球友誼賽。' },
+    { src: 'img/164722.jpg', cap: '2024 年 8 月底尚未開幕的 B2 花園綠廊地下商店街施工預告看板，如今已成絕版紀錄。' },
+    { src: 'img/171428.jpg', cap: '尚未通商啟用的國父紀念館 5 號出口地下連通道空景，建築弧頂與光影極具幾何美感。' }
+  ];
+
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  let cur = 0;
+
+  function show(i) {
+    cur = (i + items.length) % items.length;
+    lbImg.src = items[cur].src;
+    lbImg.alt = items[cur].cap;
+    lbCap.textContent = `(${cur + 1}/${items.length}) ${items[cur].cap}`;
+    lb.classList.add('on');
+    document.body.style.overflow = 'hidden';
+  }
+  function close() {
+    lb.classList.remove('on');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('[data-lb]').forEach(el => {
+    el.addEventListener('click', () => show(Number(el.dataset.lb)));
+  });
+  document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+  document.getElementById('lbClose').addEventListener('click', close);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+})();
+</script>
+</body>
+</html>
