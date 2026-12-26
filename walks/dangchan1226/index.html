@@ -86,6 +86,13 @@ p b,p strong,li b,.callout b,.preface-body b{color:var(--acc);font-weight:700}
 .r-card h3{font-size:16.5px;line-height:1.38}
 .r-card p{margin:0;font-size:13.8px;color:var(--mute);line-height:1.64}
 
+/* Pill Jump Navigation (inspired by adachi) */
+.pill-nav{margin:24px 0 4px}
+.pill-nav .scroll{display:flex;flex-wrap:wrap;gap:8px}
+.pill-nav a{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:14px;min-height:36px;transition:border-color .16s,background .16s,transform .16s}
+.pill-nav a:hover{border-color:var(--acc);background:var(--tint-r);transform:translateY(-1px)}
+.pill-nav a b{color:var(--acc);font-weight:700}
+
 /* 2-Column Editorial Workspace */
 .workspace{display:grid;grid-template-columns:minmax(0,1fr) 272px;gap:40px;padding:34px 0 20px;align-items:start}
 
@@ -259,7 +266,7 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
 <div class="wrap">
 
   <!-- Standalone Preface -->
-  <section class="preface" aria-label="前言">
+  <section class="preface" id="preface" aria-label="前言">
     <div class="preface-label">
       <div class="sec-kicker">PREFACE · 前言</div>
       <h2>歲末走回城中，再讀一次城市帳本</h2>
@@ -272,7 +279,7 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
   </section>
 
   <!-- 4-Card Rarity / Unique Strip -->
-  <section class="rarity" aria-label="現場限定亮點">
+  <section class="rarity" id="rarity" aria-label="現場限定亮點">
     <div class="sec-kicker">FIELD EXCLUSIVES · 參加才知道的現場故事</div>
     <div class="rarity-head">
       <h2>四個只有走進現場才聽見的獨家時刻</h2>
@@ -301,6 +308,22 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
       </article>
     </div>
   </section>
+
+  <!-- Pill Jump Navigation -->
+  <nav class="pill-nav" aria-label="章節快速導覽">
+    <div class="scroll">
+      <a href="#preface"><b>0</b> 前言</a>
+      <a href="#rarity"><b>★</b> 現場限定</a>
+      <a href="#ch1"><b>1</b> 善導寺與取得五式</a>
+      <a href="#ch2"><b>2</b> 美齡樓・長頸鹿・文工會</a>
+      <a href="#ledger"><b>表</b> 產權帳本對照</a>
+      <a href="#ch3"><b>3</b> 軍法處與行政院</a>
+      <a href="#ch4"><b>4</b> 梅屋敷與忠孝西路天橋</a>
+      <a href="#ch5"><b>5</b> 警察會館與救國團</a>
+      <a href="#ch6"><b>6</b> 臺北放送局與尾聲</a>
+      <a href="#afterword"><b>後記</b> 四道餘韻</a>
+    </div>
+  </nav>
 
   <!-- 2-Column Editorial Workspace -->
   <div class="workspace">
@@ -453,7 +476,7 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
         </div>
 
         <!-- Custom Component 2: Property Transfer Ledger Table -->
-        <div class="ledger-box">
+        <div class="ledger-box" id="ledger">
           <div class="ledger-head">
             <h3>臺北城中產權流轉帳本</h3>
             <small>本趟走讀沿線五處指標案例金額對照</small>
@@ -813,7 +836,7 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
   </div>
 
   <!-- 4-Card Afterword -->
-  <section class="afterword" aria-label="散場後記">
+  <section class="afterword" id="afterword" aria-label="散場後記">
     <div class="afterword-head">
       <div class="sec-kicker">AFTERWORD · 散場後記</div>
       <h2>走出二二八公園，留在心裡的四道餘韻</h2>
