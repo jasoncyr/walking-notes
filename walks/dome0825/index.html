@@ -30,7 +30,7 @@
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
 a{color:var(--acc)}
@@ -86,13 +86,15 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .rcard h3{font-size:16px;line-height:1.38;margin-bottom:6px}
 .rcard p{margin:0;font-size:13.8px;line-height:1.62;color:var(--mute)}
 
-/* Sticky Route Ribbon (走讀停留點快速索引) */
-.ribbon{position:sticky;top:8px;z-index:12;margin:12px 0 28px;padding:12px 16px;background:var(--glass);backdrop-filter:blur(10px);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.07);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.ribbon-lbl{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--acc);white-space:nowrap;padding:4px 10px;background:var(--tint);border-radius:6px}
-.ribbon-links{display:flex;flex-wrap:wrap;gap:7px;flex:1}
-.ribbon a{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.3;transition:border-color .15s,background .15s}
+/* Route Index Card (走讀停留點快速索引) */
+.ribbon{margin:12px 0 28px;padding:16px 18px;background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.ribbon-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 14px;margin-bottom:12px}
+.ribbon-lbl{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--acc);padding:3px 10px;background:var(--tint);border-radius:6px}
+.ribbon-sub{font-size:13px;color:var(--mute)}
+.ribbon-links{display:flex;flex-wrap:wrap;gap:7px}
+.ribbon a{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13.3px;line-height:1.35;transition:border-color .15s,background .15s}
 .ribbon a:hover{border-color:var(--acc);background:var(--tint)}
-.ribbon a i{font-style:normal;font-weight:700;color:var(--acc);font-size:12.5px}
+.ribbon a i{font-style:normal;font-weight:700;color:var(--acc);font-size:12px;font-variant-numeric:tabular-nums}
 
 /* 2-Column Workspace */
 .workspace{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:34px;align-items:start}
@@ -224,7 +226,7 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
     <div class="hero-stats">
       <div class="hstat"><small>活動日期</small><b>2024 年 8 月 25 日（日）</b></div>
       <div class="hstat"><small>探索時段</small><b>10:45 – 17:25（約 6.5 小時）</b></div>
-      <div class="hstat"><small>實地停駐</small><b>8 處場館內外與園區站點</b></div>
+      <div class="hstat"><small>實地停留</small><b>17 處場館內外與園區站點</b></div>
       <div class="hstat"><small>場次性質</small><b>抽選後場導覽 × 免費市集音樂會</b></div>
     </div>
   </div>
@@ -277,16 +279,28 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
   </section>
 
   <nav class="ribbon" aria-label="走讀停留點快速索引">
-    <span class="ribbon-lbl">8 站實地索引</span>
+    <div class="ribbon-head">
+      <span class="ribbon-lbl">走讀停留點快速索引・17 處實地站點</span>
+      <span class="ribbon-sub">依當日實際移動順序排列，點擊直達該地點或現場事件段落</span>
+    </div>
     <div class="ribbon-links">
-      <a href="#s1"><i>1</i>Gate 4 報到 × Gate 5 球員通道</a>
-      <a href="#s2"><i>2</i>三壘側五星級球員更衣室</a>
-      <a href="#s3"><i>3</i>室內牛棚、打擊區與選手餐廳</a>
-      <a href="#s4"><i>4</i>選手席 × 74 公尺無柱穹頂</a>
-      <a href="#s5"><i>5</i>踏上美津濃捲曲草皮與 Q&amp;A</a>
-      <a href="#s6"><i>6</i>B1 館內夏日市集與避暑音樂會</a>
-      <a href="#s7"><i>7</i>《巨蛋寓言》與《迴旋荒園》環境舞</a>
-      <a href="#s8"><i>8</i>閉幕儀式 × 未啟用 B2 地下連通道</a>
+      <a href="#stop-gate4"><i>01</i>Gate 4 售票處報到</a>
+      <a href="#stop-gate5"><i>02</i>B2 Gate 5 球員通道</a>
+      <a href="#stop-locker"><i>03</i>三壘側球員更衣室</a>
+      <a href="#stop-bullpen"><i>04</i>室內牛棚投手丘</a>
+      <a href="#stop-batting"><i>05</i>室內打擊練習區</a>
+      <a href="#stop-dining"><i>06</i>選手餐廳與交誼區</a>
+      <a href="#stop-dugout"><i>07</i>三壘側選手席</a>
+      <a href="#stop-roof"><i>08</i>74 公尺無柱穹頂</a>
+      <a href="#stop-turf"><i>09</i>美津濃捲曲草皮與 Q&amp;A</a>
+      <a href="#stop-market"><i>10</i>B1 館內夏日市集</a>
+      <a href="#stop-concert"><i>11</i>避暑音樂會觀眾席</a>
+      <a href="#stop-fable"><i>12</i>《巨蛋寓言》鑄鐵浮雕</a>
+      <a href="#stop-garden"><i>13</i>《迴旋荒園》×《時光流環》</a>
+      <a href="#stop-dance"><i>14</i>舞蹈生態系現地演出</a>
+      <a href="#stop-closing"><i>15</i>公共藝術閉幕儀式</a>
+      <a href="#stop-b2mall"><i>16</i>未開幕 B2 花園綠廊</a>
+      <a href="#stop-tunnel"><i>17</i>國父紀念館 5 號出口連通道</a>
     </div>
   </nav>
 
@@ -301,9 +315,9 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-badge">五星級後場解鎖</span>
         </div>
         <h2>Gate 4 報到領證與 Gate 5 球員上班路</h2>
-        <p>上午 10 點半出頭，<b>B1 Gate 4 售票處</b>前已排起長隊。依行前規定，必須出示錄取信、核對身分證件並以現金繳費，10 點 50 分未報到就會釋出候補。換上掛繩參加證後，導覽員強明點齊第一梯 25 位團員，邊躲進館內吹冷氣邊替大家建立整個大巨蛋園區的空間座標。</p>
+        <p id="stop-gate4">上午 10 點半出頭，<b>B1 Gate 4 售票處</b>前已排起長隊。依行前規定，必須出示錄取信、核對身分證件並以現金繳費，10 點 50 分未報到就會釋出候補。換上掛繩參加證後，導覽員強明點齊第一梯 25 位團員，邊躲進館內吹冷氣邊替大家建立整個大巨蛋園區的空間座標。</p>
         <p>整個臺北大巨蛋園區由<b>五大主體</b>構成：最核心的<b>體育館</b>、光復南路側的<b>遠東 Garden City 商場</b>、即將接續開幕的<b>影城</b>，以及另一側的<b>辦公大樓</b>與<b>洲際酒店</b>。當時一樓 C 區的餐廳街已率先迎客，而直通捷運國父紀念館站 5 號出口的 B2 地下商店街仍在趕工，預計九、十月就能打通。</p>
-        <p>搭手扶梯下到 B2，眼前出現平時看球絕不會開放的 <b>Gate 5</b>。這道門直接連通球場底層，平時僅供球員與工作人員出入，未來舉行演唱會時則會成為搖滾區與特區觀眾的專屬入口。推門進去立刻兵分兩路：右側一壘、左側三壘，兩側後場採完全對稱配置。我們轉進<b>三壘側球員通道</b>，腳下走的正是職棒選手搭大巴抵達後走進休息室的「上班路」。沿途鐵門後方則是專為 B2 層觀眾與未來演唱會預留的販賣部與洗手間。</p>
+        <p id="stop-gate5">搭手扶梯下到 B2，眼前出現平時看球絕不會開放的 <b>Gate 5</b>。這道門直接連通球場底層，平時僅供球員與工作人員出入，未來舉行演唱會時則會成為搖滾區與特區觀眾的專屬入口。推門進去立刻兵分兩路：右側一壘、左側三壘，兩側後場採完全對稱配置。我們轉進<b>三壘側球員通道</b>，腳下走的正是職棒選手搭大巴抵達後走進休息室的「上班路」。沿途鐵門後方則是專為 B2 層觀眾與未來演唱會預留的販賣部與洗手間。</p>
         <div class="callout">
           <span class="callout-title">大巨蛋的起點：1991 年那場大雨裡的呼喊</span>
           行進間導覽員也重提了臺灣巨蛋夢的緣起。1991 年中華職棒二年總冠軍賽在臺北市立棒球場遭遇大雨中斷，現場球迷冒雨齊喊「我們要巨蛋」，這句口號從此開啟長達三十餘年的選址、設計與興建歷程，直到此刻我們終於能踩在室內球場的底層通道裡。
@@ -327,7 +341,7 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-time">11:03 – 11:08</span>
           <span class="ch-badge">後場核心空間</span>
         </div>
-        <h2>走進三壘側五星級球員更衣室</h2>
+        <h2 id="stop-locker">走進三壘側五星級球員更衣室</h2>
         <p>穿過防護員室、冰敷製冰機、重量訓練健身房與教練專屬房間後，推開重頭戲大門，映入眼簾的是被無數球員與教練盛讚為「五星級」的<b>三壘側球員更衣室</b>。挑高黑色天花板懸掛著巨大的白色環形燈帶，中央擺放圍合式沙發，腳下鋪的竟然與正式球場一樣，都是<b>捲曲式人工草皮</b>，踩起來帶著微彈的緩衝感。</p>
         <p>環繞四周的木質置物格讓每位選手都擁有獨立小空間：上層附鎖置物櫃內建<b>電源插座</b>方便手機充電，中段懸掛球衣，下方收納釘鞋與球具。導覽員特別鼓勵大家把椅子拉開坐坐看，這些厚實有靠背的黑色摺疊椅是比照 <b>MLB 大聯盟等級</b>訂製的座椅，包覆感與支撐度遠勝一般休息凳。牆上兩具大型螢幕在賽時會即時播放場上 Live 轉播訊號，讓在後方更衣或治療的選手隨時掌握戰局；更衣室後方則連通寬敞的盥洗室與整排獨立淋浴間，比賽結束就能原地沖澡換裝，俐落趕赴下一場行程。</p>
         <figure class="fig">
@@ -354,8 +368,9 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-badge">賽前熱身基地</span>
         </div>
         <h2>室內牛棚、打擊練習區與選手餐廳</h2>
-        <p>離開更衣室，我們依序走進兩座平時只能在轉播畫面一隅瞥見的室內訓練空間。第一站是<b>室內牛棚（投手練習區）</b>，整齊劃分出兩條練投球道。導覽員提醒大家一定要把握這裡的拍照時間：等會兒走進正式球場時，為了保護場地，所有人皆嚴禁踏上投手丘，因此這裡成為整趟行程中<b>唯一能真正踩上紅土投手丘</b>的機會。草皮區踩起來那股明顯的「蓬蓬感」，正是捲曲人工草皮的招牌觸感。</p>
-        <p>隔壁緊鄰的<b>室內打擊練習區</b>沒有紅土，取而代之的是完整的打擊區白線、投球機護網與層層安全網。和更衣室一樣，牆角同樣架設了場上 Live 轉播螢幕與直通電話，讓隨時待命代打的選手一邊揮棒熱身，一邊聽候總教練調度。轉出訓練區便來到<b>選手餐廳與交誼空間</b>，平時球隊會在長桌上張羅早餐、午餐或外燴，賽前後也常作為球員短暫用餐與簽名交流的緩衝地帶。</p>
+        <p id="stop-bullpen">離開更衣室，我們依序走進兩座平時只能在轉播畫面一隅瞥見的室內訓練空間。第一站是<b>室內牛棚（投手練習區）</b>，整齊劃分出兩條練投球道。導覽員提醒大家一定要把握這裡的拍照時間：等會兒走進正式球場時，為了保護場地，所有人皆嚴禁踏上投手丘，因此這裡成為整趟行程中<b>唯一能真正踩上紅土投手丘</b>的機會。草皮區踩起來那股明顯的「蓬蓬感」，正是捲曲人工草皮的招牌觸感。</p>
+        <p id="stop-batting">隔壁緊鄰的<b>室內打擊練習區</b>沒有紅土，取而代之的是完整的打擊區白線、投球機護網與層層安全網。和更衣室一樣，牆角同樣架設了場上 Live 轉播螢幕與直通電話，讓隨時待命代打的選手一邊揮棒熱身，一邊聽候總教練調度。</p>
+        <p id="stop-dining">轉出訓練區便來到<b>選手餐廳與交誼空間</b>，平時球隊會在長桌上張羅早餐、午餐或外燴，賽前後也常作為球員短暫用餐與簽名交流的緩衝地帶。</p>
         <div class="trio">
           <figure class="fig">
             <button type="button" data-lb="6"><img src="img/111012.jpg" alt="室內牛棚投手練習區，團員把握機會踏上紅土投手丘體驗" loading="lazy"></button>
@@ -380,8 +395,8 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-badge">建築結構解密</span>
         </div>
         <h2>三壘側選手席與 74 公尺無柱穹頂</h2>
-        <p>穿過最後一道短廊，眼前驟然豁亮，我們已經站在<b>三壘側選手席（Dugout）</b>裡。木質長凳後方設有球具格與直通牛棚、中控台的專線電話，頭頂正上方就是<b>啦啦隊應援台</b>。導覽員笑著分享一個只有站進來才懂的小趣聞：因為選手席略低於場地平面，不少總教練習慣在欄杆旁多墊一只箱子，才能把整座球場看個通透。</p>
-        <p>踏出草皮之前，導覽員要大家先抬頭仰望這片一望無際的屋頂。整座四萬人室內球場竟然<b>沒有任何一根落柱、主樑或副樑</b>，靠的是臺灣少見的「<b>地面組裝、整體頂升</b>」工法：超過 <b>7,000 支菱格紋鋼管</b>先在地面拼組，再逐段拉升到 <b>74 公尺</b>最高點與周圍環形結構鎖合，讓重達 <b>4,600 多噸</b>的屋頂重量均勻分散到外環。</p>
+        <p id="stop-dugout">穿過最後一道短廊，眼前驟然豁亮，我們已經站在<b>三壘側選手席（Dugout）</b>裡。木質長凳後方設有球具格與直通牛棚、中控台的專線電話，頭頂正上方就是<b>啦啦隊應援台</b>。導覽員笑著分享一個只有站進來才懂的小趣聞：因為選手席略低於場地平面，不少總教練習慣在欄杆旁多墊一只箱子，才能把整座球場看個通透。</p>
+        <p id="stop-roof">踏出草皮之前，導覽員要大家先抬頭仰望這片一望無際的屋頂。整座四萬人室內球場竟然<b>沒有任何一根落柱、主樑或副樑</b>，靠的是臺灣少見的「<b>地面組裝、整體頂升</b>」工法：超過 <b>7,000 支菱格紋鋼管</b>先在地面拼組，再逐段拉升到 <b>74 公尺</b>最高點與周圍環形結構鎖合，讓重達 <b>4,600 多噸</b>的屋頂重量均勻分散到外環。</p>
         <p>順著雷射筆光點往穹頂細看，白色鋼管之間藏著許多機關：中央方形的<b>母桁架</b>可一路降到離地 1 公尺，方便未來演唱會快速吊掛燈光音響；全館還預留了 <b>134 具鏈條吊車</b>供主辦方靈活調度；而穿梭在 74 公尺高空的黑色通道，則是號稱<b>全臺最安全的貓道</b>，館方當時已悄悄評估未來開放貓道高空導覽的可能性，讓現場團員聽得既期待又腿軟。</p>
 
         <div class="spec-grid" aria-label="大巨蛋屋頂工程數據矩陣">
@@ -430,7 +445,7 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-time">11:30 – 12:02</span>
           <span class="ch-badge">踏上球場本體</span>
         </div>
-        <h2>席地坐上美津濃捲曲草皮與場館直球 Q&amp;A</h2>
+        <h2 id="stop-turf">席地坐上美津濃捲曲草皮與場館直球 Q&amp;A</h2>
         <p>終於迎來全場最興奮的一刻：跨過三壘邊線，雙腳真正踏上大巨蛋草皮！唯一守則是「<b>不踩投手丘</b>」，其餘內外野草皮都可以盡情漫步、拍照，甚至直接席地而坐。腳下這片<b>美津濃捲曲式人工草皮</b>並非一整張鋪死，而是分區拼接而成，局部磨損可請原廠單區替換。之所以選擇「捲曲式」，正是為了場館多元使用：當演唱會或籃球賽鋪上美津濃專用負重保護墊、搭完舞台與座位後，只要派出專用<b>梳草機</b>像梳頭髮一樣梳理，草皮就能恢復原本的蓬鬆彈性。</p>
         <p>拍完一輪 360 度環景照後，大家圍在草皮上展開一場誠意十足的場館 Q&amp;A。從大家最關心的外野座椅椅套趕工、漏水抓漏進度、五樓空調體感，到音響、中控中心與演唱會法規，導覽員都知無不言，把大巨蛋作為臺灣第一座室內巨蛋的磨合現場攤開在陽光（燈光）下。</p>
 
@@ -478,8 +493,8 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-badge">免費開放活動</span>
         </div>
         <h2>B1 館內夏日市集與避暑音樂會</h2>
-        <p>離開 B2 後場登上 <b>B1 觀眾席環狀廊道</b>，立刻從專業球場切換成清涼的夏日嘉年華。這回「Dome 一夏藝遊趣」最受好評的巧思，就是把原本容易曬到融化或遇午後雷陣雨的戶外市集整座搬進冷氣房裡。只要追蹤官方社群即可免費入場，沿著 B1 內外野走道擺滿<b>手作選物</b>、<b>甜點美食</b>與<b>中職周邊商品</b>攤位。</p>
-        <p>更愜意的是動線設計：左手邊逛著市集，右手邊一轉頭就能俯瞰整座球場。中午時段 107 至 119 區觀眾席開放自由入座，<b>藝遊趣避暑音樂會</b>（週日陣容集結阿護、高以馨與脆樂團）輪番開唱，底下外野草皮同步進行著民眾報名的<b>棒球九宮格</b>體驗。逛累了隨意找個看台位置吹冷氣聽歌，徹底顛覆了「進大巨蛋只能看球賽」的單一想像。</p>
+        <p id="stop-market">離開 B2 後場登上 <b>B1 觀眾席環狀廊道</b>，立刻從專業球場切換成清涼的夏日嘉年華。這回「Dome 一夏藝遊趣」最受好評的巧思，就是把原本容易曬到融化或遇午後雷陣雨的戶外市集整座搬進冷氣房裡。只要追蹤官方社群即可免費入場，沿著 B1 內外野走道擺滿<b>手作選物</b>、<b>甜點美食</b>與<b>中職周邊商品</b>攤位。</p>
+        <p id="stop-concert">更愜意的是動線設計：左手邊逛著市集，右手邊一轉頭就能俯瞰整座球場。中午時段 107 至 119 區觀眾席開放自由入座，<b>藝遊趣避暑音樂會</b>（週日陣容集結阿護、高以馨與脆樂團）輪番開唱，底下外野草皮同步進行著民眾報名的<b>棒球九宮格</b>體驗。逛累了隨意找個看台位置吹冷氣聽歌，徹底顛覆了「進大巨蛋只能看球賽」的單一想像。</p>
         <div class="duo">
           <figure class="fig">
             <button type="button" data-lb="15"><img src="img/120857.jpg" alt="B1 內外野觀眾席環狀廊道上的藝遊趣夏日市集攤位" loading="lazy"></button>
@@ -501,9 +516,9 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
         </div>
         <h2>旁聽遠雄員工團：《巨蛋寓言》與《迴旋荒園》環境舞</h2>
         <p>下午三點出頭，我在園區戶外巡禮公共藝術作品（包含噪咖藝術以電子紙呈現球場呼喊節奏的《光動浪潮》），拿著早上獲贈的大巨蛋杯墊在地面鑄鐵浮雕前拍照留念。沒想到三點半左右，正好撞見一場<b>專為遠雄員工及眷屬設計的雙主題導覽團</b>出發，他們一次涵蓋「公共藝術尋寶」與「後場解鎖」，而且沿途還安排了創作團隊解說與藝術家現場演出，我便趁著戶外開放空間一路默默旁聽，撿到整天最意想不到的豪華彩蛋！</p>
-        <p>這套以「松菸巨蛋野球場的九局下半」為題的園區公共藝術，由<b>華麗邏輯策展團隊</b>與<b>吳漢中</b>聯手策畫，核心任務是用藝術縫合現代大巨蛋與百年松山菸廠之間的空間斷裂。第一處停留在大巨蛋與松菸之間原來的鐵道廊道，腳下色彩繽紛的《<b>巨蛋寓言</b>》出自旅居米蘭的日本藝術家<b>長尾智子（Tomoko Nagao）</b>之手。她以超扁平（Superflat）潮流小 icon 轉譯古典巴洛克與洛可可構圖，並與臺灣下水道人孔蓋工程單位合作，以<b>地下鑄鐵工法</b>嵌進地面。仔細找方向藏著滿滿巧思：面向影城是捧著爆米花的天使，面向商場是提滿購物袋的天使，面向大巨蛋則化作棒球精靈一路貫穿到松菸文創場域，一旁還有四座會在夜間點亮變色的光柱彼此呼應。</p>
-        <p>接著隊伍走到松菸與大巨蛋之間原本被高聳圍籬隔開的「<b>縫合三角地帶</b>」。拆掉圍籬後，策展團隊邀集兩組人馬跨界共構：由<b>太研規劃設計（吳書原團隊）</b>代表親自現身解說《<b>迴旋荒園</b>》，這片約 911.8 平方公尺的複層原生植栽刻意種入臺北盆地原生植物與<b>菸草</b>，搭配微霧呈現百年前雨林般的潮濕氣息與四季變色；緊密交織其中的《<b>時光流環</b>》則由<b>偶然設計</b>打造，從靠近松菸一側的混凝土座椅出發，朝巨蛋方向延伸時堅硬水泥逐漸褪去，化為裸露的鏽化鋼筋流環，既是可走上去漫步的類雕塑步道，也是連結古蹟與未來的橋梁。</p>
-        <p>導覽才剛說完，現場氣氛瞬間切換！主辦方特別邀請<b>舞蹈生態系（Dancecology）</b>在《迴旋荒園》與《時光流環》之間展開現地互動演出。身穿飄逸黑紅舞衣的舞者踩著流暢肢體穿過人群與廣場，把剛聽完的空間縫合故事化為活生生的身體流動，讓旁聽的我直呼這趟實在太幸運。</p>
+        <p id="stop-fable">這套以「松菸巨蛋野球場的九局下半」為題的園區公共藝術，由<b>華麗邏輯策展團隊</b>與<b>吳漢中</b>聯手策畫，核心任務是用藝術縫合現代大巨蛋與百年松山菸廠之間的空間斷裂。第一處停留在大巨蛋與松菸之間原來的鐵道廊道，腳下色彩繽紛的《<b>巨蛋寓言</b>》出自旅居米蘭的日本藝術家<b>長尾智子（Tomoko Nagao）</b>之手。她以超扁平（Superflat）潮流小 icon 轉譯古典巴洛克與洛可可構圖，並與臺灣下水道人孔蓋工程單位合作，以<b>地下鑄鐵工法</b>嵌進地面。仔細找方向藏著滿滿巧思：面向影城是捧著爆米花的天使，面向商場是提滿購物袋的天使，面向大巨蛋則化作棒球精靈一路貫穿到松菸文創場域，一旁還有四座會在夜間點亮變色的光柱彼此呼應。</p>
+        <p id="stop-garden">接著隊伍走到松菸與大巨蛋之間原本被高聳圍籬隔開的「<b>縫合三角地帶</b>」。拆掉圍籬後，策展團隊邀集兩組人馬跨界共構：由<b>太研規劃設計（吳書原團隊）</b>代表親自現身解說《<b>迴旋荒園</b>》，這片約 911.8 平方公尺的複層原生植栽刻意種入臺北盆地原生植物與<b>菸草</b>，搭配微霧呈現百年前雨林般的潮濕氣息與四季變色；緊密交織其中的《<b>時光流環</b>》則由<b>偶然設計</b>打造，從靠近松菸一側的混凝土座椅出發，朝巨蛋方向延伸時堅硬水泥逐漸褪去，化為裸露的鏽化鋼筋流環，既是可走上去漫步的類雕塑步道，也是連結古蹟與未來的橋梁。</p>
+        <p id="stop-dance">導覽才剛說完，現場氣氛瞬間切換！主辦方特別邀請<b>舞蹈生態系（Dancecology）</b>在《迴旋荒園》與《時光流環》之間展開現地互動演出。身穿飄逸黑紅舞衣的舞者踩著流暢肢體穿過人群與廣場，把剛聽完的空間縫合故事化為活生生的身體流動，讓旁聽的我直呼這趟實在太幸運。</p>
 
         <div class="art-grid" aria-label="臺北大巨蛋園區公共藝術重點檔案">
           <article class="art-card b">
@@ -557,8 +572,9 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
           <span class="ch-badge">絕版通商前記錄</span>
         </div>
         <h2>公共藝術閉幕儀式與尚未開幕的 B2 地下連通道</h2>
-        <p>下午四點，我回到館內看台，場內坐滿了欣賞<b>公共藝術閉幕儀式</b>與觀看內野<b>民眾棒球友誼賽</b>的週末人潮。隨後遠雄親友團再度整隊移動到 B1 與 B2 巨蛋廣場準備進入後場，在 Gate 5 門前止步前，我還順耳聽見了一段極具巧思的有獎徵答：親友團準備的兩款隱藏版小禮，分別是背面貼有<b>獨立雷射編號的「大巨蛋回收紅土小玻璃瓶」</b>（裝著球員征戰賽事後回收的真實紅土，每瓶編號獨一無二），以及取自巨蛋 Logo 與屋頂菱格紋雕刻而成的<b>精緻金屬書籤</b>。由於進後場需嚴格核對親友團參觀證，我的「旁聽任務」也在此功德圓滿。</p>
-        <p>離場前，我刻意繞進當時仍在最後收尾階段的 <b>B2 花園綠廊地下商店街</b>與<b>國父紀念館 5 號出口地下連通道</b>。2024 年 8 月底的此刻，商街仍拉著整排預告看板，上頭印著即將進駐的麥當勞、摩斯、全家、大戶屋等品牌，一旁還看得到未拆封的毛胚空間；再往捷運方向走去，寬敞弧形天花板下的地下連通道幾乎空無一人，柔白燈帶勾勒出純粹俐落的建築幾何。如今商街早已熱鬧營運，回頭看這幾張通商前夕的靜謐空景，反而成了這一天最難複製的時代定格。</p>
+        <p id="stop-closing">下午四點，我回到館內看台，場內坐滿了欣賞<b>公共藝術閉幕儀式</b>與觀看內野<b>民眾棒球友誼賽</b>的週末人潮。隨後遠雄親友團再度整隊移動到 B1 與 B2 巨蛋廣場準備進入後場，在 Gate 5 門前止步前，我還順耳聽見了一段極具巧思的有獎徵答：親友團準備的兩款隱藏版小禮，分別是背面貼有<b>獨立雷射編號的「大巨蛋回收紅土小玻璃瓶」</b>（裝著球員征戰賽事後回收的真實紅土，每瓶編號獨一無二），以及取自巨蛋 Logo 與屋頂菱格紋雕刻而成的<b>精緻金屬書籤</b>。由於進後場需嚴格核對親友團參觀證，我的「旁聽任務」也在此功德圓滿。</p>
+        <p id="stop-b2mall">離場前，我刻意繞進當時仍在最後收尾階段的 <b>B2 花園綠廊地下商店街</b>。2024 年 8 月底的此刻，商街仍拉著整排預告看板，上頭印著即將進駐的麥當勞、摩斯、全家、大戶屋等品牌，一旁還看得到未拆封的毛胚空間。</p>
+        <p id="stop-tunnel">繼續往捷運方向走去，便踏入尚未正式通商的<b>國父紀念館 5 號出口地下連通道</b>。寬敞弧形天花板下幾乎空無一人，柔白燈帶勾勒出純粹俐落的建築幾何。如今商街與連通道早已熱鬧營運，回頭看這幾張通商前夕的靜謐空景，反而成了這一天最難複製的時代定格。</p>
         <div class="callout c">
           <span class="callout-title">門前聽見的兩樣隱藏版紀念品</span>
           親友團有獎徵答送出的兩樣小物把場館記憶濃縮到極致：一瓶是承載球員汗水與賽事足跡、每瓶都有專屬雷射編號的<b>回收紅土玻璃瓶</b>；另一件則是把 74 公尺菱格紋屋頂縮小在指尖的<b>金屬雕刻書籤</b>。
@@ -584,16 +600,16 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
     <!-- Sticky Right Rail -->
     <aside class="rail" aria-label="本場檔案欄">
       <div class="rail-card">
-        <h3>站點快速目錄</h3>
+        <h3>章節導覽（8 段落）</h3>
         <ul class="toc-list">
-          <li><a href="#s1"><span>01</span>Gate 4 報到 × Gate 5 球員通道</a></li>
-          <li><a href="#s2"><span>02</span>三壘側五星級球員更衣室</a></li>
-          <li><a href="#s3"><span>03</span>室內牛棚、打擊區與選手餐廳</a></li>
-          <li><a href="#s4"><span>04</span>選手席 × 74 公尺無柱穹頂</a></li>
-          <li><a href="#s5"><span>05</span>踏上美津濃捲曲草皮與 Q&amp;A</a></li>
-          <li><a href="#s6"><span>06</span>B1 館內夏日市集與避暑音樂會</a></li>
-          <li><a href="#s7"><span>07</span>《巨蛋寓言》與《迴旋荒園》環境舞</a></li>
-          <li><a href="#s8"><span>08</span>閉幕儀式 × 未啟用 B2 地下連通道</a></li>
+          <li><a href="#s1"><span>01</span>Gate 4 報到與球員上班路</a></li>
+          <li><a href="#s2"><span>02</span>五星級三壘側更衣室</a></li>
+          <li><a href="#s3"><span>03</span>賽前熱身基地巡禮</a></li>
+          <li><a href="#s4"><span>04</span>選手席與屋頂結構解密</a></li>
+          <li><a href="#s5"><span>05</span>踏上草皮與場館直球 Q&amp;A</a></li>
+          <li><a href="#s6"><span>06</span>館內夏日市集與音樂會</a></li>
+          <li><a href="#s7"><span>07</span>午後旁聽公共藝術與環境舞</a></li>
+          <li><a href="#s8"><span>08</span>閉幕儀式與通商前地下通道</a></li>
         </ul>
       </div>
 
@@ -675,7 +691,7 @@ footer{max-width:1160px;margin:22px auto 12px;padding:16px max(4vw,18px) 10px;bo
 
 <footer>
   <span>走讀紀錄：2024 年 8 月 25 日 · 臺北大巨蛋「Dome 一夏藝遊趣」</span>
-  <span>共 8 處實地站點 · 25 張現場精選照片（點擊任一照片可放大檢視）</span>
+  <span>共 17 處實地停留點 · 25 張現場精選照片（點擊任一照片可放大檢視）</span>
 </footer><nav class="yr-pn" aria-label="其他走讀"><a href="../zoo/index.html"><small>‹ 較新的一場・2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a><a class="nx" href="../luzhou/index.html"><small>較早的一場・2024/06/01 ›</small>蘆洲故事島：從李宅走到保和宮</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
 
 <div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
