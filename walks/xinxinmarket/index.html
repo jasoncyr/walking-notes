@@ -82,15 +82,21 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .r-card h3{font-size:16.5px;line-height:1.38}
 .r-card p{margin:0;font-size:13.8px;line-height:1.62;color:var(--mute)}
 
-/* 走讀停留點快速索引（模式 A：圓角膠囊） */
-.spot-nav{margin:0 0 30px;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
-.spot-nav-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;margin-bottom:12px}
-.spot-nav-head b{font-family:"Noto Serif TC",serif;font-size:16.5px;color:var(--ink)}
-.spot-nav-head small{font-size:13px;color:var(--mute)}
-.spot-pills{display:flex;flex-wrap:wrap;gap:8px}
-.spot-pills a{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-size:13.5px;line-height:1.35;min-height:36px;transition:border-color .16s,background .16s,color .16s}
-.spot-pills a:hover{border-color:var(--acc);background:var(--tint-acc);color:var(--acc)}
-.spot-pills a span{font-family:"Noto Serif TC",serif;font-weight:800;font-size:12.5px;color:var(--acc)}
+/* 走讀停留點快速索引（模式 B：路線卡片軌道條） */
+.route-band{margin:0 0 32px;padding:20px 22px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.route-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 16px;margin-bottom:14px}
+.route-head h2{font-size:19px;color:var(--ink)}
+.route-head span{font-size:13px;color:var(--mute)}
+.route-track{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:11px}
+.r-node{display:flex;flex-direction:column;gap:5px;padding:13px 14px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;transition:border-color .16s,transform .16s,box-shadow .16s}
+.r-node:hover{border-color:var(--acc);transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.07)}
+.r-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.r-code{font-family:"Noto Serif TC",serif;font-weight:800;font-size:12.5px;color:#fff;background:var(--acc);padding:1px 8px;border-radius:4px;letter-spacing:.05em}
+.r-state{font-size:11.5px;font-weight:700;padding:1px 7px;border-radius:4px;background:var(--tint-teal);color:var(--teal)}
+.r-state.hi{background:var(--tint-acc);color:var(--acc)}
+.r-state.oc{background:var(--tint-ochre);color:var(--ochre)}
+.r-node strong{font-family:"Noto Serif TC",serif;font-size:15.5px;line-height:1.35;color:var(--ink)}
+.r-node small{font-size:12.8px;line-height:1.55;color:var(--mute)}
 [id^="spot-"]{scroll-margin-top:24px}
 
 /* 2-Column Editorial Workspace */
@@ -281,29 +287,49 @@ footer{max-width:1100px;margin:18px auto 12px;padding:16px max(4vw,18px) 10px;bo
     </div>
   </section>
 
-  <nav class="spot-nav" aria-label="走讀停留點快速索引">
-    <div class="spot-nav-head">
-      <b>走讀停留點快速索引</b>
-      <small>依實際動線拆列 15 處地點、建物與焦點，點擊直達對應段落</small>
+  <section class="route-band" aria-label="走讀停留點快速索引">
+    <div class="route-head">
+      <h2>走讀停留點快速索引</h2>
+      <span>依實際動線整理 7 處停留地點，點選卡片直達對應段落</span>
     </div>
-    <div class="spot-pills">
-      <a href="#spot-balcony"><span>1</span>三樓陽台市集</a>
-      <a href="#spot-countdown"><span>2</span>鐵窗 228 天倒數日曆</a>
-      <a href="#spot-school"><span>3</span>新興國中（行天宮原址）</a>
-      <a href="#spot-temple"><span>4</span>新興宮（水閘門土地公）</a>
-      <a href="#spot-jinxin"><span>5</span>錦新大樓（時代大飯店）</a>
-      <a href="#spot-lantern"><span>6</span>涵洞口彩繪燈籠巷</a>
-      <a href="#spot-hotel"><span>7</span>趣旅館 2F 123 房長廊</a>
-      <a href="#spot-snail"><span>8</span>交誼廳《蝸牛空殼》展間</a>
-      <a href="#spot-poya"><span>9</span>寶雅大門・昔日商場入口</a>
-      <a href="#spot-chute"><span>10</span>直落式垃圾管道口</a>
-      <a href="#spot-joint"><span>11</span>三連棟抗震伸縮縫</a>
-      <a href="#spot-elevator"><span>12</span>2011 年後裝電梯</a>
-      <a href="#spot-doors"><span>13</span>三單位門面密碼</a>
-      <a href="#spot-lightwell"><span>14</span>圓孔空心磚天井</a>
-      <a href="#spot-roofview"><span>15</span>三樓俯瞰新興宮廟頂</a>
+    <div class="route-track">
+      <a class="r-node" href="#spot-balcony">
+        <div class="r-top"><span class="r-code">01</span><span class="r-state oc">3F 提前探路</span></div>
+        <strong>三樓陽台與室內長廊</strong>
+        <small>走進法式連通木棧陽台、雨中避雨市集與鐵窗「228 天」倒數日曆</small>
+      </a>
+      <a class="r-node" href="#spot-school">
+        <div class="r-top"><span class="r-code">02</span><span class="r-state">後巷實走</span></div>
+        <strong>新興國中圍牆後巷</strong>
+        <small>自一樓 219 室出發，看斑駁網球壁畫並認識九年國教前的行天宮原址</small>
+      </a>
+      <a class="r-node" href="#spot-temple">
+        <div class="r-top"><span class="r-code">03</span><span class="r-state">廟側與路口</span></div>
+        <strong>新興宮與新生北路路口</strong>
+        <small>聽新生大排水閘門土地公身世，於路口遙望錦新大樓與《艋舺》涵洞</small>
+      </a>
+      <a class="r-node" href="#spot-hotel">
+        <div class="r-top"><span class="r-code">04</span><span class="r-state hi">首度踏入</span></div>
+        <strong>趣旅館 2F 與交誼廳</strong>
+        <small>首度穿過 123 間客房長廊，於限時展間看 2015 改建原案與《蝸牛空殼》</small>
+      </a>
+      <a class="r-node" href="#spot-poya">
+        <div class="r-top"><span class="r-code">05</span><span class="r-state">正面對照</span></div>
+        <strong>寶雅大門（林森北路側）</strong>
+        <small>舉老照片還原 1973 綜合商場主入口、蜜豆冰老店與深夜滷味中盤基地</small>
+      </a>
+      <a class="r-node" href="#spot-chute">
+        <div class="r-top"><span class="r-code">06</span><span class="r-state">梯間解密</span></div>
+        <strong>側門鐵柵與磨石子樓梯</strong>
+        <small>老住戶比劃封閉的直落式垃圾管道、921 抗震伸縮縫與 2011 後裝電梯</small>
+      </a>
+      <a class="r-node" href="#spot-doors">
+        <div class="r-top"><span class="r-code">07</span><span class="r-state oc">3F 公宅層</span></div>
+        <strong>三樓公宅長廊與公用陽台</strong>
+        <small>一扇門看懂三單位預算落差，感受圓孔空心磚天井並俯瞰新興宮廟頂</small>
+      </a>
     </div>
-  </nav>
+  </section>
 
   <div class="workspace">
     <div class="main-col">
