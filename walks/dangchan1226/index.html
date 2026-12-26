@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>城中帳本與最後一次見面：臺北不當黨產探究小旅行（2026/12/26）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 以走讀參與者的真實第一人稱視角出發，既如實記錄冬日午後站在善導寺站出口長談四十分鐘、面對黑白文字講義與低頭唸稿的無奈，也細緻梳理沿途七處公產轉黨產的驚人帳本，並在尾聲留住黨產會同仁「預算解凍十日救火、把每次見面當成最後一次」的動人幕後。
+   IDEA: 以「解密公文檔案簿與產權流轉帳本」為視覺隱喻，結合查封紅印章標記、不當取得五式解碼卡、臺北城中套現帳本表與轉帳撥用四步流程條，讓街頭建築與歷史文件並置對話。
+   PICTURE: 滿版封面為終點站臺北二二八紀念館（原臺北放送局）暮色中透出暖光的建築立面與廣場。
+   COLOUR and TYPE: 檔案紙灰白 #f2f0eb、官印深墨 #1b2229、查封朱印紅 #9c2f24（關鍵詞主色）、公文藍墨 #24425c、地籍褐金 #8f6424；Noto Serif TC 標題 + Noto Sans TC 內文，支援亮暗色切換。
+   LAYOUT: 滿版 Hero（僅留精煉簡介、含亮暗色切換與放大燈箱）＋ 四格資訊列 ＋ 獨立「前言」區塊 ＋ 四格現場限定亮點帶 ＋ 雙欄工作區（左側六大章節與三組客製元件、右側黏性檔案欄）＋ 四格散場後記 ＋ 頁尾上下篇與回合集導引 ＋ 全站互動燈箱。 */
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f2f0eb,#121518);
+  --paper:light-dark(#faf9f5,#1a1f24);
+  --ink:light-dark(#1b2229,#e9ecee);
+  --mute:light-dark(#5c656e,#9ca6b0);
+  --acc:light-dark(#9c2f24,#e67c6a);
+  --navy:light-dark(#24425c,#84aecf);
+  --amber:light-dark(#8f6424,#d6a85c);
+  --tint-r:light-dark(#f6ece9,#271b1a);
+  --tint-b:light-dark(#e8eff5,#18242e);
+  --tint-a:light-dark(#f3eee3,#242018);
+  --line:light-dark(#dad5cb,#2c333b);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
+a{color:var(--acc);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+p b,p strong,li b,.callout b,.preface-body b{color:var(--acc);font-weight:700}
+
+/* Full-bleed Hero */
+.hero{position:relative;min-height:clamp(460px,66vh,640px);display:flex;align-items:flex-end;background:#161c22;color:#f5f3ee;overflow:hidden}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 48%;filter:saturate(.94) brightness(.86)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,22,28,.24) 0%,rgba(16,22,28,.56) 50%,rgba(14,18,22,.94) 100%)}
+.hero-tools{position:absolute;top:18px;right:max(3vw,16px);z-index:3;display:flex;gap:8px}
+.hero-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.32);background:rgba(16,22,28,.64);color:#f5f3ee;font:500 13px "Noto Sans TC",sans-serif;cursor:pointer;backdrop-filter:blur(6px);transition:background .2s,border-color .2s}
+.hero-btn:hover{background:rgba(156,47,36,.86);border-color:rgba(255,255,255,.68)}
+.hero-in{position:relative;z-index:2;width:100%;max-width:1160px;margin:0 auto;padding:64px max(4vw,18px) 36px}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12.5px;letter-spacing:.15em;text-transform:uppercase;color:#f2b8ad;font-weight:700;margin-bottom:10px}
+.eyebrow::before{content:"";width:24px;height:2px;background:#e67c6a}
+.hero h1{font-size:clamp(30px,5.2vw,52px);line-height:1.15;font-weight:800;letter-spacing:.01em}
+.hero h1 span{display:block;font-size:clamp(19px,2.8vw,30px);font-weight:600;color:#e3ddd3;margin-top:8px}
+.hero-sub{margin:15px 0 0;max-width:62ch;font-size:16px;line-height:1.78;color:rgba(245,243,238,.92)}
+
+/* 4-col Hero Stats Strip */
+.stats-bar{background:#182028;color:#d6dce2;border-top:1px solid rgba(255,255,255,.1)}
+.stats-in{max-width:1160px;margin:0 auto;padding:16px max(4vw,18px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 22px;font-size:14px}
+.stat-cell b{display:block;font-size:11.5px;letter-spacing:.1em;color:#f0a394;margin-bottom:3px;font-weight:700}
+.stat-cell span{display:block;line-height:1.5;color:#f2f0eb}
+
+/* Archival Ledger Accent Bar */
+.ledger-rule{height:5px;background:repeating-linear-gradient(90deg,#9c2f24 0,#9c2f24 38%,#24425c 38%,#24425c 74%,#8f6424 74%,#8f6424 100%)}
+
+/* Main Container */
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,18px)}
+
+/* Standalone Preface Block */
+.preface{margin:34px 0 0;padding:24px 26px;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:0 12px 12px 0;display:grid;grid-template-columns:172px minmax(0,1fr);gap:14px 28px;align-items:start}
+.preface-label{padding-top:3px}
+.preface-label h2{font-size:21px;line-height:1.35}
+.preface-stamp{display:inline-block;margin-top:10px;padding:3px 9px;border:1.5px solid var(--acc);border-radius:4px;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--acc)}
+.preface-body p{margin:0;font-size:16.2px;line-height:1.86;color:var(--ink)}
+.preface-body p+p{margin-top:.8em}
+
+/* 4-card Rarity / Highlight Matrix */
+.rarity{padding:36px 0 28px;border-bottom:1px solid var(--line)}
+.sec-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);font-weight:700;margin-bottom:6px}
+.rarity-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:18px}
+.rarity-head h2{font-size:clamp(22px,2.8vw,28px)}
+.rarity-head p{margin:0;color:var(--mute);font-size:14.5px}
+.rarity-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.r-card{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:10px;padding:16px 16px 15px;display:flex;flex-direction:column;gap:6px}
+.r-card.b{border-top-color:var(--navy)}
+.r-card.a{border-top-color:var(--amber)}
+.r-tag{font-size:11.5px;font-weight:700;color:var(--acc);letter-spacing:.06em}
+.r-card.b .r-tag{color:var(--navy)}
+.r-card.a .r-tag{color:var(--amber)}
+.r-card h3{font-size:16.5px;line-height:1.38}
+.r-card p{margin:0;font-size:13.8px;color:var(--mute);line-height:1.64}
+
+/* 2-Column Editorial Workspace */
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) 272px;gap:40px;padding:34px 0 20px;align-items:start}
+
+/* Left Main Column */
+.chapter{padding:0 0 42px;margin-bottom:38px;border-bottom:1px solid var(--line)}
+.chapter:last-of-type{border-bottom:0;margin-bottom:12px}
+.ch-head{margin-bottom:18px}
+.ch-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.ch-num{font-family:"Noto Serif TC",serif;font-weight:800;font-size:13px;background:var(--acc);color:#fff;padding:2px 10px;border-radius:4px;letter-spacing:.06em}
+.ch-num.b{background:var(--navy)}
+.ch-num.a{background:var(--amber)}
+.ch-time{font-size:13px;color:var(--mute);font-weight:500}
+.ch-zone{font-size:12px;color:var(--navy);background:var(--tint-b);padding:2px 9px;border-radius:999px;font-weight:700}
+.chapter h2{font-size:clamp(22px,2.9vw,30px);line-height:1.28}
+.chapter p{margin:.84em 0;font-size:16.2px}
+
+/* Callout Box */
+.callout{margin:20px 0;padding:16px 18px;background:var(--tint-r);border-left:4px solid var(--acc);border-radius:0 10px 10px 0;font-size:15.2px;line-height:1.76}
+.callout.b{background:var(--tint-b);border-left-color:var(--navy)}
+.callout.a{background:var(--tint-a);border-left-color:var(--amber)}
+.callout-title{display:block;font-family:"Noto Serif TC",serif;font-weight:800;font-size:15.5px;color:var(--acc);margin-bottom:5px}
+.callout.b .callout-title{color:var(--navy)}
+.callout.a .callout-title{color:var(--amber)}
+
+/* Custom Component 1: 5-Card Acquisition Playbook Grid */
+.playbook{margin:24px 0;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.pb-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px dashed var(--line)}
+.pb-head h3{font-size:17.5px}
+.pb-head span{font-size:12.5px;color:var(--mute);letter-spacing:.04em}
+.pb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+.pb-item{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 13px}
+.pb-item .pb-idx{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:var(--navy);padding:1px 7px;border-radius:4px;margin-bottom:6px}
+.pb-item h4{font-size:15px;margin-bottom:4px;color:var(--acc)}
+.pb-item p{margin:0;font-size:13.3px;line-height:1.58;color:var(--mute)}
+
+/* Custom Component 2: Property Transfer Ledger Table */
+.ledger-box{margin:24px 0;background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--navy);border-radius:10px;overflow:hidden}
+.ledger-head{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 12px}
+.ledger-head h3{font-size:17.5px}
+.ledger-head small{font-size:12.5px;color:var(--mute)}
+.ledger-scroll{overflow-x:auto}
+.ledger-tbl{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.ledger-tbl th{text-align:left;padding:10px 14px;background:var(--tint-b);color:var(--navy);font-weight:700;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.04em}
+.ledger-tbl td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.58}
+.ledger-tbl tr:last-child td{border-bottom:0}
+.ledger-tbl td b{color:var(--acc)}
+.ledger-tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:4px;background:var(--tint-r);color:var(--acc);font-weight:700}
+
+/* Custom Component 3: 4-Step Transfer Flow Strip */
+.flow-box{margin:24px 0;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
+.flow-box h3{font-size:17.5px;margin-bottom:14px}
+.flow-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.flow-step{position:relative;background:var(--bg);border:1px solid var(--line);border-top:3px solid var(--acc);border-radius:8px;padding:12px 13px}
+.flow-step.b{border-top-color:var(--navy)}
+.flow-step.a{border-top-color:var(--amber)}
+.flow-step small{display:block;font-size:11.5px;font-weight:700;color:var(--mute);letter-spacing:.06em;margin-bottom:4px}
+.flow-step b{display:block;font-family:"Noto Serif TC",serif;font-size:15px;color:var(--ink);margin-bottom:5px;line-height:1.35}
+.flow-step p{margin:0;font-size:13.2px;color:var(--mute);line-height:1.56}
+
+/* Figures & Photo Layouts */
+.fig{margin:22px 0}
+.fig button{all:unset;cursor:pointer;display:block;width:100%;border-radius:10px;overflow:hidden;background:var(--line);box-shadow:0 8px 22px rgba(0,0,0,.08)}
+.fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+.fig.portrait img{aspect-ratio:3/4;object-fit:cover}
+.fig button:hover img{transform:scale(1.024)}
+.fig figcaption{margin-top:8px;font-size:13.8px;line-height:1.62;color:var(--mute)}
+.fig figcaption b{color:var(--ink);font-weight:700}
+
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:22px 0;align-items:start}
+.duo .fig{margin:0}
+
+/* Right Sticky Rail */
+.rail{position:sticky;top:22px;display:grid;gap:16px}
+.rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 17px}
+.rail-title{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--acc);text-transform:uppercase;margin-bottom:11px;padding-bottom:7px;border-bottom:1px dashed var(--line)}
+.toc{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toc a{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink);font-size:13.8px;line-height:1.45;padding:4px 6px;border-radius:6px;transition:background .16s,color .16s}
+.toc a:hover,.toc a.on{background:var(--tint-r);color:var(--acc);font-weight:700}
+.toc a span{font-size:11.5px;color:var(--acc);font-weight:700;flex-shrink:0}
+
+.tl{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid var(--line);display:grid;gap:10px}
+.tl li{position:relative;font-size:13.2px;line-height:1.52;color:var(--mute)}
+.tl li::before{content:"";position:absolute;left:-19px;top:6px;width:8px;height:8px;border-radius:50%;background:var(--acc)}
+.tl b{display:block;color:var(--ink);font-size:12.5px;margin-bottom:1px}
+
+.dossier-list{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:13.4px;line-height:1.56}
+.dossier-list li b{display:block;color:var(--navy);font-size:12.5px}
+.dossier-list li span{color:var(--mute)}
+
+.cross-link{display:block;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:0 10px 10px 0;padding:12px 14px;font-size:13.2px;line-height:1.55;color:var(--mute);transition:transform .18s,border-color .18s}
+.cross-link:hover{transform:translateY(-2px);border-left-color:var(--acc)}
+.cross-link strong{display:block;color:var(--ink);font-size:14px;margin-bottom:3px}
+
+.tag-cloud{display:flex;flex-wrap:wrap;gap:6px}
+.tag-cloud span{font-size:12px;padding:3px 9px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--mute)}
+
+/* 4-Card Afterword */
+.afterword{padding:36px 0 46px;border-top:1px solid var(--line)}
+.afterword-head{margin-bottom:20px}
+.afterword-head h2{font-size:clamp(22px,2.8vw,28px);margin-bottom:6px}
+.afterword-head p{margin:0;color:var(--mute);font-size:15px}
+.af-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}
+.af-card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:18px 17px}
+.af-card h3{font-size:16.5px;line-height:1.38;margin-bottom:8px;color:var(--acc)}
+.af-card p{margin:0;font-size:14px;line-height:1.7;color:var(--mute)}
+
+/* Footer & Prev/Next Hub Navigation */
+footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;font-size:13.5px;color:var(--mute)}
+.yr-pn{max-width:1160px;margin:0 auto 44px;padding:18px max(4vw,18px) 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.yr-pn a{display:block;padding:14px 16px;background:var(--paper);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-size:14.5px;line-height:1.45;transition:border-color .16s,transform .16s}
+.yr-pn a:hover{border-color:var(--acc);transform:translateY(-1px)}
+.yr-pn a small{display:block;font-size:12px;color:var(--acc);font-weight:700;margin-bottom:4px}
+.yr-pn a.home{display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--navy);background:var(--tint-b);border-color:transparent}
+.yr-pn a.home:hover{border-color:var(--navy)}
+
+/* Lightbox */
+#lb{position:fixed;inset:0;z-index:100;background:rgba(10,13,16,.93);display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(4px)}
+#lb.on{display:flex}
+#lbImg{max-width:min(94vw,1220px);max-height:78vh;object-fit:contain;border-radius:6px;box-shadow:0 16px 48px rgba(0,0,0,.55)}
+#lb .bar{margin-top:14px;width:min(94vw,980px);display:flex;align-items:center;gap:12px;color:#edf0f2;font-size:14.5px}
+#lb .cap{flex:1;line-height:1.55}
+#lb .idx{color:#f0a394;font-weight:700;margin-left:6px;white-space:nowrap}
+#lb button{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);color:#fff;width:38px;height:38px;border-radius:999px;font-size:18px;cursor:pointer;flex-shrink:0;display:grid;place-items:center}
+#lb button:hover{background:var(--acc);border-color:var(--acc)}
+
+@media(max-width:980px){
+  .stats-in,.rarity-grid,.af-grid,.flow-steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .workspace{grid-template-columns:1fr;gap:28px}
+  .rail{position:static}
+}
+@media(max-width:720px){
+  .preface{grid-template-columns:1fr;padding:20px}
+  .duo,.stats-in,.rarity-grid,.af-grid,.flow-steps{grid-template-columns:1fr}
+}
+</style>
+<style>.yr-top{display:flex;align-items:center;gap:10px;padding:8px max(4vw,14px);background:#17262a;color:#e9efec;font:500 14px/1.4 "Noto Sans TC",system-ui,sans-serif;position:relative;z-index:8}.yr-top a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:36px}.yr-top a:hover{text-decoration:underline}.yr-top span{margin-left:auto;opacity:.7;white-space:nowrap}.yr-side{display:none}.yr-se{font:700 12.5px/1 "Noto Sans TC",sans-serif;color:#9fd8ca;padding:14px 12px 6px 18px;letter-spacing:.05em;position:sticky;top:var(--yr-hh,0px);z-index:2;background:#17262a;margin:0 -6px}.yr-side,.yr-dd ul{font:14.5px/1.45 "Noto Sans TC",system-ui,sans-serif}.yr-side ul,.yr-dd ul{list-style:none;margin:0;padding:0}.yr-side li a,.yr-dd li a{display:block;padding:9px 12px;border-radius:8px;color:#dfe7e4;text-decoration:none}.yr-side li a:hover,.yr-dd li a:hover{background:rgba(255,255,255,.08)}.yr-side li a[aria-current],.yr-dd li a[aria-current]{background:#2c6e63;color:#fff}.yr-side small,.yr-dd small{display:block;font-size:12.5px;opacity:.7}.yr-head{position:sticky;top:0;z-index:3;background:#17262a;padding:18px 12px 6px;margin:0 -12px;border-bottom:1px solid rgba(255,255,255,.08)}@media(min-width:1180px){.yr-side{display:block;position:fixed;left:0;top:0;bottom:0;width:260px;z-index:6;overflow-y:auto;background:#17262a;color:#e9efec;padding:0 12px 30px}.yr-side .yr-home{display:block;color:#fff;text-decoration:none;font:800 19px/1.3 "Noto Serif TC",serif;padding:4px 12px 2px}.yr-side .yr-home:hover{text-decoration:underline}.yr-side p{margin:4px 12px 8px;font-size:13px;opacity:.65}body{margin-left:260px!important}.yr-top{display:none!important}}.yr-dd{position:static}.yr-dd summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid rgba(255,255,255,.3);border-radius:999px;white-space:nowrap}.yr-dd summary::-webkit-details-marker{display:none}.yr-dd ul{position:absolute;left:max(4vw,14px);top:calc(100% - 2px);z-index:30;width:min(320px,calc(100vw - 28px));max-height:70vh;overflow-y:auto;background:#17262a;border-radius:10px;padding:6px;box-shadow:0 12px 30px rgba(0,0,0,.35)}.yr-dd .yr-se{top:-6px}.yr-pn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:1040px;margin:10px auto 40px;padding:0 max(4vw,14px);font:15px/1.5 "Noto Sans TC",system-ui,sans-serif}.yr-pn a{display:block;padding:14px 16px;border:1px solid rgba(127,127,127,.35);border-radius:10px;color:inherit;text-decoration:none}.yr-pn a:hover{border-color:#2c6e63}.yr-pn small{display:block;opacity:.65;font-size:13px}.yr-pn .nx{text-align:right}.yr-pn .home{text-align:center;grid-column:1/-1}@media(max-width:600px){.yr-pn{grid-template-columns:minmax(0,1fr)}.yr-pn .nx{text-align:left}}</style></head>
+<body id="top"><aside class="yr-side" aria-label="全部走讀"><div class="yr-head"><a class="yr-home" href="../../index.html">‹ 遠任的走讀筆記</a><p>全部走讀・115 場</p></div><ul><li class="yr-se">2026 年 12 月（8）</li><li><a href="../dangchan1226/index.html" aria-current="page"><small>2026/12/26</small>城中帳本與最後一次見面：臺北不當黨產探究小旅行</a></li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 年 11 月（2）</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li class="yr-se">2026 年 10 月（5）</li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li class="yr-se">2026 年 9 月（11）</li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 年 8 月（1）</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li class="yr-se">2026 年 7 月（2）</li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li class="yr-se">2026 年 6 月（1）</li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 年 5 月（1）</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li class="yr-se">2026 年 4 月（1）</li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li class="yr-se">2026 年 3 月（2）</li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2026 年 1 月（5）</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li class="yr-se">2025 年 12 月（6）</li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 年 11 月（13）</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li class="yr-se">2025 年 10 月（5）</li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li class="yr-se">2025 年 9 月（7）</li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 年 5 月（2）</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li class="yr-se">2025 年 4 月（2）</li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2025 年 2 月（2）</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li class="yr-se">2025 年 1 月（2）</li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li class="yr-se">2024 年 12 月（1）</li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 年 11 月（18）</li><li><a href="../nmh1130/index.html"><small>2024/11/30</small>打開史博館四樓秘境陽台：聽見博物館再造的雙重辯證</a></li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../shuiyuan1128/index.html"><small>2024/11/28</small>水源校區的多重宇宙：千年史前層與深夜草皮踏查</a></li><li><a href="../highway1123/index.html"><small>2024/11/23</small>把城市搬進巴士大客廳：從公路原點、南港方舟到修復前的菊元百貨</a></li><li><a href="../neijiang1122/index.html"><small>2024/11/22</small>內江街的六十種夜色：走讀萬華老屋新生與青山王藝閣</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 10 月（4）</li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 9 月（1）</li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 年 8 月（1）</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li class="yr-se">2024 年 6 月（1）</li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 年 5 月（3）</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li class="yr-se">2024 年 4 月（3）</li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li class="yr-se">2024 年 3 月（1）</li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2024 年 2 月（2）</li><li><a href="../highway0224/index.html"><small>2024/02/24</small>從台 9 線客隨運轉到 24 小時話務中心：元宵首場打開交通部公路局</a></li><li><a href="../changck0222/index.html"><small>2024/02/22</small>現代之眼：張肇康建築展，在新莊文化部遇見臺灣現代建築的理想與妥協</a></li><li class="yr-se">2024 年 1 月（1）</li><li><a href="../banqiao0109/index.html"><small>2024/01/09</small>選前四日的枋橋雙城：從府中廣場、鐵皮競總走到古城護城河</a></li><li class="yr-se">2023 年 9 月（1）</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></aside><script>{const h=document.querySelector(".yr-head"),a=document.querySelector(".yr-side");const f=()=>{if(h&&a)a.style.setProperty("--yr-hh",h.offsetHeight+"px")};f();addEventListener("resize",f);try{a.querySelector("[aria-current]").scrollIntoView({block:"center"})}catch(e){}}</script><div class="yr-top"><a href="../../index.html">‹ 遠任的走讀筆記</a><details class="yr-dd"><summary>全部走讀 ▾</summary><ul><li class="yr-se">2026 年 12 月（8）</li><li><a href="../dangchan1226/index.html" aria-current="page"><small>2026/12/26</small>城中帳本與最後一次見面：臺北不當黨產探究小旅行</a></li><li><a href="../hdg1219/index.html"><small>2026/12/19</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a></li><li><a href="../ccc1215/index.html"><small>2026/12/15</small>在作品還沒變成作品的地方：豪華朗機工工作室與好奇球之旅</a></li><li><a href="../urayama1215/index.html"><small>2026/12/15</small>往上十一層：科教館裏山SKY 與屋頂空橋</a></li><li><a href="../fushengtang/index.html"><small>2026/12/05</small>產房裡的摩登：走進福生堂，聽大稻埕第一位婦科女醫師的故事</a></li><li><a href="../scent1205/index.html"><small>2026/12/05</small>老屋芡芳、越釀越香：松菸炊事場老屋調香工作坊</a></li><li><a href="../love1205/index.html"><small>2026/12/05</small>愛與自由的倡議現場：走讀臺灣婚姻平權的歷史足跡</a></li><li><a href="../openhouse1203/index.html"><small>2026/12/03</small>跨越街區的城市再生：從舊城活化到國門想像</a></li><li class="yr-se">2026 年 11 月（2）</li><li><a href="../catholic/index.html"><small>2026/11/22</small>踏查天主教臺灣北部之路</a></li><li><a href="../beimen/index.html"><small>2026/11/14</small>北門城中的商街歲月</a></li><li class="yr-se">2026 年 10 月（5）</li><li><a href="../lin/index.html"><small>2026/10/13</small>板橋雅韻：林家花園的園林逸趣</a></li><li><a href="../chanchu/index.html"><small>2026/10/09</small>蟾蜍山・煥民新村</a></li><li><a href="../haishan/index.html"><small>2026/10/03</small>2026 大海山走路節先遣踏查：從枋橋社後到浮洲的水陸現場</a></li><li><a href="../luminous/index.html"><small>2026/10/02</small>松菸夜光花園：跟隨 AMOWX 與松鴨桑，用雙腳閱讀松菸夜間光影設計</a></li><li><a href="../adachi/index.html"><small>2026/10/02</small>足立仁與他的南方家屋</a></li><li class="yr-se">2026 年 9 月（11）</li><li><a href="../zhongyuan/index.html"><small>2026/09/27</small>神在其中，味蕾交會：中原文創園區《匯流城市・文化共生》走讀</a></li><li><a href="../kala/index.html"><small>2026/09/26</small>南萬華散步：南城再現，加蚋好味</a></li><li><a href="../ztd/index.html"><small>2026/09/23</small>忠孝東路走九遍：東區的時代變奏曲</a></li><li><a href="../keelung/index.html"><small>2026/09/20</small>港灣即城市：國門廣場周邊散步</a></li><li><a href="../taian/index.html"><small>2026/09/20</small>老樹下的海軍記憶：走進泰安街海軍將官官舍，看百年古蹟化身實驗共學校園</a></li><li><a href="../caoshan/index.html"><small>2026/09/20</small>草山御道與朝聖之途</a></li><li><a href="../monga/index.html"><small>2026/09/19</small>艋舺的修復進行式</a></li><li><a href="../eastmall/index.html"><small>2026/09/10</small>東區巷弄淘寶</a></li><li><a href="../shiji/index.html"><small>2026/09/05</small>城外信仰行：從西本願寺走到小南門</a></li><li><a href="../power/index.html"><small>2026/09/05</small>走進臺灣用電百年</a></li><li><a href="../lifayuan/index.html"><small>2026/09/01</small>走進立法院：從紅磚女學校到臺灣公路原點</a></li><li class="yr-se">2026 年 8 月（1）</li><li><a href="../zhongshan/index.html"><small>2026/08/25</small>漫步中山橋，聽故事，想未來</a></li><li class="yr-se">2026 年 7 月（2）</li><li><a href="../danjiang/index.html"><small>2026/07/08</small>淡江大橋工程美學特展</a></li><li><a href="../pts/index.html"><small>2026/07/05</small>走進公視幕後定時導覽</a></li><li class="yr-se">2026 年 6 月（1）</li><li><a href="../liugong/index.html"><small>2026/06/05</small>瑠公綠廊：一場大雨裡的東區水路翻身記</a></li><li class="yr-se">2026 年 5 月（1）</li><li><a href="../budai/index.html"><small>2026/05/20</small>走讀布袋戲街：大稻埕的戲曲底蘊</a></li><li class="yr-se">2026 年 4 月（1）</li><li><a href="../tamsui/index.html"><small>2026/04/11</small>淡水女路：女力綻放 Her Story</a></li><li class="yr-se">2026 年 3 月（2）</li><li><a href="../indo/index.html"><small>2026/03/14</small>Little Indonesia！台北小印尼</a></li><li><a href="../tnua/index.html"><small>2026/03/01</small>打開北藝：21 世紀的劇場</a></li><li class="yr-se">2026 年 1 月（5）</li><li><a href="../honglou/index.html"><small>2026/01/30</small>西門紅樓定時導覽</a></li><li><a href="../dadaotea/index.html"><small>2026/01/25</small>茶香與紅磚的時光漫步：淡水河流域大稻埕走讀</a></li><li><a href="../sifang/index.html"><small>2026/01/17</small>天水路上的時代治癒所：四方醫院現地導覽</a></li><li><a href="../sifen/index.html"><small>2026/01/07</small>四分溪畔的空間故事</a></li><li><a href="../haoshi/index.html"><small>2026/01/06</small>好事度量・機電導覽</a></li><li class="yr-se">2025 年 12 月（6）</li><li><a href="../qinghe/index.html"><small>2025/12/24</small>青禾蘊：劉青和故居老屋導覽</a></li><li><a href="../freedom/index.html"><small>2025/12/18</small>走進自由之家：嚴家淦 120 冥誕紀念展</a></li><li><a href="../humanities/index.html"><small>2025/12/13</small>人文大道與早期經典建築</a></li><li><a href="../minzu/index.html"><small>2025/12/05</small>一只生活的容器：漢寶德的民族所</a></li><li><a href="../nightride/index.html"><small>2025/12/03</small>城南夜騎探奇</a></li><li><a href="../suyuan/index.html"><small>2025/12/02</small>溯源前行：跟著策展人看中研院</a></li><li class="yr-se">2025 年 11 月（13）</li><li><a href="../dome/index.html"><small>2025/11/26</small>臺北大巨蛋專屬導覽</a></li><li><a href="../wangdh/index.html"><small>2025/11/25</small>王大閎與中研院</a></li><li><a href="../tileglass/index.html"><small>2025/11/22</small>土火與微光的垂直串門：爿爿花手工瓷磚 × 真真鑲嵌玻璃研究所</a></li><li><a href="../hospital/index.html"><small>2025/11/20</small>醫院街的仕紳之路</a></li><li><a href="../renwen/index.html"><small>2025/11/18</small>四分溪畔與人文大道</a></li><li><a href="../caoshanold/index.html"><small>2025/11/16</small>老屋中的草山記憶</a></li><li><a href="../guanyin/index.html"><small>2025/11/13</small>觀音山蓄水池・地下水宮殿</a></li><li><a href="../water/index.html"><small>2025/11/12</small>自來水博物館</a></li><li><a href="../ntnuart/index.html"><small>2025/11/12</small>師大美術館：巷弄中的異形建築</a></li><li><a href="../taijingnong/index.html"><small>2025/11/11</small>臺靜農故居定點導覽</a></li><li><a href="../cosmic/index.html"><small>2025/11/05</small>宇宙寫生：同一檔展覽，不一樣的體驗</a></li><li><a href="../yejintu/index.html"><small>2025/11/02</small>從鳳梨酸到蜜糖甜：葉金塗與罐頭產業</a></li><li><a href="../yangming/index.html"><small>2025/11/01</small>尋找修澤蘭：陽明高中</a></li><li class="yr-se">2025 年 10 月（5）</li><li><a href="../huozi/index.html"><small>2025/10/25</small>鐵道與活版印刷的百年物語</a></li><li><a href="../fuyou1025/index.html"><small>2025/10/25</small>孚佑百年・大稻埕文化走讀史蹟導覽</a></li><li><a href="../taoyuan/index.html"><small>2025/10/16</small>桃園車站遺跡大解密</a></li><li><a href="../shenkeng/index.html"><small>2025/10/03</small>豆香・數位解鎖壯遊：從深坑廳渡船頭、1792 茶園到鹽滷手工豆腐</a></li><li><a href="../jingtong/index.html"><small>2025/10/03</small>礦光・數位解鎖壯遊：從石底大斜坑到《礦男的媳婦》的菁桐時光</a></li><li class="yr-se">2025 年 9 月（7）</li><li><a href="../song/index.html"><small>2025/09/26</small>「唱 我們的歌」流行音樂故事展</a></li><li><a href="../liuran/index.html"><small>2025/09/22</small>新竹六燃石油產業文化路徑</a></li><li><a href="../jingmei/index.html"><small>2025/09/20</small>尋找修澤蘭：景美女中</a></li><li><a href="../mackay/index.html"><small>2025/09/19</small>馬偕興學之文化路徑：從真理街學寮到淡水長老教會</a></li><li><a href="../rongding/index.html"><small>2025/09/14</small>老城建築：榮町衡陽路</a></li><li><a href="../liuguan/index.html"><small>2025/09/13</small>店屋古厝：六館街尾洋式店屋</a></li><li><a href="../huayuan/index.html"><small>2025/09/06</small>花園新城走讀</a></li><li class="yr-se">2025 年 5 月（2）</li><li><a href="../shuiyuan/index.html"><small>2025/05/09</small>水源寶藏・好戲上場</a></li><li><a href="../fuyou/index.html"><small>2025/05/04</small>孚佑百年・大稻埕仙公廟走讀</a></li><li class="yr-se">2025 年 4 月（2）</li><li><a href="../guangci/index.html"><small>2025/04/12</small>廣慈社宅的前世今生</a></li><li><a href="../dashen/index.html"><small>2025/04/12</small>大神百貨・城中走讀</a></li><li class="yr-se">2025 年 2 月（2）</li><li><a href="../ntuwang/index.html"><small>2025/02/22</small>最後的貴族：王大閎與臺大校園建築（場次四）</a></li><li><a href="../hanbaode/index.html"><small>2025/02/21</small>形色質美：漢寶德的建築特展策展人導覽</a></li><li class="yr-se">2025 年 1 月（2）</li><li><a href="../ntuwang0111/index.html"><small>2025/01/11</small>最後的貴族：王大閎與臺大校園建築（場次一）</a></li><li><a href="../gongxue/index.html"><small>2025/01/11</small>椰林大道的轉向：由臺北帝大校園發展談工學博物館</a></li><li class="yr-se">2024 年 12 月（1）</li><li><a href="../wanhuafilm/index.html"><small>2024/12/28</small>從《影視場景》拼湊萬華街景（青年組）</a></li><li class="yr-se">2024 年 11 月（18）</li><li><a href="../nmh1130/index.html"><small>2024/11/30</small>打開史博館四樓秘境陽台：聽見博物館再造的雙重辯證</a></li><li><a href="../metamotion/index.html"><small>2024/11/29</small>無用之用：從松菸展場走進遠雄工地再生現場</a></li><li><a href="../backto1920/index.html"><small>2024/11/29</small>回到 1920：臺北最華美宮殿 × 醫學知識殿堂</a></li><li><a href="../shuiyuan1128/index.html"><small>2024/11/28</small>水源校區的多重宇宙：千年史前層與深夜草皮踏查</a></li><li><a href="../highway1123/index.html"><small>2024/11/23</small>把城市搬進巴士大客廳：從公路原點、南港方舟到修復前的菊元百貨</a></li><li><a href="../neijiang1122/index.html"><small>2024/11/22</small>內江街的六十種夜色：走讀萬華老屋新生與青山王藝閣</a></li><li><a href="../gongxue1121/index.html"><small>2024/11/21</small>與 M.E. 同行：走進開幕首週的臺大工學博物館與 1943 機械舊館</a></li><li><a href="../ntufarm1121/index.html"><small>2024/11/21</small>在兩百億黃金地段戴斗笠種菜：走進百年臺大農場園藝分場工作坊</a></li><li><a href="../regent1117/index.html"><small>2024/11/17</small>55 公尺光雕與不願變黑的窗景：打開台北晶華酒店三樓宴會廳</a></li><li><a href="../wholearchitects/index.html"><small>2024/11/17</small>百年街屋裡的建築醫生：走進迪化街十禾建築師事務所</a></li><li><a href="../xinxinmarket/index.html"><small>2024/11/17</small>走進林森北路五十年垂直迷宮：臺北市新興市場與公宅</a></li><li><a href="../songyanroof/index.html"><small>2024/11/16</small>雨夜登上松菸屋頂：從護廠河水文到戰後舊電梯的垂直追查</a></li><li><a href="../nanjichang/index.html"><small>2024/11/16</small>從飛天旋轉樓梯到公辦都更首例：走進南機場整宅駐地工作站</a></li><li><a href="../bethany/index.html"><small>2024/11/09</small>伯大尼來樓：在城市角落點亮一盞「家」的燈塔</a></li><li><a href="../bangka/index.html"><small>2024/11/08</small>走讀艋舺信仰、美食與街區故事</a></li><li><a href="../mengzang/index.html"><small>2024/11/07</small>蒙藏文化大揭密 × 臺北清真寺</a></li><li><a href="../weichang/index.html"><small>2024/11/04</small>教師監獄？揭開台大闈場秘辛</a></li><li><a href="../dangchan/index.html"><small>2024/11/02</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 10 月（4）</li><li><a href="../shuishui/index.html"><small>2024/10/28</small>萬華板橋雙北兩市水水家園走讀</a></li><li><a href="../meiwufu/index.html"><small>2024/10/28</small>中山學：九條通梅屋敷走讀</a></li><li><a href="../dangchan1026/index.html"><small>2024/10/26</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li><a href="../dangchan1006/index.html"><small>2024/10/06</small>走讀國家寶藏：台北城中區的黨產謎團</a></li><li class="yr-se">2024 年 9 月（1）</li><li><a href="../miaoyu/index.html"><small>2024/09/07</small>百年廟宇巡禮：騎單車串起艋舺與大稻埕</a></li><li class="yr-se">2024 年 8 月（1）</li><li><a href="../zoo/index.html"><small>2024/08/31</small>動物園的指標系統：臺北設計獎作品走讀</a></li><li class="yr-se">2024 年 6 月（1）</li><li><a href="../luzhou/index.html"><small>2024/06/01</small>蘆洲故事島：從李宅走到保和宮</a></li><li class="yr-se">2024 年 5 月（3）</li><li><a href="../modern0509/index.html"><small>2024/05/09</small>生活自由，建築才會自由：北美館《摩登生活：臺灣建築 1949–1983》</a></li><li><a href="../xindian/index.html"><small>2024/05/04</small>巡遊新店時代聚落：從 1779 土地公走進高樓與神祕眷村</a></li><li><a href="../xinsheng/index.html"><small>2024/05/01</small>打開新生流域：給未來「新生」的一封信</a></li><li class="yr-se">2024 年 4 月（3）</li><li><a href="../xichang/index.html"><small>2024/04/30</small>西昌街走讀：從艋舺的中心點說起</a></li><li><a href="../tiaotong/index.html"><small>2024/04/29</small>三板橋大正町條通走讀</a></li><li><a href="../anken/index.html"><small>2024/04/24</small>安坑輕軌春日行：雨中從十四張走進老安坑</a></li><li class="yr-se">2024 年 3 月（1）</li><li><a href="../guishan/index.html"><small>2024/03/09</small>紅土台地上的時間摺頁：龜山坪頂走讀紀行</a></li><li class="yr-se">2024 年 2 月（2）</li><li><a href="../highway0224/index.html"><small>2024/02/24</small>從台 9 線客隨運轉到 24 小時話務中心：元宵首場打開交通部公路局</a></li><li><a href="../changck0222/index.html"><small>2024/02/22</small>現代之眼：張肇康建築展，在新莊文化部遇見臺灣現代建築的理想與妥協</a></li><li class="yr-se">2024 年 1 月（1）</li><li><a href="../banqiao0109/index.html"><small>2024/01/09</small>選前四日的枋橋雙城：從府中廣場、鐵皮競總走到古城護城河</a></li><li class="yr-se">2023 年 9 月（1）</li><li><a href="../xinmin0922/index.html"><small>2023/09/22</small>打開變電所：從萬華屋外鐵架，潛入板橋新民地下三樓心臟</a></li></ul></details><span>2026/12/26</span></div>
+
+<!-- Full-bleed Hero -->
+<header class="hero">
+  <img class="hero-bg" src="img/160401.jpg" alt="冬日暮色下的臺北二二八紀念館（原臺北放送局），暖黃燈光映照廣場">
+  <div class="hero-tools">
+    <button type="button" class="hero-btn" id="heroZoom" aria-label="放大封面照片">放大檢視</button>
+    <button type="button" class="hero-btn" id="themeBtn" aria-label="切換亮暗色模式">亮／暗色</button>
+  </div>
+  <div class="hero-in">
+    <div class="eyebrow">2026/12/26・不當黨產處理委員會 × 島內散步</div>
+    <h1>城中帳本與最後一次見面<span>臺北不當黨產探究小旅行</span></h1>
+    <p class="hero-sub">從善導寺站出發，沿忠孝東路、逸仙公園與館前路走進二二八和平公園，翻開臺北城中七處日常建築背後的黨產流轉帳本，也聽見一場預算解凍後限時搶辦的幕後真心話。</p>
+  </div>
+</header>
+
+<!-- 4-col Stats Strip -->
+<section class="stats-bar" aria-label="活動基本資訊">
+  <div class="stats-in">
+    <div class="stat-cell"><b>時間與場次</b><span>2026/12/26（六）14:00–16:08</span></div>
+    <div class="stat-cell"><b>路線與里程</b><span>善導寺站 4 號出口 → 臺北二二八紀念館（約 2 公里）</span></div>
+    <div class="stat-cell"><b>合作專案</b><span>不當黨產處理委員會 × 島內散步（免費報名）</span></div>
+    <div class="stat-cell"><b>現場規模</b><span>25 人滿團・6 大站點・24 張現場照片</span></div>
+  </div>
+</section>
+<div class="ledger-rule" aria-hidden="true"></div>
+
+<div class="wrap">
+
+  <!-- Standalone Preface -->
+  <section class="preface" aria-label="前言與參與心得">
+    <div class="preface-label">
+      <div class="sec-kicker">PREFACE · 前言</div>
+      <h2>一場冷風裡的心得與落差</h2>
+      <span class="preface-stamp">誠實現場筆記</span>
+    </div>
+    <div class="preface-body">
+      <p>開門見山說句實話：我其實很不喜歡「罰站在同一個定點」的走讀。如果要長篇大論鋪陳法規與歷史背景，為什麼不好好製作簡報，先在室內辦一段破題講座呢？回想 <b>2024 年參加的幾場不當黨產走讀</b>（無論是咖啡館或友善餐廳開場），主辦單位都是先在室內坐下來講清脈絡再出發，節奏舒服許多。這天午後在善導寺站四號出口外，我們整整站了將近 <b>40 分鐘</b>，而且真正講到近在咫尺的婦聯會美齡樓其實沒幾句。</p>
+      <p>其實月初 <b>12/5 參加同一位導覽老師的走讀</b>時，就曾感受到類似的風格。老師手上那疊厚厚的補充資料，某種程度上更像是他的逐字稿；本次涉及敏感的黨產與轉型正義議題，需要字字斟酌、謹慎以對完全可以理解，但許多段落幾乎就是把紙上文句直接唸出來。聽到後面我甚至有點佩服：要是換成我當導覽員，恐怕很難像他一樣，不太顧及後方團員的眼神，邊走邊盯著細密文字一路唸完。至於少數舉起來給大家看的補充資料，過半竟然直接是「整頁文章」，在戶外實在很難抓到重點，其實口述即可；而多數歷史照片仍是<b>黑白影印</b>，以現在的條件而言，彩色列印應該沒有那麼困難。</p>
+      <p>儘管如此，這趟兩小時的城中步行依然留給我極深的震撼。一方面是沿途一棟棟再熟悉不過的商辦與古蹟，揭開產權帳本後簡直荒謬到令人瞠目結舌；另一方面，則是在終點站臺北二二八紀念館前，黨產會同仁突然接過麥克風，笑中帶淚說出這場活動為何會在歲末最後一週倉促成行的幕後真相，那一刻徹底把這趟冷風裡的走讀拉回最有溫度的現場。</p>
+    </div>
+  </section>
+
+  <!-- 4-Card Rarity / Unique Strip -->
+  <section class="rarity" aria-label="現場限定亮點">
+    <div class="sec-kicker">FIELD EXCLUSIVES · 參加才知道的現場故事</div>
+    <div class="rarity-head">
+      <h2>四個只有走進現場才聽見的獨家時刻</h2>
+      <p>扣除網路上查得到的公文條文，這些稍縱即逝的細節才是 12/26 午後最真實的切片。</p>
+    </div>
+    <div class="rarity-grid">
+      <article class="r-card">
+        <span class="r-tag">01 · 十日救火限定</span>
+        <h3>預算刪剩 13 萬，12 月初解凍緊急成團</h3>
+        <p>黨產會同仁在終點坦言，今年預算一度被砍到連水電費都付不出來，12 月初才剛解凍，扣除假日僅剩約十個工作天完成公文、找島內散步「救火」辦完僅此三場的小旅行並核銷。</p>
+      </article>
+      <article class="r-card b">
+        <span class="r-tag">02 · 最後一次的心情</span>
+        <h3>任務型機關的告別感與臺灣迴紋針</h3>
+        <p>身為任務性組織，面對未來預算與政局的不確定性，同仁說「我們把每次跟大家見面，都當成是最後一次」，不只發送文宣禮包與耳機，歸還導覽機還加贈臺灣造型迴紋針。</p>
+      </article>
+      <article class="r-card a">
+        <span class="r-tag">03 · 公部門流量密碼</span>
+        <h3>三刷白色恐怖漫畫《歷史的快門》</h3>
+        <p>黨產會籌備多年、2026 年 11 月出版的圖像小說《歷史的快門》，大膽融入 BL 與 GL 敘事，把沉重的白色恐怖推上三刷，現場更直接抽出兩本送給開口分享心得的學員。</p>
+      </article>
+      <article class="r-card">
+        <span class="r-tag">04 · 城市高空視角</span>
+        <h3>走上忠孝西路天橋，俯瞰城內軸線</h3>
+        <p>從華山町一路走進昔日臺北城內，隊伍特別踏上平時少有機會停留的忠孝西路人行天橋，一邊望向清代考棚舊址施工中的新地標，一邊遙指北門方向釐清城牆邊界。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 2-Column Editorial Workspace -->
+  <div class="workspace">
+    <main>
+
+      <!-- Chapter 1 -->
+      <section class="chapter" id="ch1">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num">01</span>
+            <span class="ch-time">14:00 – 14:40</span>
+            <span class="ch-zone">捷運善導寺站 4 號出口</span>
+          </div>
+          <h2>四十分鐘的站前破題：政黨申報帳本與不當取得五式</h2>
+        </div>
+
+        <p>下午兩點，我們在捷運善導寺站 4 號出口外的騎樓戴上耳機集合。這裡昔日屬於臺北城牆外的<b>華山町</b>，往西跨過中山南路便進入從清代、日本時代到戰後始終以官署與商業為核心的臺北城中區。因為開發得早、公家機關密布，每次政權更迭，建物與土地的產權便跟著重新洗牌，也埋下戰後一連串不當黨產的伏筆。</p>
+
+        <p>破題先從最直觀的數字切入：政黨本就可以合法擁有財產，例如透過政治獻金或募款籌資。翻開 <b>2025 年政黨財產申報資料</b>，民進黨的流動與固定資產合計約 <b>4 億多元</b>；而國民黨申報資產高達 <b>245 億多元</b>，其中約 <b>240 億元</b>經黨產會調查認定為不得任意處分的凍結資產，扣除之後其實也落在 4 至 5 億元之間。追查不當黨產的根本目的，正是讓所有政黨回到公平起點，靠理念與政策爭取選民，而不是靠威權時期累積的龐大不公平資源。</p>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/140848.jpg" data-cap="下午兩點初，學員聚集在善導寺站 4 號出口外騎樓聽取開場導覽，這段定點講解一口氣持續了將近四十分鐘。">
+            <img src="img/140848.jpg" alt="善導寺站4號出口外聚集聽導覽的學員" loading="lazy">
+          </button>
+          <figcaption><b>善導寺站四號出口外</b>：25 位學員戴上無線導覽耳機站在冬日騎樓裡，從訓政時期、動員戡亂到 2016 年黨產條例一路聽完完整前導。</figcaption>
+        </figure>
+
+        <p>為何過去的爭議幾乎都指向單一政黨？時間拉回 <b>1947 年 12 月 25 日行憲</b>前後：訓政時期本就由國民黨以黨領政，行憲不到一年又頒布《動員戡亂時期臨時條款》與全國戒嚴令，加上長期未改選的萬年國民大會與黨禁限制，總統同時身兼黨主席，<b>黨務與政務徹底混為一談</b>，沒有任何制衡力量，才造就日後「國庫通黨庫」的制度溫床。</p>
+
+        <!-- Custom Component 1: 5-Card Acquisition Playbook -->
+        <div class="playbook">
+          <div class="pb-head">
+            <h3>不當黨產取得五式解碼</h3>
+            <span>接下來沿途反覆出現的五種經典手法</span>
+          </div>
+          <div class="pb-grid">
+            <div class="pb-item">
+              <span class="pb-idx">手法 01</span>
+              <h4>轉帳撥用</h4>
+              <p>戰後接收日產列為國有特種房地，由國防最高委員會批示移轉黨部使用，日後卻直接登記為黨有。</p>
+            </div>
+            <div class="pb-item">
+              <span class="pb-idx">手法 02</span>
+              <h4>無償借用與撥付</h4>
+              <p>無須支付租金或地價即可長期進駐國防部或省市公產，甚至由公部門編列預算補助買地。</p>
+            </div>
+            <div class="pb-item">
+              <span class="pb-idx">手法 03</span>
+              <h4>低價讓售</h4>
+              <p>避開公開價高者得的「標售」，改採具資格限制與優惠條件的「讓售」，以低於市價或公告現值購得。</p>
+            </div>
+            <div class="pb-item">
+              <span class="pb-idx">手法 04</span>
+              <h4>先佔後租再優先承購</h4>
+              <p>先無約佔用或租約到期拒不歸還，待補簽租約取得「合法承租人」身分，立刻行使優先承購權。</p>
+            </div>
+            <div class="pb-item">
+              <span class="pb-idx">手法 05</span>
+              <h4>黨營事業轉手洗白</h4>
+              <p>先賣給光華、華夏等黨營投資公司，短時間內再高價轉售民間建商或企業，抹去政黨買賣痕跡。</p>
+            </div>
+          </div>
+        </div>
+
+        <p>在出口站到將近兩點四十分，這段長達四十多分鐘的定點講解其實最考驗專注力。除了少數圖表之外，舉起來展示的講義多半是<b>黑白影印的整頁公文與文章</b>，站在人群後排幾乎看不清字跡；而真正與善導寺站周邊直接相關的婦聯會建築，反倒是在最後幾分鐘才匆匆帶過。若能比照前兩年先找間室內空間用簡報說清制度背景，再輕裝上路看建築，體驗一定會流暢許多。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/141815.jpg" data-cap="導覽員高舉黑白影印的婦女工作會組織架構表，說明婦工會與婦聯會同樣由宋美齡領導，分別負責地方黨務組織與軍眷社福。">
+              <img src="img/141815.jpg" alt="舉起黑白影印的婦工會組織圖表" loading="lazy">
+            </button>
+            <figcaption><b>組織架構講義</b>：釐清屬黨中央體系的「婦工會」與對外稱民間團體的「婦聯會」，兩者皆由宋美齡領軍。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/142552.jpg" data-cap="現場展示的補充資料多為密密麻麻的黑白公文與全文影本，在戶外站立閱讀時較難快速抓到重點。">
+              <img src="img/142552.jpg" alt="密密麻麻的黑白公文講義特寫" loading="lazy">
+            </button>
+            <figcaption><b>黑白公文影本</b>：在冷風裡仰頭看整頁細密文字確實吃力，口頭提煉重點搭配彩色圖表會更有感。</figcaption>
+          </figure>
+        </div>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/143330.jpg" data-cap="1958 至 1989 年間強制隨進出口結匯徵收的「生產事業進口結匯附勸捐款」收據影本，亦即俗稱的勞軍捐。">
+            <img src="img/143330.jpg" alt="勞軍捐收據黑白影印件" loading="lazy">
+          </button>
+          <figcaption><b>「自願」卻不能不繳的勞軍捐</b>：1958 至 1989 年間，進出口商每結匯 1 美元就得額外捐出臺幣 5 角（後漸降至 3 角、2 角），若公會不決議通過就無法結匯；這筆本應入國庫的巨款由婦聯會分得三分之二、軍友社分得三分之一，支撐起眷村、華興小學、振興醫院與華視草創資金，卻也造就「借國家資源做人情」的不公。</figcaption>
+        </figure>
+      </section>
+
+      <!-- Chapter 2 -->
+      <section class="chapter" id="ch2">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num b">02</span>
+            <span class="ch-time">14:42 – 14:55</span>
+            <span class="ch-zone">林森南路・忠孝東路一段</span>
+          </div>
+          <h2>美齡樓、長頸鹿大樓與喜來登旁：忠孝東路的產權大挪移</h2>
+        </div>
+
+        <p>終於邁開腳步轉進林森南路與青島東路一帶，眼前高掛巨幅紅布條「堅守原則 歲寒不變」的建築，正是<b>婦聯會美齡樓</b>。這塊土地原屬國防部裝甲司令部營地，1956 年婦工會為了籌設「婦女之家」看上這裡，喊價打七折又遲遲未購地。拖到 1968 年，政府核定讓售地價 <b>505 萬元</b>，外加補繳八年無約使用損失費約 <b>38 萬元</b>（合計約 544 萬）。令人拍案叫絕的是，國防部竟從「營產處理價款」編列 <b>550 萬元</b>補助婦工會來買國防部自己的地，原公文載明「實支實銷、餘款繳回」，但送到時任國防部長<b>蔣經國</b>桌上時，他親批「<b>餘款不必繳回</b>」，等於免費送地還倒貼五萬多元。</p>
+
+        <p>故事還沒完。這塊土地登記到國民黨名下後，1999 年國民黨以 <b>6 億元</b>賣給婦聯社會福利基金會，而基金會買地的錢，正是婦聯會從前述「勞軍捐」捐贈而來，連同後續取得土地所有權合計捐出逾 10 億元，並於 2005 年新建如今的美齡樓。直到 <b>2021 年</b>這筆產權才收歸國有，積欠的使用補償金（每月百萬級距）至今仍在追討與責任歸屬的拉鋸之中。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/144348.jpg" data-cap="林森南路旁的婦聯會美齡樓，外牆高掛巨幅紅布條「堅守原則 歲寒不變」。">
+              <img src="img/144348.jpg" alt="婦聯會美齡樓與紅布條" loading="lazy">
+            </button>
+            <figcaption><b>婦聯會美齡樓</b>：從國防部補助買自家土地、蔣經國批示餘款免繳回，到 2021 年收歸國有，堪稱最戲劇化的產權縮影。</figcaption>
+          </figure>
+          <figure class="fig portrait">
+            <button type="button" data-lb="img/144419.jpg" data-cap="沿著美齡樓外牆歷史影像看板前行，導覽員一路低頭對照手上密密麻麻的文字稿。">
+              <img src="img/144419.jpg" alt="美齡樓外牆與邊走邊翻稿的導覽員" loading="lazy">
+            </button>
+            <figcaption><b>人行道上的真實切片</b>：美齡樓圍牆陳列著婦聯會過往影像，導覽員則謹慎低頭逐行確認資料內容。</figcaption>
+          </figure>
+        </div>
+
+        <p>轉出忠孝東路一段，對街醒目的<b>長頸鹿美語大樓</b>竟是<b>原國民黨臺北市黨部</b>舊址。抬頭仔細看大樓頂端圓形的長頸鹿標誌，昔日掛的正是國民黨黨徽；更冷門的是，這棟大樓當年的起造人就是中國國民黨本人。1972 年國民黨以低於公告現值（298 萬）的 <b>263 萬元</b>申購這塊原本立有三棟日式木造屋的市有地，1985 年拆除改建大樓；2002 年先以 <b>3.5 億元</b>賣給黨營事業<b>光華投資</b>，不到一年又在 2003 年以 <b>4.5 億元</b>轉手給長頸鹿文化事業，套現倍數驚人。</p>
+
+        <p>緊鄰的喜來登飯店旁（環泥大樓）則是<b>原國民黨文工會</b>舊址。1950 年代由臺灣省政府建設廳以「職員宿舍」名義向北市府借用，實際進駐的卻是國民黨文工會；省府遷往中部後北市府要求歸還，國民黨置之不理，甚至擅自拆除三棟木造屋改建四層辦公廳舍（四樓還供國防部心戰總隊使用）。最離譜的是，直到 <b>1983 年</b>北市府清查才赫然發現：<b>被拆掉的三棟木屋從未辦滅失登記，新蓋的四層大樓更是沒有稅籍、多年來一毛房屋稅都沒繳</b>！補繳使用補償金並取得合法承租身分後，國民黨於 1991 年花 <b>1.4 億元</b>買下土地，1998 年以 <b>5 億元</b>賣給黨營<b>華夏投資</b>，隨即再以 <b>6.5 億元</b>賣給建商。而這棟看似尋常的辦公大樓，戒嚴時期正是掌控報禁、審查校園刊物，並在陳文成命案與江南案爆發後對媒體施壓淡化報導的中樞。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/144722.jpg" data-cap="忠孝東路一段長頸鹿美語大樓，頂端圓形標誌原為國民黨黨徽位置，起造人即為中國國民黨。">
+              <img src="img/144722.jpg" alt="長頸鹿美語大樓外觀" loading="lazy">
+            </button>
+            <figcaption><b>長頸鹿美語大樓</b>：263 萬元低價購得市有地，二十年後經黨營光華投資轉手，最終以 4.5 億元售出。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/145052.jpg" data-cap="站在喜來登旁原國民黨文工會舊址前，導覽員舉起昔日四層樓辦公廳舍舊照對照今昔。">
+              <img src="img/145052.jpg" alt="原國民黨文工會舊址與舊照對照" loading="lazy">
+            </button>
+            <figcaption><b>原國民黨文工會舊址</b>：當年借地不還、拆屋不辦滅失、新樓無稅籍免繳房屋稅，最終透過華夏投資以 6.5 億元套現。</figcaption>
+          </figure>
+        </div>
+
+        <!-- Custom Component 2: Property Transfer Ledger Table -->
+        <div class="ledger-box">
+          <div class="ledger-head">
+            <h3>臺北城中產權流轉帳本</h3>
+            <small>本趟走讀沿線五處指標案例金額對照</small>
+          </div>
+          <div class="ledger-scroll">
+            <table class="ledger-tbl">
+              <thead>
+                <tr>
+                  <th>現址／標的</th>
+                  <th>原始權屬與手法</th>
+                  <th>取得成本</th>
+                  <th>轉手／補償金額與現況</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>婦聯會美齡樓</b><br>林森南路・青島東路</td>
+                  <td><span class="ledger-tag">國防部補助買地</span><br>原陸軍裝甲司令部營地</td>
+                  <td>國防部撥 550 萬補助買 505 萬地，餘款免繳回</td>
+                  <td>1999 年 <b>6 億</b>售婦聯社福基金會（勞軍捐出資）；2021 年收歸國有</td>
+                </tr>
+                <tr>
+                  <td><b>長頸鹿美語大樓</b><br>原國民黨臺北市黨部</td>
+                  <td><span class="ledger-tag">低於公告現值申購</span><br>原臺北市市有地</td>
+                  <td>1972 年以 <b>263 萬</b>購得（低於公告 298 萬）</td>
+                  <td>2002 年 <b>3.5 億</b>售黨營光華投資，隔年 <b>4.5 億</b>轉售長頸鹿文化</td>
+                </tr>
+                <tr>
+                  <td><b>喜來登旁環泥大樓</b><br>原國民黨文工會</td>
+                  <td><span class="ledger-tag">借名佔用・無稅籍</span><br>原北市府地（省府名義借用）</td>
+                  <td>1991 年以 <b>1.4 億</b>向北市府購入</td>
+                  <td>1998 年 <b>5 億</b>售黨營華夏投資，隨即 <b>6.5 億</b>轉售建商開發</td>
+                </tr>
+                <tr>
+                  <td><b>逸仙公園（梅屋敷）</b><br>中山北路一段</td>
+                  <td><span class="ledger-tag">轉帳撥用・無償取得</span><br>原日治高級料亭日產</td>
+                  <td>戰後以紀念國父為由<b>無償取得</b></td>
+                  <td>1978 年因鐵路地下化徵收，北市府竟付逾 <b>6.5 億</b>補償金（後續追徵）</td>
+                </tr>
+                <tr>
+                  <td><b>忠孝西路崇聖大樓</b><br>原早期臺北市黨部</td>
+                  <td><span class="ledger-tag">先佔後租・接近底價</span><br>原臺北市市有地與房舍</td>
+                  <td>1983 年簽租約當天申購，<b>2.1 億</b>接近底價標得</td>
+                  <td>先以三人個人名義登記，後陸續由南山人壽以逾 <b>50 億</b>收購多數產權</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 3 -->
+      <section class="chapter" id="ch3">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num">03</span>
+            <span class="ch-time">14:59 – 15:14</span>
+            <span class="ch-zone">鎮江街・行政院周邊</span>
+          </div>
+          <h2>文工會的隔壁鄰居：警總軍法處看守所與行政院不義遺址</h2>
+        </div>
+
+        <p>從文工會走回忠孝東路與鎮江街口，對街如今是飯店與民間商辦林立的街廓。導覽員特別說明：這裡<b>不是黨產</b>，卻是理解戒嚴體制如何運轉不可或缺的一塊拼圖。當年文工會在報章與校園查獲「不當言論」，回報的對象就在一牆之隔的<b>警備總部軍法處看守所</b>與<b>國防部軍法局看守所</b>。</p>
+
+        <p>這兩個單位共用同一街廓地址，空間卻各有分工：警總軍法處主要關押<b>政治犯</b>，國防部軍法局則針對軍人關押<b>軍事犯</b>。他們在此審判、監禁，清晨四五點押赴新店溪畔的馬場町執行槍決；若是被判「感訓教育」者，則不會從人來人往的臺北車站上車，而是押送到鄰近的<b>華山貨運站</b>，把那座如今仍保留站體的貨運車站當作政治犯轉運站，送往綠島或安坑軍人監獄。直到 <b>1968 年</b>，兩處看守所才一併遷往景美（今國家人權博物館）。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/145920.jpg" data-cap="隔著忠孝東路望向鎮江街與青島東路街廓，今日的高樓飯店昔日正是警總軍法處與國防部軍法局看守所共用基地。">
+              <img src="img/145920.jpg" alt="忠孝東路對望昔日軍法處看守所街區" loading="lazy">
+            </button>
+            <figcaption><b>消失的看守所街廓</b>：1968 年遷往景美後原址改建出售，唯有對照街名與舊圖，才看得見威權審判與監禁的尺度。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/150102.jpg" data-cap="全場少數的彩色講義圖面，清楚區分警總軍法處（政治犯）與國防部軍法局（軍事犯）在同一街廓內的空間配置。">
+              <img src="img/150102.jpg" alt="彩色街區配置圖顯示軍法處與軍法局範圍" loading="lazy">
+            </button>
+            <figcaption><b>難得一見的彩色配置圖</b>：一張清清楚楚的色塊地圖勝過千言萬語，瞬間看懂忠孝東路、鎮江街與青島東路的相對位置。</figcaption>
+          </figure>
+        </div>
+
+        <p>繼續往西走到<b>行政院</b>外圍，圍牆邊立著「市區段（林森南路以西）歷史建物及不義遺址地圖」解說牌與不義遺址標示。戰後初期的臺灣省行政長官公署集行政、立法、司法於一身，缺乏制衡加上貪腐與物價失控，在 1947 年二二八事件當日，遊行群眾行經此處遭到掃射，成為經促轉會調查認定的明確不義遺址。導覽員也順口分享一個實用資訊：行政院其實開放民眾免費上網預約參觀（由天津街側門進入），現在甚至能選擇<b>臺語導覽場次</b>。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/150739.jpg" data-cap="行政院外圍的「市區段（林森南路以西）歷史建物及不義遺址地圖」解說牌，標出城中密布的歷史節點。">
+              <img src="img/150739.jpg" alt="歷史建物及不義遺址地圖解說牌" loading="lazy">
+            </button>
+            <figcaption><b>不義遺址地圖牌</b>：把日常上下班經過的公部門串連起來，才會驚覺臺北城中幾乎步步皆是歷史現場。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/151002.jpg" data-cap="行政院（原臺灣省行政長官公署）外圍與不義遺址標示，見證 1947 年二二八事件當日的槍聲。">
+              <img src="img/151002.jpg" alt="行政院建築與外圍解說點" loading="lazy">
+            </button>
+            <figcaption><b>行政院外圍</b>：從日治臺北市役所到戰後行政長官公署，權力高度集中的建築也成為衝突爆發的原點。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Chapter 4 -->
+      <section class="chapter" id="ch4">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num a">04</span>
+            <span class="ch-time">15:15 – 15:35</span>
+            <span class="ch-zone">逸仙公園・忠孝西路天橋</span>
+          </div>
+          <h2>從高級料亭梅屋敷到天橋俯瞰：無償取得卻要市府花六億買回</h2>
+        </div>
+
+        <p>過馬路步入靜謐的<b>逸仙公園</b>，很難想像這座日式木造建築與庭園，在日治時期曾是政商名流雲集的高級料亭「<b>梅屋敷</b>」。由大阪藝伎藤井奈梅與大和辰之助合資經營，不僅有美食與藝伎演出，當年辜顯榮獲頒天皇勳章時也曾在此設宴款待總督佐久間左馬太；若是漫畫迷，在 CCC 追漫台還能讀到以這裡為舞台的《友繪的小梅屋記事簿》。1913 年孫文討伐袁世凱失敗轉赴日本途中，曾短暫來此用餐，這段短短的停留卻在戰後成了產權轉移的關鍵理由。</p>
+
+        <p>二戰結束後，國民黨臺灣省黨部以「紀念國父」為由發函政府，透過多次<b>轉帳撥用</b>無償取得梅屋敷的建物、土地與物品使用權，部分闢為國父史蹟紀念館與黨員遊藝室，其餘建築則轉租給臺中仕紳<b>吳子瑜</b>（即臺中已拆除的天外天劇場家族）經營新生活賓館。然而，這塊沒花一毛錢取得的公有地，到了 1978 年因鐵路地下化工程需要平移約 50 公尺並由北市府徵收時，由於產權已被登記在國民黨名下，臺北市政府為了收回原本就屬於公有的土地，竟然付出逾 <b>6.5 億元徵收補償金</b>！</p>
+
+        <div class="callout a">
+          <span class="callout-title">關鍵公文細節：吳國楨卸任前後的差別</span>
+          當時臺灣省政府其實曾正式發函各級機關，明言「轉帳撥用」僅移轉房屋與土地的<b>使用權</b>，<b>所有權仍歸臺灣省政府所有</b>。但在堅持原則的省主席<b>吳國楨</b>卸任之後，大批透過轉帳撥用取得的日產房地，便被陸續直接登記為國民黨所有。歷史現場裡，誰坐在那個位置上、願不願意守住制度底線，往往改寫了數十年的結果。
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/151558.jpg" data-cap="跨進中山北路一段的逸仙公園大門，車水馬龍之外瞬間切換成日式屋瓦與庭園。">
+              <img src="img/151558.jpg" alt="走進逸仙公園入口" loading="lazy">
+            </button>
+            <figcaption><b>逸仙公園入口</b>：昔日政商雲集的梅屋敷，如今藏身臺北車站東側高樓夾縫間。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/152125.jpg" data-cap="逸仙公園內經平移約 50 公尺重建的梅屋敷木造建築本體，2007 年登錄為歷史建築。">
+              <img src="img/152125.jpg" alt="梅屋敷木造建築本體" loading="lazy">
+            </button>
+            <figcaption><b>平移五十公尺的木造料亭</b>：從無償轉帳撥用到 6.5 億徵收補償金，這棟優雅木屋背後藏著荒謬的帳本。</figcaption>
+          </figure>
+        </div>
+
+        <p>離開逸仙公園往忠孝西路前行，我們先聽了一段路口的<b>崇聖大樓</b>（原早期國民黨臺北市黨部）故事：1960 年代向北市府借用市有地與房舍，借期屆滿拒不續約又拆屋改建；1983 年 3 月 1 日補簽租約的<b>當天</b>就申請買地，最終以 <b>2.1 億多元</b>接近底價標得，因國民黨當時尚未完成社團法人登記（1994 年才登記），還先以高明輝、徐立德、吳水雲三人名義登記產權，日後陸續由南山人壽砸下逾 <b>50 億元</b>收購絕大多數產權。</p>
+
+        <p>接著隊伍爬上<b>忠孝西路天橋</b>。這是一個平時搭車呼嘯而過、少有機會駐足的視角：腳下是筆直通往北門的忠孝西路，身旁正在如火如荼興建的巨型工地則是<b>原臺北市議會舊址</b>。這裡最早是清代艋舺商人<b>洪騰雲</b>捐資興建的「臺北考棚」，正因洪家始終堅持這塊地應維持公益用途，未來新建大樓除了商業空間外，也將迎來全新的<b>臺北城市博物館</b>。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/152906.jpg" data-cap="忠孝西路與中山北路口施工中的建築工地，昔日為清代考棚與舊臺北市議會，未來將納入城市博物館。">
+              <img src="img/152906.jpg" alt="施工中的原舊臺北市議會基地" loading="lazy">
+            </button>
+            <figcaption><b>舊市議會與清代考棚舊址</b>：當年洪騰雲捐建考棚留下的公益堅持，延續成為未來城市博物館的空間承諾。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/153243.jpg" data-cap="從忠孝西路人行天橋高處俯瞰車流與往北門方向的城市軸線，忠孝西路與中山南路正是昔日清代臺北城牆位置。">
+              <img src="img/153243.jpg" alt="從忠孝西路天橋俯瞰街道軸線" loading="lazy">
+            </button>
+            <figcaption><b>天橋上的限定視角</b>：跨過這條昔日的城牆線，我們正式從城外華山町踏入清代臺北城內。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Chapter 5 -->
+      <section class="chapter" id="ch5">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num b">05</span>
+            <span class="ch-time">15:40 – 15:56</span>
+            <span class="ch-zone">南陽街・館前路・二二八公園</span>
+          </div>
+          <h2>踏進城內商街：井手薰的警察會館、救國團與 93% 國庫預算</h2>
+        </div>
+
+        <p>下天橋轉入補習街南陽街口，站在喧鬧的屈臣氏騎樓前，導覽員舉起一張黑白老照片：這棟再平凡不過的四層街角建築，前身竟是 1930 年完工、由臺灣警察協會經營的<b>警察會館</b>，設計師之一正是操刀北警察署（今臺灣新文化運動紀念館）的<b>井手薰</b>，因此外觀語彙神似北警察署。1947 年，熟悉劇本再度上演，國民黨臺灣省黨部以轉帳撥用無償取得，1957 年省黨部遷臺中後移交臺北市黨部，1960 年代隨即拆除改建四層樓出售。調查時還曾因地號（3 號與 3-3 號）登記落差險些漏網，足見清查層層轉手檔案之艱辛。</p>
+
+        <p>轉進館前路，抬頭可見「<b>救國團館前中心</b>」與「中國青年服務社」招牌。1952 年成立的中國青年反共救國團，曾隸屬國防部總政治部，蔣介石更在國民黨中常會明言它是「黨內重要機構，工作策劃執行均呈報黨中央」。從掌握校園軍訓教官、國立編譯館教材、寒暑期戰鬥營與魯拉拉休閒營隊，到結合教職員與調查局在大學裡執行監控任務的「<b>校園春風會報</b>」，救國團長期在體制、人事、財務與業務上受國民黨實質控制，也因此被認定為附隨組織，名下 <b>56 億元</b>財產依法凍結。</p>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/154237.jpg" data-cap="站在南陽街口屈臣氏前舉起 1930 年完工的原警察會館老照片，其設計出自井手薰之手，與北警察署風格神似。">
+              <img src="img/154237.jpg" alt="在南陽街口以原警察會館老照對照現況" loading="lazy">
+            </button>
+            <figcaption><b>原警察會館今昔對照</b>：典雅的日治磚石建築在 1960 年代被拆除改建出售，只剩老照片留住井手薰的線條。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/154511.jpg" data-cap="館前路騎樓下可見「救國團館前中心」招牌，從校園軍訓、寒暑期營隊到春風會報，見證黨國青年動員體系。">
+              <img src="img/154511.jpg" alt="館前路救國團館前中心招牌" loading="lazy">
+            </button>
+            <figcaption><b>救國團館前中心</b>：當休閒娛樂與校園監控交織在同一張組織網絡裡，附隨組織的認定證據便攤在會議紀錄中。</figcaption>
+          </figure>
+        </div>
+
+        <p>沿館前路走向二二八和平公園途中，還會經過前身為日產萬屋旅館與柴田自動車商會的<b>合作金庫館前分行</b>（同樣曾由省黨部轉帳撥用作為宿舍與臺灣日報社）。走進國立臺灣博物館前，導覽員拋出一組最令人倒抽一口氣的數字：一份 <b>1960 年呈交蔣介石的極機密簽呈</b>，列出了 1961 年度國民黨中央預算總收入 <b>8,700 多萬元</b>，其中黨費與黨營事業盈餘等自籌款僅 <b>624 萬元</b>，其餘逾 <b>8,000 萬元</b>全由國家總預算與省府補助支應，比例高達 <b>93%</b>。換句話說，當年政黨每花一百元，就有九十三元直接來自納稅人的國庫。</p>
+
+        <figure class="fig">
+          <button type="button" data-lb="img/155426.jpg" data-cap="走過國立臺灣博物館希臘式列柱，隊伍穿過二二八和平公園樹蔭前往最後一站臺北二二八紀念館。">
+            <img src="img/155426.jpg" alt="步入二二八和平公園經過國立臺灣博物館" loading="lazy">
+          </button>
+          <figcaption><b>步入二二八和平公園</b>：從館前路的銀行與補習街轉入公園綠蔭，也一步步接近全場的壓軸總結。</figcaption>
+        </figure>
+      </section>
+
+      <!-- Chapter 6 -->
+      <section class="chapter" id="ch6">
+        <div class="ch-head">
+          <div class="ch-meta">
+            <span class="ch-num">06</span>
+            <span class="ch-time">16:00 – 16:08</span>
+            <span class="ch-zone">臺北二二八紀念館（原臺北放送局）</span>
+          </div>
+          <h2>臺北放送局的套現公式，與一場「像最後一次見面」的尾聲</h2>
+        </div>
+
+        <p>經過剛剛修復完成的古蹟<b>臺北放送亭</b>，我們在暮色四合的下午四點抵達終點<b>臺北二二八紀念館</b>。這棟優雅的白色建築原是日治時期的<b>臺北放送局</b>；戰後國民黨實質持股過半的<b>中國廣播公司（中廣）</b>透過轉帳撥用，一口氣接收臺灣放送協會全台據點與廣播發射站（包含仁愛路上的協會本部，也就是日後賣給建商蓋成豪宅「<b>帝寶</b>」的黃金基地！）。一如梅屋敷的劇本，當年省政府曾多次發電報重申轉帳撥用僅有使用權、沒有所有權，但在吳國楨離職後的 <b>1957 年</b>，這些日產基地便全數登記成為中廣名下資產。</p>
+
+        <!-- Custom Component 3: 4-Step Transfer Flow Strip -->
+        <div class="flow-box">
+          <h3>一張圖看懂「轉帳撥用」房地移轉公式</h3>
+          <div class="flow-steps">
+            <div class="flow-step b">
+              <small>STEP 01</small>
+              <b>日產接收清查</b>
+              <p>戰後日產房地由臺灣省公產管理處接收，盤點後列為「國有特種房地」。</p>
+            </div>
+            <div class="flow-step a">
+              <small>STEP 02</small>
+              <b>批示轉帳撥用</b>
+              <p>國防最高委員會同意轉帳予國民黨省市黨部或中廣等單位使用。</p>
+            </div>
+            <div class="flow-step">
+              <small>STEP 03</small>
+              <b>使用權變所有權</b>
+              <p>原僅具使用權，卻在監督鬆動後直接登記為國民黨或黨營事業所有。</p>
+            </div>
+            <div class="flow-step">
+              <small>STEP 04</small>
+              <b>轉賣套現或徵收</b>
+              <p>高價售予第三人（如帝寶基地），或等地方政府徵收領走巨額補償金。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="duo">
+          <figure class="fig">
+            <button type="button" data-lb="img/160024.jpg" data-cap="暮色中的臺北二二八紀念館（原臺北放送局），戰後曾由中廣接收並透過轉帳撥用取得產權。">
+              <img src="img/160024.jpg" alt="臺北二二八紀念館外觀近景" loading="lazy">
+            </button>
+            <figcaption><b>原臺北放送局</b>：從媒體壟斷工具到轉型正義紀念館，這棟建築本身就是臺灣民主化的縮影。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/160328.jpg" data-cap="壓軸講義「轉帳撥用房地移轉經過」流程圖，清楚串連日產接收、轉帳黨有到售予第三人或政府徵收的完整路徑。">
+              <img src="img/160328.jpg" alt="轉帳撥用房地移轉經過圖表" loading="lazy">
+            </button>
+            <figcaption><b>壓軸移轉流程圖</b>：整趟走讀所有看似零散的地號與案例，最後全收束進這張清晰的套現公式裡。</figcaption>
+          </figure>
+        </div>
+
+        <p>導覽剛落幕，原本在隊伍後方默默協助的<b>不當黨產處理委員會同仁</b>拿起問卷牌走到眾人面前，短短幾分鐘的致詞，卻成了整場活動最讓人鼻酸又會心一笑的高潮。她坦承，這場免費走讀之所以會壓在年底最後一週倉促登場，是因為黨產會今年預算遭凍結並刪減到僅剩 <b>13 萬元</b>，「連水電費都付不出來」；直到 <b>12 月初才終於解凍</b>，扣除假日只剩約十個工作天要跑公文、找島內散步來「救火」、把活動辦完再核銷。</p>
+
+        <p>「我們是一個任務性組織，說不定兩年後就會被解散，明年的預算也不知道什麼時候才會通過。」她笑著舉起大禮包說，正因如此，<b>「我們每次跟大家見面，都當成是最後一次見面一樣，能分享給大家的全部都拿出來！」</b>接著她高舉一本色彩鮮明的漫畫，介紹同仁籌備多年、終於在今年 11 月出版的白色恐怖圖像小說<b>《<a href="https://gpi.culture.tw/books/1011501266" target="_blank" rel="noopener">歷史的快門：回望白色恐怖下的靈魂殘影</a>》</b>（改編自鄧慧恩獲巫永福文學獎短篇小說，由愛揚與艾姆兔分別繪製〈攪動的樹海〉與〈歷史的快門〉）。她幽默分享公部門的「流量密碼」：單講嚴肅歷史沒人想看，融入 <b>BL 與 GL 氛圍</b>之後大家瞬間覺得「真香」，如今已經衝上<b>三刷</b>！</p>
+
+        <div class="callout b">
+          <span class="callout-title">散場前的可愛彩蛋：贈書、耳機、臺灣迴紋針與核銷照</span>
+          同仁笑說新書剛出版不好意思普發，現場邀請兩位學員分享最印象深刻的站點（一位驚嘆公產變私有財的魔術，一位對長頸鹿大樓的黨徽與套現金額最震撼），直接各送出一本《歷史的快門》。散場前她還叮嚀大家：<b>耳機直接帶回家，「未來一年看到耳機就想到我們」</b>，歸還導覽機再換一枚可愛的<b>臺灣造型迴紋針</b>；最後大夥一起配合拍了一張「要跟立委證明公帑真的用在社會教育」的核銷照，並貼心保證絕不讓任何人的臉公開上網。
+        </div>
+
+        <div class="duo">
+          <figure class="fig portrait">
+            <button type="button" data-lb="img/160557.jpg" data-cap="黨產會同仁舉起活動回饋問卷 QR Code，懇切分享預算刪剩 13 萬、12 月初解凍後十日搶辦的幕後故事。">
+              <img src="img/160557.jpg" alt="黨產會同仁舉起活動問卷QR Code" loading="lazy">
+            </button>
+            <figcaption><b>為明年爭取機會的問卷</b>：每填一份回饋，都是這群公務員明年能否繼續規劃花蓮、南投外縣市走讀的底氣。</figcaption>
+          </figure>
+          <figure class="fig">
+            <button type="button" data-lb="img/160743.jpg" data-cap="黨產會同仁展示已經三刷的白色恐怖圖像小說《歷史的快門》，並在現場抽出兩本贈予分享心得的參與者。">
+              <img src="img/160743.jpg" alt="黨產會同仁展示三刷漫畫歷史的快門" loading="lazy">
+            </button>
+            <figcaption><b>三刷的《歷史的快門》</b>：原本幾年前就該出版，一路被卡預算直到 2026 年底才問世，靠著真香畫風成功破圈。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Right Sticky Rail -->
+    <aside class="rail" aria-label="側欄目錄與活動檔案">
+      <div class="rail-card">
+        <div class="rail-title">章節目錄 · CONTENTS</div>
+        <ul class="toc">
+          <li><a href="#ch1"><span>01</span>善導寺站四十分鐘與取得五式</a></li>
+          <li><a href="#ch2"><span>02</span>美齡樓、長頸鹿大樓與文工會</a></li>
+          <li><a href="#ch3"><span>03</span>軍法處看守所與行政院不義遺址</a></li>
+          <li><a href="#ch4"><span>04</span>梅屋敷與忠孝西路天橋視角</a></li>
+          <li><a href="#ch5"><span>05</span>警察會館、救國團與 93% 預算</a></li>
+          <li><a href="#ch6"><span>06</span>臺北放送局與「最後一次見面」</a></li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title">現場時間軸 · TIMELINE</div>
+        <ul class="tl">
+          <li><b>14:00 善導寺站 4 號出口</b>定點講解政黨申報、訓政背景、取得五式與勞軍捐（約 40 分鐘）</li>
+          <li><b>14:42 婦聯會美齡樓</b>林森南路外牆看紅布條，談國防部補助買地與餘款免繳回</li>
+          <li><b>14:47 長頸鹿美語大樓</b>原國民黨臺北市黨部，263 萬購地轉手 4.5 億</li>
+          <li><b>14:50 喜來登旁環泥大樓</b>原國民黨文工會，借名佔用與無稅籍大樓</li>
+          <li><b>14:59 鎮江街・行政院</b>警總軍法處看守所共用街區與不義遺址地圖</li>
+          <li><b>15:15 逸仙公園（梅屋敷）</b>日治高級料亭無償轉帳撥用，徵收反付 6.5 億</li>
+          <li><b>15:32 忠孝西路天橋</b>遠眺舊市議會工地與北門軸線，談崇聖大樓</li>
+          <li><b>15:42 南陽街・館前路</b>原警察會館老照對照、救國團 56 億凍結與 93% 預算</li>
+          <li><b>16:00 臺北二二八紀念館</b>原臺北放送局與轉帳撥用壓軸流程圖</li>
+          <li><b>16:05 黨產會同仁尾聲</b>預算解凍幕後、三刷漫畫《歷史的快門》贈書與核銷照</li>
+        </ul>
+      </div>
+
+      <div class="rail-card">
+        <div class="rail-title">活動檔案 · DOSSIER</div>
+        <ul class="dossier-list">
+          <li><b>主辦與合作單位</b><span>不當黨產處理委員會 × 島內散步</span></li>
+          <li><b>官方介紹頁</b><span><a href="https://walkin.tw/tour/1385-2026" target="_blank" rel="noopener">臺北不當黨產探究小旅行</a></span></li>
+          <li><b>現場推薦讀物</b><span><a href="https://gpi.culture.tw/books/1011501266" target="_blank" rel="noopener">《歷史的快門：回望白色恐怖下的靈魂殘影》</a>（黨產會出版，2026/11）</span></li>
+          <li><b>現場小禮</b><span>黨產會文宣包、個人有線耳機、臺灣造型迴紋針</span></li>
+        </ul>
+      </div>
+
+      <a class="cross-link" href="../dangchan1006/index.html">
+        <strong>前作對照：2024/10/06 城中黨產場 →</strong>
+        回顧當年先在咖啡廳吹冷氣聽本町通前傳、再帶著捲尺出發的從容節奏
+      </a>
+
+      <a class="cross-link" href="../dangchan1026/index.html">
+        <strong>前作對照：2024/10/26 衡陽路黨產場 →</strong>
+        從呷米友善餐廳室內破題出發，走過裕台公司、中影與傅正的思想現場
+      </a>
+
+      <div class="rail-card">
+        <div class="rail-title">關鍵詞 · THEMES</div>
+        <div class="tag-cloud">
+          <span>不當黨產</span>
+          <span>轉帳撥用</span>
+          <span>勞軍捐</span>
+          <span>婦聯會美齡樓</span>
+          <span>梅屋敷</span>
+          <span>救國團</span>
+          <span>臺北放送局</span>
+          <span>歷史的快門</span>
+          <span>轉型正義</span>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- 4-Card Afterword -->
+  <section class="afterword" aria-label="散場後記">
+    <div class="afterword-head">
+      <div class="sec-kicker">AFTERWORD · 散場後記</div>
+      <h2>走出二二八公園，留在心裡的四道餘韻</h2>
+      <p>一場有遺憾、有震撼、也有笑淚交織的歲末小旅行，誠實記下它的不完美與最動人的瞬間。</p>
+    </div>
+    <div class="af-grid">
+      <article class="af-card">
+        <h3>戶外罰站與黑白講義的節奏遺憾</h3>
+        <p>在冷風裡站著聽完四十分鐘前導、看著整頁黑白影印文章，確實讓人懷念 2024 年先在室內搭配簡報破題的安排。謹慎查證值得肯定，但若能把長段講解移進室內、改用彩色圖卡輔助，現場吸收度肯定會翻倍。</p>
+      </article>
+      <article class="af-card">
+        <h3>熟悉街景背後，荒謬到像魔術的帳本</h3>
+        <p>長頸鹿大樓頂端曾經掛著黨徽、文工會四層樓多年沒稅籍、梅屋敷無償取得卻讓市府花 6.5 億買回，這些寫進公文裡的數字，讓「不當黨產」不再是新聞裡的政治口水，而是抬頭就能指認的城市現場。</p>
+      </article>
+      <article class="af-card">
+        <h3>十個工作天搶救出來的限定場次</h3>
+        <p>若不是走到終點站聽見同仁親口說出預算刪剩 13 萬、12 月初解凍後火速找島內散步救火的故事，大概不會知道這場免費走讀背後承載著多少焦慮與堅持，也更能體會「把每次見面當成最後一次」的重量。</p>
+      </article>
+      <article class="af-card">
+        <h3>把沉重歷史畫成三刷的《歷史的快門》</h3>
+        <p>從卡預算多年到終於出版三刷，黨產會用 BL 與 GL 的圖像小說語言讓年輕世代主動翻開白色恐怖史，證明只要願意換一種敘事方式，再硬的公共議題都能找到走進大眾心裡的入口。</p>
+      </article>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <span>走讀筆記・2026/12/26 不當黨產處理委員會 × 島內散步《臺北不當黨產探究小旅行》</span>
+  <span>共 6 個章節・24 張現場照片（點擊任一照片可放大檢視）</span>
+</footer><nav class="yr-pn" aria-label="其他走讀"><a class="nx" href="../hdg1219/index.html"><small>較早的一場・2026/12/19 ›</small>歲月成器：懷德居二十週年特別導覽，在百萬名椅與機關木器之間</a><a class="home" href="../../index.html">回到全部走讀筆記</a></nav>
+
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="照片放大檢視">
+  <img id="lbImg" src="" alt="">
+  <div class="bar">
+    <button type="button" id="lbPrev" aria-label="上一張">‹</button>
+    <div class="cap"><span id="lbCap"></span><span class="idx" id="lbIdx"></span></div>
+    <button type="button" id="lbNext" aria-label="下一張">›</button>
+    <button type="button" id="lbClose" aria-label="關閉">✕</button>
+  </div>
+</div>
+
+<script>
+{
+  /* Theme toggle */
+  const root = document.documentElement;
+  const themeBtn = document.getElementById('themeBtn');
+  const saved = localStorage.getItem('dangchan1226-theme');
+  if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved);
+  themeBtn.addEventListener('click', () => {
+    const cur = root.getAttribute('data-theme');
+    const isDark = cur ? cur === 'dark' : matchMedia('(prefers-color-scheme:dark)').matches;
+    const next = isDark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('dangchan1226-theme', next);
+  });
+
+  /* Lightbox */
+  const items = [
+    {
+      src: 'img/160401.jpg',
+      cap: '冬日暮色下的臺北二二八紀念館（原臺北放送局），暖黃燈光映照廣場，為 2026/12/26 臺北不當黨產探究小旅行畫下句點。'
+    }
+  ];
+  const btns = [...document.querySelectorAll('[data-lb]')];
+  btns.forEach(b => items.push({ src: b.dataset.lb, cap: b.dataset.cap || '' }));
+
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  const lbIdx = document.getElementById('lbIdx');
+  let cur = 0;
+
+  const show = i => {
+    cur = (i + items.length) % items.length;
+    lbImg.src = items[cur].src;
+    lbImg.alt = items[cur].cap;
+    lbCap.textContent = items[cur].cap;
+    lbIdx.textContent = `（${cur + 1}/${items.length}）`;
+    lb.classList.add('on');
+    document.body.style.overflow = 'hidden';
+  };
+  const close = () => {
+    lb.classList.remove('on');
+    document.body.style.overflow = '';
+  };
+
+  document.getElementById('heroZoom').addEventListener('click', () => show(0));
+  btns.forEach((b, idx) => b.addEventListener('click', () => show(idx + 1)));
+  document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+  document.getElementById('lbClose').addEventListener('click', close);
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  addEventListener('keydown', e => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(cur - 1);
+    else if (e.key === 'ArrowRight') show(cur + 1);
+  });
+
+  /* Active TOC highlight */
+  const tocLinks = [...document.querySelectorAll('.toc a')];
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        tocLinks.forEach(a => a.classList.toggle('on', a.hash === '#' + e.target.id));
+      }
+    });
+  }, { rootMargin: '-18% 0px -68% 0px' });
+  document.querySelectorAll('section.chapter').forEach(s => io.observe(s));
+}
+</script>
+</body>
+</html>
