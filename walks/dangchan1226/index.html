@@ -110,6 +110,13 @@ p b,p strong,li b,.callout b,.preface-body b{color:var(--acc);font-weight:700}
 .callout.b .callout-title{color:var(--navy)}
 .callout.a .callout-title{color:var(--amber)}
 
+/* Personal Field-Note Reflection (Special Marker) */
+.field-note{margin:22px 0;padding:16px 19px;background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:0 10px 10px 0;box-shadow:0 4px 14px rgba(0,0,0,.04);font-size:15.2px;line-height:1.78}
+.field-note .fn-tag{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--amber);background:var(--tint-a);padding:2px 9px;border-radius:4px;margin-bottom:8px}
+.field-note p{margin:0;font-size:15.2px;color:var(--ink)}
+.field-note p+p{margin-top:.65em}
+.field-note b{color:var(--acc);font-weight:700}
+
 /* Custom Component 1: 5-Card Acquisition Playbook Grid */
 .playbook{margin:24px 0;padding:18px 20px;background:var(--paper);border:1px solid var(--line);border-radius:12px}
 .pb-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 14px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px dashed var(--line)}
@@ -252,16 +259,15 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
 <div class="wrap">
 
   <!-- Standalone Preface -->
-  <section class="preface" aria-label="前言與參與心得">
+  <section class="preface" aria-label="前言">
     <div class="preface-label">
       <div class="sec-kicker">PREFACE · 前言</div>
-      <h2>一場冷風裡的心得與落差</h2>
-      <span class="preface-stamp">誠實現場筆記</span>
+      <h2>歲末走回城中，再讀一次城市帳本</h2>
+      <span class="preface-stamp">冬日走讀序章</span>
     </div>
     <div class="preface-body">
-      <p>開門見山說句實話：我其實很不喜歡「罰站在同一個定點」的走讀。如果要長篇大論鋪陳法規與歷史背景，為什麼不好好製作簡報，先在室內辦一段破題講座呢？回想 <b>2024 年參加的幾場不當黨產走讀</b>（無論是咖啡館或友善餐廳開場），主辦單位都是先在室內坐下來講清脈絡再出發，節奏舒服許多。這天午後在善導寺站四號出口外，我們整整站了將近 <b>40 分鐘</b>，而且真正講到近在咫尺的婦聯會美齡樓其實沒幾句。</p>
-      <p>其實月初 <b>12/5 參加同一位導覽老師的走讀</b>時，就曾感受到類似的風格。老師手上那疊厚厚的補充資料，某種程度上更像是他的逐字稿；本次涉及敏感的黨產與轉型正義議題，需要字字斟酌、謹慎以對完全可以理解，但許多段落幾乎就是把紙上文句直接唸出來。聽到後面我甚至有點佩服：要是換成我當導覽員，恐怕很難像他一樣，不太顧及後方團員的眼神，邊走邊盯著細密文字一路唸完。至於少數舉起來給大家看的補充資料，過半竟然直接是「整頁文章」，在戶外實在很難抓到重點，其實口述即可；而多數歷史照片仍是<b>黑白影印</b>，以現在的條件而言，彩色列印應該沒有那麼困難。</p>
-      <p>儘管如此，這趟兩小時的城中步行依然留給我極深的震撼。一方面是沿途一棟棟再熟悉不過的商辦與古蹟，揭開產權帳本後簡直荒謬到令人瞠目結舌；另一方面，則是在終點站臺北二二八紀念館前，黨產會同仁突然接過麥克風，笑中帶淚說出這場活動為何會在歲末最後一週倉促成行的幕後真相，那一刻徹底把這趟冷風裡的走讀拉回最有溫度的現場。</p>
+      <p>距離 <b>2024 年接連參與幾場不當黨產走讀</b>已過了兩年，年底意外看見不當黨產處理委員會與島內散步合作推出免費的歲末場次，便決定在 <b>12 月 26 日</b>這個微冷的週六午後，再次背起相機走進臺北城中區。</p>
+      <p>這次的路線從捷運善導寺站出發，沿著再日常不過的忠孝東路、林森南路、逸仙公園、南陽街與館前路，一路收束到二二八和平公園。高樓玻璃帷幕與老樹庭園之間，藏著一筆筆跨越數十年的土地移轉與公產流向；而在聽完一樁樁歷史案例之餘，這趟兩小時的步行也拋出不少關於<b>走讀形式、歷史語境與政黨公平尺度</b>的疑問，最後更在暮色裡迎來一段令人意想不到的幕後真心話。</p>
     </div>
   </section>
 
@@ -324,6 +330,11 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
 
         <p>為何過去的爭議幾乎都指向單一政黨？時間拉回 <b>1947 年 12 月 25 日行憲</b>前後：訓政時期本就由國民黨以黨領政，行憲不到一年又頒布《動員戡亂時期臨時條款》與全國戒嚴令，加上長期未改選的萬年國民大會與黨禁限制，總統同時身兼黨主席，<b>黨務與政務徹底混為一談</b>，沒有任何制衡力量，才造就日後「國庫通黨庫」的制度溫床。</p>
 
+        <aside class="field-note" aria-label="個人隨想：時空脈絡與處置尺度">
+          <span class="fn-tag">現場隨想 · 歷史語境與制度尺度</span>
+          <p>站在出口聽完這段制度破題，心裡卻忍不住冒出一連串問號：用今日民主法治的尺規，回頭審視戰後初期動盪環境下的作為，真的能完全忽略當時的時空背景嗎？國民黨的資產規模確實驚人，但面對這些歷史遺產，追討究竟要做到哪個程度才算終點？是要全數充公、強行拉平各黨財產，還是透過<b>社團法人相關法規嚴格限制其用途</b>就已足夠？當整段講述只單向回顧國民黨的過去，卻未將昔日黨國行為與<b>現今執政黨（民進黨）</b>運用行政資源的方式放在一起對照，聽久了難免會浮現一絲「帶風向」的疑慮。</p>
+        </aside>
+
         <!-- Custom Component 1: 5-Card Acquisition Playbook -->
         <div class="playbook">
           <div class="pb-head">
@@ -359,7 +370,10 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
           </div>
         </div>
 
-        <p>在出口站到將近兩點四十分，這段長達四十多分鐘的定點講解其實最考驗專注力。除了少數圖表之外，舉起來展示的講義多半是<b>黑白影印的整頁公文與文章</b>，站在人群後排幾乎看不清字跡；而真正與善導寺站周邊直接相關的婦聯會建築，反倒是在最後幾分鐘才匆匆帶過。若能比照前兩年先找間室內空間用簡報說清制度背景，再輕裝上路看建築，體驗一定會流暢許多。</p>
+        <aside class="field-note" aria-label="個人隨想：戶外定點與黑白講義">
+          <span class="fn-tag">現場隨想 · 定點罰站與講義設計</span>
+          <p>不過真正考驗耐心的，其實是這段長達將近<b>四十分鐘的站前定點講解</b>。相較於 2024 年幾場不當黨產走讀總是先安排室內空間、搭配簡報坐著把法規與脈絡講透再出發，這次在冬日騎樓裡一路罰站，而且真正扣連到善導寺站旁婦聯會的篇幅反而沒幾句，節奏上確實讓人有些吃不消。更可惜的是，少數舉起來給團員看的補充資料，過半竟直接印滿密密麻麻的「整頁文章」，在街頭很難一眼抓到重點，這類內容其實口述提煉即可；至於多數老照片也清一色是<b>黑白影印</b>，以今日的條件而言，改採彩色列印應該並不困難。</p>
+        </aside>
 
         <div class="duo">
           <figure class="fig">
@@ -413,6 +427,11 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
             <figcaption><b>人行道上的真實切片</b>：美齡樓圍牆陳列著婦聯會過往影像，導覽員則謹慎低頭逐行確認資料內容。</figcaption>
           </figure>
         </div>
+
+        <aside class="field-note" aria-label="個人隨想：邊走邊唸稿的導覽風格">
+          <span class="fn-tag">現場隨想 · 謹慎卻疏離的導覽節奏</span>
+          <p>沿著美齡樓圍牆一路往前走，其實立刻就浮現月初 <b>12/5 參加同一位老師走讀</b>時的既視感。老師手上那疊厚實的資料夾，與其說是輔助圖卡，更像是一份完整的講稿。這趟觸及敏感的黨產與轉型正義議題，為了避免出錯而字字斟酌，這份謹慎完全可以理解；但許多段落幾乎是照著紙面逐句唸出，甚至不太顧及後方團員是否跟上或眼神有沒有交流，就能邊走邊盯著細密文字一路唸完，聽到後段我心裡其實五味雜陳，甚至有點佩服，換作是我大概很難做到如此專注於手稿。</p>
+        </aside>
 
         <p>轉出忠孝東路一段，對街醒目的<b>長頸鹿美語大樓</b>竟是<b>原國民黨臺北市黨部</b>舊址。抬頭仔細看大樓頂端圓形的長頸鹿標誌，昔日掛的正是國民黨黨徽；更冷門的是，這棟大樓當年的起造人就是中國國民黨本人。1972 年國民黨以低於公告現值（298 萬）的 <b>263 萬元</b>申購這塊原本立有三棟日式木造屋的市有地，1985 年拆除改建大樓；2002 年先以 <b>3.5 億元</b>賣給黨營事業<b>光華投資</b>，不到一年又在 2003 年以 <b>4.5 億元</b>轉手給長頸鹿文化事業，套現倍數驚人。</p>
 
@@ -684,6 +703,11 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
           </figure>
         </div>
 
+        <aside class="field-note" aria-label="個人隨想：懲罰的邊界與當代對照">
+          <span class="fn-tag">現場隨想 · 轉型正義的終點在哪裡？</span>
+          <p>看著壓軸這張流轉公式，歷年公文證據確實攤得清清楚楚，但我心裡依然留著一個未解的叩問：經過多年的凍結、追徵與社會檢驗，國民黨難道還沒有承受應有的政治與財務代價嗎？追究威權遺緒固然必要，但如果討論只停留在清算過去，而沒有進一步追問<b>當代執政者是否也存在類似的資源傾斜</b>，又該如何說服不同立場的公民相信這套標準並非單向檢視？這個問題，在導覽結束時依然懸在心頭。</p>
+        </aside>
+
         <p>導覽剛落幕，原本在隊伍後方默默協助的<b>不當黨產處理委員會同仁</b>拿起問卷牌走到眾人面前，短短幾分鐘的致詞，卻成了整場活動最讓人鼻酸又會心一笑的高潮。她坦承，這場免費走讀之所以會壓在年底最後一週倉促登場，是因為黨產會今年預算遭凍結並刪減到僅剩 <b>13 萬元</b>，「連水電費都付不出來」；直到 <b>12 月初才終於解凍</b>，扣除假日只剩約十個工作天要跑公文、找島內散步來「救火」、把活動辦完再核銷。</p>
 
         <p>「我們是一個任務性組織，說不定兩年後就會被解散，明年的預算也不知道什麼時候才會通過。」她笑著舉起大禮包說，正因如此，<b>「我們每次跟大家見面，都當成是最後一次見面一樣，能分享給大家的全部都拿出來！」</b>接著她高舉一本色彩鮮明的漫畫，介紹同仁籌備多年、終於在今年 11 月出版的白色恐怖圖像小說<b>《<a href="https://gpi.culture.tw/books/1011501266" target="_blank" rel="noopener">歷史的快門：回望白色恐怖下的靈魂殘影</a>》</b>（改編自鄧慧恩獲巫永福文學獎短篇小說，由愛揚與艾姆兔分別繪製〈攪動的樹海〉與〈歷史的快門〉）。她幽默分享公部門的「流量密碼」：單講嚴肅歷史沒人想看，融入 <b>BL 與 GL 氛圍</b>之後大家瞬間覺得「真香」，如今已經衝上<b>三刷</b>！</p>
@@ -791,8 +815,8 @@ footer{max-width:1160px;margin:0 auto;padding:20px max(4vw,18px);border-top:1px 
         <p>在冷風裡站著聽完四十分鐘前導、看著整頁黑白影印文章，確實讓人懷念 2024 年先在室內搭配簡報破題的安排。謹慎查證值得肯定，但若能把長段講解移進室內、改用彩色圖卡輔助，現場吸收度肯定會翻倍。</p>
       </article>
       <article class="af-card">
-        <h3>熟悉街景背後，荒謬到像魔術的帳本</h3>
-        <p>長頸鹿大樓頂端曾經掛著黨徽、文工會四層樓多年沒稅籍、梅屋敷無償取得卻讓市府花 6.5 億買回，這些寫進公文裡的數字，讓「不當黨產」不再是新聞裡的政治口水，而是抬頭就能指認的城市現場。</p>
+        <h3>追問歷史，也該留給當代對照的空間</h3>
+        <p>公文帳本攤開來的確震撼，但用今天的標準回看戰後時空、只檢視昔日執政者而少談當代政府與法人法規範的可能，仍難免讓人思考：轉型正義的處理尺度與終點究竟該畫在哪裡？</p>
       </article>
       <article class="af-card">
         <h3>十個工作天搶救出來的限定場次</h3>
