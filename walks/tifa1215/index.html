@@ -32,7 +32,7 @@
 :root[data-theme=dark]{color-scheme:dark}
 
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.82 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3,h4{font-family:"Noto Serif TC",serif;text-wrap:balance;margin:0}
 a{color:var(--acc)}
@@ -83,16 +83,8 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .rarity-card h3{font-size:16.5px;line-height:1.38}
 .rarity-card p{margin:0;font-size:14px;line-height:1.65;color:var(--mute)}
 
-/* Sticky Station Ribbon */
-.ribbon{position:sticky;top:8px;z-index:10;margin:22px 0 30px;padding:12px 16px;background:var(--glass);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:14px;box-shadow:0 8px 24px rgba(0,0,0,.07);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
-.ribbon-label{font-size:12.5px;font-weight:700;letter-spacing:.08em;color:var(--acc);white-space:nowrap;padding-right:6px;border-right:1px solid var(--line)}
-.ribbon-links{display:flex;flex-wrap:wrap;gap:7px}
-.ribbon a{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:500;transition:border-color .16s,transform .16s,background .16s}
-.ribbon a:hover{border-color:var(--acc);background:var(--tint);transform:translateY(-1px)}
-.ribbon a i{font-style:normal;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--acc);color:#fff;font-size:11.5px;font-weight:700}
-
 /* 2-Column Workspace */
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:36px;align-items:start}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:36px;align-items:start;margin-top:28px}
 
 /* Chapters */
 .chapter{padding:0 0 42px;margin-bottom:42px;border-bottom:1px solid var(--line)}
@@ -168,7 +160,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset
 .dance-card p{margin:0;font-size:14.2px;line-height:1.68;color:var(--mute)}
 
 /* Sticky Right Rail */
-.rail{position:sticky;top:76px;display:grid;gap:16px}
+.rail{position:sticky;top:20px;display:grid;gap:16px}
 .rail-card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px 17px}
 .rail-title{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin-bottom:10px;padding-bottom:7px;border-bottom:1px solid var(--line)}
 .toc-list{list-style:none;margin:0;padding:0;display:grid;gap:6px}
@@ -294,18 +286,6 @@ footer{max-width:1160px;margin:26px auto 12px;padding:16px max(4vw,18px) 10px;bo
       </article>
     </div>
   </section>
-
-  <nav class="ribbon" aria-label="走讀停留點快速索引">
-    <span class="ribbon-label">6 站劇院探索</span>
-    <div class="ribbon-links">
-      <a href="#s1"><i>1</i>一樓大廳紅毯集合</a>
-      <a href="#s2"><i>2</i>主舞台・請支援哈姆雷特</a>
-      <a href="#s3"><i>3</i>劇場角落・女巫占卜所</a>
-      <a href="#s4"><i>4</i>內部空間・藝術殿堂 KTV</a>
-      <a href="#s5"><i>5</i>迴廊鏡廳・芭蕾威利精靈</a>
-      <a href="#s6"><i>6</i>一樓大廳・小事製作一日編舞家</a>
-    </div>
-  </nav>
 
   <div class="layout">
     <article class="main-col">
